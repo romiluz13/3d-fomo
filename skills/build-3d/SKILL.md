@@ -51,7 +51,7 @@ Say which one you would take and why. **Then stop and wait for their answer.** I
 4. Shape first: a small preview, looked at. Then light. Then material. Then motion. Look at a picture after each and fix what is wrong before going on.
 5. Spend the effort where the eye lands: silhouette, bevelled edges, varied sizes, things that touch the ground and cast contact shadows, one warm and one cool light, surfaces with some wear.
 
-Signs that give a scene away as unfinished: bare boxes and spheres, default grey, one flat light, everything floating or spinning, bloom over weak light, purple gradients, empty ground up to the horizon.
+Signs that give a scene away as unfinished: bare boxes and spheres, default grey, one flat light, everything floating or spinning, bloom over weak light, purple gradients, stretched texture on big surfaces, empty ground up to the horizon, a first screen too dark to show the thing itself.
 
 ## 4. Prove
 
@@ -59,7 +59,7 @@ Do this on the finished thing, not on an earlier version.
 
 1. **Compare.** Put your still next to the reference, or next to the look you wrote down. Name the three things that most give yours away, fix them, compare again. Two rounds; more only if the person asks. If you can start a fresh agent, let it score the match from the two pictures alone.
 2. **Motion.** A still hides what moves. Look at several neighbouring frames of each movement. For a film also look at one frame of every second.
-3. **Pages and games.** Open them on a wide screen, a phone of 375 x 553 and a phone on its side. Check: no errors, nothing covers the words, works by touch and by keyboard, stops when hidden, moves less when the person asked for less motion, shows a still picture or a clear message when WebGL fails.
+3. **Pages and games.** Open them on a wide screen, a phone of 375 x 553 and a phone on its side. Check: no errors, nothing covers the words, works by touch and by keyboard, shows touch controls only where there is touch, stops when hidden, moves less when the person asked for less motion, shows a still picture or a clear message when WebGL fails.
 4. **Weight.** Measure the download. State a frame rate only from a real graphics card, and name it.
 5. **Licences.** List every font, model, texture, sound and voice, with its licence.
 

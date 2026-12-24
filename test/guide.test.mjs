@@ -69,7 +69,7 @@ test('the README gives the same line as the site', () => {
 });
 
 test('the page for agents shows today’s guide without a mark left over', () => {
-  const html = agentsPage({ skill, files: [], home: LIVE, repo: 'https://github.com/ann/shop' }).split('id="guide">')[1].split('</article>')[0];
+  const html = agentsPage({ tested: readData(root, 'with-without'), skill, files: [], home: LIVE, repo: 'https://github.com/ann/shop' }).split('id="guide">')[1].split('</article>')[0];
   const text = html.replace(/<[^>]*>/g, '');
   assert.doesNotMatch(text, /\*\*|`|^#|\|--|\]\(|^- /m);
   assert.equal(html.match(/<h3>/g).length, skill.match(/^## /gm).length + 1);

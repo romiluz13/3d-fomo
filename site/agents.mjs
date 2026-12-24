@@ -20,7 +20,43 @@ const markup = (text) => text.trim().split(/\n{2,}/).map((block) => {
 
 const copy = (text, name) => `<div class="give"><code>${esc(text)}</code><button class="button" data-copy="${esc(text)}">${name}</button></div>`;
 
-export function agentsPage({ skill, files, home, repo }) {
+const PAIRS = { lamp: 'A page that sells a lamp', drone: 'A small drone game', greenhouse: 'A film of a greenhouse' };
+const SIDES = [['with', 'With the guide'], ['without', 'Without it']];
+const WORDS = ['no judge', 'one', 'two', 'three', 'four', 'five', 'six', 'seven', 'eight', 'nine'];
+const word = (n) => WORDS[n] ?? String(n);
+const Word = (n) => word(n)[0].toUpperCase() + word(n).slice(1);
+
+function results(t) {
+  const votes = (s) => t.judges.filter((j) => j.better === s).length;
+  const mean = (side, what) => (t.judges.reduce((n, j) => n + j[side][what], 0) / t.judges.length).toFixed(1);
+  const row = (name, value) => `<tr><th scope="row">${name}</th>${SIDES.map(([s]) => `<td>${value(s)}</td>`).join('')}</tr>`;
+  const group = (name) => `</tbody><tbody><tr class="group"><th scope="rowgroup" colspan="3">${name}</th></tr>`;
+  return `<section class="trial" id="tested">
+<h2>What changes when your agent has it</h2>
+<p class="lead">You get to choose before anything is built. Each request below went to a new agent with an empty folder, and it was told that the person was there to answer. We did not try the bicycle without the guide.</p>
+<div class="asked">${[...new Set(t.asked.map((a) => a.request))].map((q) => `<div><h3>${esc(q)}</h3>${t.asked.filter((a) => a.request === q).map((a) => `<div class="${a.guide ? 'guided' : 'alone'}"><p><b>${a.guide ? 'With the guide' : 'Without it'}</b></p><p>${esc(a.did)}</p><blockquote>“${esc(a.quote)}”</blockquote></div>`).join('')}</div>`).join('\n')}</div>
+<h2>Does it look better? Not in our test.</h2>
+<p class="lead">${esc(t.made_by)} built three things twice: once with this guide, once without. This time nobody could answer its questions, and it had to stop after 45 minutes. ${Word(t.judges.length)} other agents of the same model judged pictures of the results, and did not know which was which. ${Word(votes('with'))} chose the build with the guide, ${word(votes('without'))} the build without, and ${word(votes('no difference'))} saw no difference.</p>
+<div class="pairs">${Object.entries(PAIRS).map(([id, name]) => `<div><h3>${name}</h3>${SIDES.map(([s, says]) => `<figure><img src="../tested/${id}-${s}.webp" alt="${name}, made ${s} the guide" loading="lazy" width="${id === 'greenhouse' ? 720 : 960}" height="${id === 'greenhouse' ? 720 : 600}"><figcaption>${says}${id === 'lamp' ? ', switched on' : ''}</figcaption></figure>`).join('')}
+<details><summary>What the judges said</summary><p>The brief: ${esc(t.briefs[id])}</p><ul>${t.judges.filter((j) => j.pair === id).map((j) => `<li>${{ with: 'Chose the one with the guide.', without: 'Chose the one without.' }[j.better] ?? 'No difference.'} <br>The worst fault with the guide: ${esc(j.with.worst)}<br>The worst fault without it: ${esc(j.without.worst)}</li>`).join('')}</ul></details></div>`).join('\n')}</div>
+<div class="wide" tabindex="0" role="group" aria-label="Scores"><table><thead><tr><th scope="col">The judges’ average, out of 10</th><th scope="col">With</th><th scope="col">Without</th></tr></thead><tbody>
+${row('Did what was asked', (s) => mean(s, 'asked'))}
+${row('How good it looks', (s) => mean(s, 'look'))}
+${row('Free of visible faults', (s) => mean(s, 'faults'))}
+${group('Counted by a script, page and game')}
+${row('Errors on opening', (s) => t.errors[s])}
+${row('Wider than a phone', (s) => t.too_wide[s])}
+${row('Stops drawing when told its tab is hidden', (s) => `${t.hidden[s].length} of 2`)}
+${row('Moves less for people who ask for it', (s) => `${t.calm[s].length} of 2`)}
+${group('What it cost, all three')}
+${row('Minutes, with waiting', (s) => t.minutes[s])}
+${row('Tokens, in millions', (s) => (t.tokens[s] / 1e6).toFixed(1))}
+</tbody></table></div>
+<p>With the guide it used ${Math.round((t.tokens.with / t.tokens.without - 1) * 100)}% more tokens. The lamp without the guide has no code for a hidden tab, it just comes to rest; and browsers already pause much of what a hidden tab draws. Pictures cannot show whether a game is fun. This is an anecdote with numbers from ${esc(t.date)}, not proof. The briefs, the scores and the limits of this test are in <a href="${esc(t.data)}">one file</a>. Afterwards we added four of the faults they saw to the guide, and have not tested it again.</p>
+</section>`;
+}
+
+export function agentsPage({ tested, skill, files, home, repo }) {
   const body = skill.replace(/^---\n[\s\S]*?\n---\n/, '');
   const from = repo.replace('https://github.com/', '');
   return `<!doctype html>
@@ -60,6 +96,7 @@ ${copy(`DISABLE_TELEMETRY=1 npx skills add ${from} --skill build-3d`, 'Copy the 
 <p>For Claude Code, Codex, Cursor and others. The installer is made by Vercel and reports its use to them; the first word of the command turns that off. The skill itself sends nothing.</p></div>
 </div>
 </section>
+${results({ ...tested, data: `${repo}/blob/main/data/with-without.json` })}
 <section class="paper">
 <article class="slip" id="guide">
 <header><h2>What your agent reads</h2><p>This page, word for word, and the lists below it when a step needs them. <a href="../llms.txt">Plain text</a></p></header>

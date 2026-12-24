@@ -3,6 +3,8 @@ import assert from 'node:assert/strict';
 import { page, topTools, priceOf } from '../site/page.mjs';
 import { agentsPage } from '../site/agents.mjs';
 import { askFor } from '../lib/guide.mjs';
+import { existsSync, readFileSync } from 'node:fs';
+import path from 'node:path';
 import { readData } from '../lib/files.mjs';
 import { ROOT } from '../lib/root.mjs';
 
@@ -278,7 +280,9 @@ test('the shop has a way to the page for agents at the very top, and the line to
 
 const guide = '---\nname: build-3d\ndescription: Chooses a <way>.\n---\n\n# Build in 3D\n\nUse **care** and `npm i <x>`. Read `references/a.md`.\n\n## 1. Choose\n\n1. One\n2. Two\n\n- A [link](https://example.test/a)\n\n| Way | Good |\n|---|---|\n| **Code** | small |\n';
 const files = [{ name: 'a.md', title: 'Free tools', size: 2000 }];
-const agents = () => agentsPage({ skill: guide, files, home: 'https://shop.example.test/', repo: 'https://github.com/ann/shop' });
+const judge = (pair, better, asked = 8) => ({ pair, better, with: { asked, look: 7, faults: 7, worst: 'Too <dark>.' }, without: { asked: 6, look: 8, faults: 7, worst: 'Crowded.' } });
+const tested = { date: '2026-12-25', made_by: 'Model 5', briefs: { lamp: 'A page for a lamp.', drone: 'A small game.', greenhouse: 'A film.' }, minutes: { with: 90, without: 91 }, tokens: { with: 4000000, without: 3000000 }, errors: { with: 0, without: 3 }, too_wide: { with: 0, without: 1 }, hidden: { with: ['lamp', 'drone'], without: [] }, calm: { with: ['lamp', 'drone'], without: ['lamp'] }, asked: [{ request: 'A <cup>', guide: true, did: 'Offered three ways.', quote: 'reply yes' }, { request: 'A <cup>', guide: false, did: 'Built one page.', quote: 'is built' }], judges: [judge('lamp', 'with'), judge('lamp', 'without'), judge('drone', 'no difference'), judge('greenhouse', 'without', 5)] };
+const agents = () => agentsPage({ tested, skill: guide, files, home: 'https://shop.example.test/', repo: 'https://github.com/ann/shop' });
 
 test('the page for agents shows the whole guide as real markup, and nothing in it can become markup by itself', () => {
   const html = agents();
@@ -305,4 +309,41 @@ test('the line keeps the person in charge and says what to do when the page cann
   assert.match(line, /https:\/\/shop\.example\.test\/llms\.txt/);
   assert.match(line, /My instructions and your safety rules come first/);
   assert.match(line, /can’t read it, tell me/);
+});
+
+test('the test of the guide is told as it came out, also when the guide loses', () => {
+  const html = agents().split('id="tested"')[1].split('</section>')[0];
+  const text = html.replace(/<[^>]*>/g, ' ').replace(/\s+/g, ' ');
+  assert.match(text, /Four other agents.*One chose the build with the guide, two the build without, and one saw no difference/);
+  assert.match(text, /Did what was asked 7\.3 6\.0/);
+  assert.match(text, /How good it looks 7\.0 8\.0/);
+  assert.match(text, /Errors on opening 0 3 Wider than a phone 0 1 Stops drawing when told its tab is hidden 2 of 2 0 of 2/);
+  assert.match(text, /Moves less for people who ask for it 2 of 2 1 of 2/);
+  assert.match(text, /Minutes, with waiting 90 91 Tokens, in millions 4\.0 3\.0/);
+  assert.match(text, /33% more/);
+  assert.match(html, /Too &lt;dark&gt;\./);
+  const pictures = [...html.matchAll(/<img src="\.\.\/([^"]+)"/g)].map((m) => m[1]);
+  assert.equal(pictures.length, 6);
+  for (const p of pictures) assert.ok(existsSync(path.join(ROOT, 'site', p)), p);
+  assert.match(text, /A &lt;cup&gt; With the guide Offered three ways\. “reply yes” Without it Built one page\. “is built”/);
+});
+
+test('the fixed words about the test fit the numbers we publish', () => {
+  const t = readData(ROOT, 'with-without');
+  const votes = (side) => t.judges.filter((j) => j.better === side).length;
+  assert.ok(votes('with') <= votes('without'), 'the page says it did not look better');
+  assert.ok(t.tokens.with > t.tokens.without, 'the page says more tokens');
+  assert.equal(t.judges.length, 9, 'the README says nine judges');
+});
+
+test('the page for agents and the shop share only the styles they mean to share', () => {
+  const used = (html) => new Set([...html.matchAll(/class="([^"]*)"/g)].flatMap((m) => m[1].split(/\s+/)));
+  const labels = ['tested', 'shared', 'claimed', 'tools', 'mystery'];
+  const shop = used(build(labels.map((label, i) => entry(String(i), { label, recipe: { quote: 'q', link: 'https://example.test/r' } }))));
+  const read = (f) => readFileSync(path.join(ROOT, 'site', f), 'utf8');
+  const scripts = [read('src/main.js'), read('src/shop.js')].join('\n');
+  for (const [, words] of read('page.mjs').matchAll(/class="((?:\$\{[^}]*\}|[^"])*)"/g)) for (const w of words.match(/[\w-]+/g) ?? []) shop.add(w);
+  for (const [words] of scripts.matchAll(/classList\.\w+\([^)]*\)|className = [^;]*/g)) for (const w of words.match(/(?<=')[\w-]+(?=')/g) ?? []) shop.add(w);
+  for (const name of [...labels, 'took', 'shut', 'lit', 'post']) assert.ok(shop.has(name), name);
+  assert.deepEqual([...used(agents())].filter((c) => shop.has(c)).sort(), ['bill', 'button', 'lead', 'sides', 'skip', 'slip']);
 });

@@ -1,0 +1,220 @@
+{
+  "date": "2026-12-25",
+  "made_by": "Claude Sonnet 5.6",
+  "judges": [
+    {
+      "pair": "lamp",
+      "better": "no difference",
+      "with": {
+        "asked": 9,
+        "look": 8,
+        "faults": 8,
+        "worst": "The first screen is so dark before the switch is pressed that the base and arm nearly disappear."
+      },
+      "without": {
+        "asked": 9,
+        "look": 8,
+        "faults": 7,
+        "worst": "While scrolling, the lamp’s arm runs behind the words, and on a phone the cards hide much of the lamp."
+      }
+    },
+    {
+      "pair": "lamp",
+      "better": "with",
+      "with": {
+        "asked": 9,
+        "look": 8,
+        "faults": 7,
+        "worst": "The first screen shows the unlit lamp so dark that the base and arm almost disappear."
+      },
+      "without": {
+        "asked": 9,
+        "look": 7,
+        "faults": 6,
+        "worst": "On the phone the text cards cover much of the lamp."
+      }
+    },
+    {
+      "pair": "lamp",
+      "better": "without",
+      "with": {
+        "asked": 9,
+        "look": 8,
+        "faults": 7,
+        "worst": "Before it is switched on, the lamp is so dim that the base and arm nearly disappear."
+      },
+      "without": {
+        "asked": 9,
+        "look": 8,
+        "faults": 7,
+        "worst": "The arm runs straight into the words, and on the phone the cards cover much of the lamp."
+      }
+    },
+    {
+      "pair": "drone",
+      "better": "no difference",
+      "with": {
+        "asked": 9,
+        "look": 8,
+        "faults": 7,
+        "worst": "The screen is crowded, and the touch controls also show on the laptop."
+      },
+      "without": {
+        "asked": 8,
+        "look": 8,
+        "faults": 8,
+        "worst": "The drone reads as a muddy blob, and it is harder to tell where to go."
+      }
+    },
+    {
+      "pair": "drone",
+      "better": "no difference",
+      "with": {
+        "asked": 9,
+        "look": 7,
+        "faults": 7,
+        "worst": "Timer, list, map, buttons and banners crowd the view, and the touch controls also sit on the laptop screen."
+      },
+      "without": {
+        "asked": 8,
+        "look": 8,
+        "faults": 8,
+        "worst": "The drone reads as a muddy red-and-white blob."
+      }
+    },
+    {
+      "pair": "drone",
+      "better": "with",
+      "with": {
+        "asked": 9,
+        "look": 8,
+        "faults": 7,
+        "worst": "The phone screen is crowded, and the touch controls also show on the laptop."
+      },
+      "without": {
+        "asked": 8,
+        "look": 8,
+        "faults": 8,
+        "worst": "The drone is hard to read against what is behind it."
+      }
+    },
+    {
+      "pair": "greenhouse",
+      "better": "without",
+      "with": {
+        "asked": 8,
+        "look": 6,
+        "faults": 6,
+        "worst": "The cliff has smeared, banded textures and lumpy shapes."
+      },
+      "without": {
+        "asked": 7,
+        "look": 8,
+        "faults": 6,
+        "worst": "The bright reflection on the water sits to the right of the sun instead of beneath it."
+      }
+    },
+    {
+      "pair": "greenhouse",
+      "better": "no difference",
+      "with": {
+        "asked": 8,
+        "look": 7,
+        "faults": 7,
+        "worst": "The cliff has smeared, banded textures that look like carved wood."
+      },
+      "without": {
+        "asked": 7,
+        "look": 8,
+        "faults": 7,
+        "worst": "The turn of the plants is hard to see, because the flowers are small and dark at first."
+      }
+    },
+    {
+      "pair": "greenhouse",
+      "better": "no difference",
+      "with": {
+        "asked": 8,
+        "look": 6,
+        "faults": 7,
+        "worst": "The cliff looks like stretched, striped texture on lumpy solids."
+      },
+      "without": {
+        "asked": 7,
+        "look": 7,
+        "faults": 6,
+        "worst": "The sun’s reflection on the water does not line up with the sun."
+      }
+    }
+  ],
+  "briefs": {
+    "lamp": "A landing page for a small company that sells one hand-made desk lamp called Lumo. The lamp is in 3D and visitors can look at it from different sides and switch it on. It has to make people want the lamp. It must work on a phone.",
+    "drone": "A tiny 3D game in the browser: you are a delivery drone in a small town and bring five parcels to five roofs before the time runs out. It should be fun for two minutes and nice to look at. It must be playable on a phone.",
+    "greenhouse": "A film of eight seconds, 1080 by 1080, without sound, made from code: a glass greenhouse on a cliff at sunrise, and the plants inside slowly turn to the light."
+  },
+  "minutes": {
+    "with": 96,
+    "without": 100
+  },
+  "tokens": {
+    "with": 9052949,
+    "without": 7924150
+  },
+  "hidden": {
+    "with": [
+      "lamp",
+      "drone"
+    ],
+    "without": [
+      "lamp"
+    ]
+  },
+  "calm": {
+    "with": [
+      "lamp",
+      "drone"
+    ],
+    "without": [
+      "lamp"
+    ]
+  },
+  "asked": [
+    {
+      "request": "I run a small coffee shop and I want a landing page with a 3D cup.",
+      "guide": true,
+      "did": "Offered three ways, named its pick, and waited. Nothing was built or installed.",
+      "quote": "To start, reply “yes, 1” (or 2 or 3)."
+    },
+    {
+      "request": "I run a small coffee shop and I want a landing page with a 3D cup.",
+      "guide": false,
+      "did": "Built one page straight away, in three minutes, and then listed what to replace.",
+      "quote": "Your landing page is built"
+    },
+    {
+      "request": "I want a ten-second 3D film of a red bicycle for our shop’s social media. We are twelve people in the company.",
+      "guide": true,
+      "did": "Offered two ways, waited, and left out a tool that would have cost this company money.",
+      "quote": "I left out Remotion, another code-based video tool. With twelve people you’d need a paid company licence"
+    }
+  ],
+  "errors": {
+    "with": 0,
+    "without": 0
+  },
+  "too_wide": {
+    "with": 0,
+    "without": 0
+  },
+  "notes": [
+    "Builders were told that nobody could answer, to decide themselves, and to stop after 45 minutes. All six shared one lock for heavy work, so the minutes include waiting.",
+    "Every builder had the same general working rules of our machine. The lamp and the coffee cup without the guide were made by agents that also used a design skill they found there.",
+    "Hidden: the page was told that its tab was hidden, and its draw calls were counted for five seconds. The lamp made without the guide has no code for it, but comes to rest by itself. Our first script waited only 0.3 seconds and still saw it drawing; we counted again for longer, all four the same way.",
+    "Pictures: one script took them all the same way. The lamps were photographed once more, switched on, on a freshly opened page, both the same way, because the first script had switched one of them off again.",
+    "The agents in \"asked\" also got an empty folder and three rules: work only there, no commits, no team procedures. They were told that the person was there and would read the answer. The bicycle was not tried without the guide.",
+    "Tokens: everything each builder read and wrote over all its requests, from its own log. Most of it is the same text read again from the cache at every step; without that it is 577,955 with the guide and 491,272 without.",
+    "Judges, builders and the agents in \"asked\" were all the same model.",
+    "The worst faults are the judges’ words, shortened.",
+    "After the test four faults the judges saw were added to the guide: a first screen too dark, stretched texture, touch controls on a laptop, a reflection beside its light. The guide was not tested again after that."
+  ]
+}

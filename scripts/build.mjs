@@ -85,8 +85,9 @@ writeFileSync(path.join(out, 'licenses.txt'), ['The shop', licencesOf([...packag
 writeFileSync(path.join(out, 'index.html'), html);
 const skill = readFileSync(at(GUIDE, 'SKILL.md'), 'utf8');
 const lists = readdirSync(at(GUIDE, 'references')).map((name) => ({ name, text: readFileSync(at(GUIDE, 'references', name), 'utf8') }));
+cpSync(at('site/tested'), path.join(out, 'tested'), { recursive: true });
 cpSync(at(GUIDE, 'references'), path.join(out, 'guide'), { recursive: true });
 writeFileSync(path.join(out, 'llms.txt'), asPage(skill, home));
 mkdirSync(path.join(out, 'agents'));
-writeFileSync(path.join(out, 'agents/index.html'), agentsPage({ skill, files: lists.map(({ name, text }) => ({ name, title: text.match(/^# (.*)$/m)[1], size: Buffer.byteLength(text) })), home, repo }));
+writeFileSync(path.join(out, 'agents/index.html'), agentsPage({ tested: json(at('data/with-without.json')), skill, files: lists.map(({ name, text }) => ({ name, title: text.match(/^# (.*)$/m)[1], size: Buffer.byteLength(text) })), home, repo }));
 console.log(`site/dist: the shop is ${Math.round(everything / 1000)} kB to download, ${combos.length} boxes on the counter`);

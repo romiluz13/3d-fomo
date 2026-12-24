@@ -45,6 +45,8 @@ DISABLE_TELEMETRY=1 npx skills add romiluz13/3d-fomo --skill build-3d
 
 [skills/build-3d](skills/build-3d) is the whole shop as one guide. It offers two or three really different ways with their cost, licence and weak point, waits for a yes, builds, and checks the result by eye. Its lists of recipes, tools and free parts are made from `data/` with `npm run guide`; a test fails when they are out of step. [What an agent reads](https://3dfomo.pages.dev/agents/) is on the site too.
 
+Does it help? We [tested it](https://3dfomo.pages.dev/agents/#tested) and print what came out: with a person there to answer, agents with the guide offered a choice and waited. In a second test, where nobody could answer, nine blind judges did not find the builds made with the guide better looking. The briefs, scores and faults are in [data/with-without.json](data/with-without.json).
+
 ## What the labels mean
 
 | Label | Means |

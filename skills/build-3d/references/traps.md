@@ -52,6 +52,8 @@ Read first: https://www.remotion.dev/docs/three, or https://github.com/heygen-co
 
 - **Remotion:** every movement comes from `useCurrentFrame()`. Several tabs render at once, so anything with its own clock flickers ([source](https://www.remotion.dev/docs/flickering)). In a Three.js scene, that means no `useFrame` for movement ([source](https://www.remotion.dev/docs/three)). Companies of more than three people need a paid licence ([source](https://www.remotion.dev/docs/license/pricing)).
 - **HyperFrames:** its own skill sends its makers a usage note, linked to the account if signed in, unless the person says no. Ask the person first ([source](https://github.com/heygen-com/hyperframes/blob/main/skills/hyperframes/SKILL.md)).
+- When time is short, render the whole film once early, small and rough, so a complete one exists. In our test one film missed its last fix and the other had to guess 56 of its 192 frames, both for lack of time. (Ours)
+- Water shows the light under its source. In one of our test films the reflection stood beside the sun, and two of three judges saw it. (Ours)
 - Encode H.264, `yuv420p`, with `+faststart`, or some phones and browsers show nothing until the end. (Ours)
 - Write to a new file name and check the program's own exit code. A pipe can hide a failed render behind an old film. (Ours)
 - You can measure sound but not hear it: say that nobody has listened yet. (Ours)
