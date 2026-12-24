@@ -1,0 +1,138 @@
+[
+  {
+    "name": "Claude Opus 5.6 and Sonnet 5.6",
+    "job": "coding models",
+    "said": "some of the newest posts here name Opus 5.6",
+    "quote": "two much more intelligent models for coding, analysis, and design",
+    "link": "https://x.com/claudeai/status/2135097185549070631",
+    "date": "2026-12-21"
+  },
+  {
+    "name": "Sound in ChatGPT and Codex",
+    "job": "sound",
+    "said": "effects, ambience and music from the app you code in. We have not read its rights",
+    "quote": "Generate and layer realistic audio effects, ambience, instrumental music, and speech in high-fidelity stereo for your games, videos, and worlds.",
+    "link": "https://x.com/OpenAIDevs/status/2135893530501685493",
+    "date": "2026-12-24"
+  },
+  {
+    "name": "Hy World 3",
+    "job": "world model",
+    "said": "text or pictures become a 3D world you can edit in Blender. We have not read its price or terms",
+    "quote": "Turn text or images into a 3D world you can explore and edit.",
+    "link": "https://x.com/TencentHunyuan/status/2135300770920833390",
+    "date": "2026-12-22"
+  },
+  {
+    "name": "Angelo 3.3.2",
+    "job": "3D program",
+    "said": "Blender 5.3.1 with more tools and an agent built in. Free, and $39 a seat a month for a studio team",
+    "quote": "Free, open-source 3D studio built on Blender 5.3.1",
+    "link": "https://angelo.studio/download",
+    "date": "2026-12-24"
+  },
+  {
+    "name": "blender-anything 0.1.1",
+    "job": "agent skill",
+    "said": "film a place on your phone and rebuild it in Blender at real size. A beta, MIT",
+    "quote": "Film a place on your phone, get it back in Blender at real size.",
+    "link": "https://github.com/TiElixir/blender-anything",
+    "date": "2026-12-24"
+  },
+  {
+    "name": "rust-blender-mcp 0.7.0",
+    "job": "connector",
+    "said": "lets your agent drive Blender, written to be fast. Apache-2.0",
+    "quote": "Blender MCP, in Rust.",
+    "link": "https://github.com/EL4CTEO/rust-blender-mcp/releases/tag/v0.7.0",
+    "date": "2026-12-23"
+  },
+  {
+    "name": "Baku 0.7.5",
+    "job": "Blender for agents",
+    "said": "Blender without a window, and scene steps an agent can take back. GPL-3.0",
+    "quote": "agents get a confined language, exact rollback and snapshots in a headless Blender that stays warm",
+    "link": "https://github.com/anomalyco/baku",
+    "date": "2026-12-18"
+  },
+  {
+    "name": "Gaussian Splat Lite 2.0",
+    "job": "splat library",
+    "said": "shows captured places in Three.js r188 or newer. Apache-2.0",
+    "quote": "Raised the minimum Three.js version to r188",
+    "link": "https://github.com/WilliamLiu-1997/Gaussian-Splat-Lite/releases/tag/v2.0.0",
+    "date": "2026-12-21"
+  },
+  {
+    "name": "mote",
+    "job": "splat engine",
+    "said": "a whole planet drawn from code. MIT, and desktop Chrome or Edge only",
+    "quote": "a WebGPU engine that draws whole worlds as Gaussian splats made straight from a density field",
+    "link": "https://github.com/3merillon/mote",
+    "date": "2026-12-19"
+  },
+  {
+    "name": "Seedance 2.6",
+    "job": "video model",
+    "said": "a launch offer for a limited time, from $0.053 a second on Dreamina",
+    "quote": "Seedance 2.6 starts at $0.053/sec",
+    "link": "https://x.com/dreamina_ai/status/2133910285727756380",
+    "date": "2026-12-18"
+  },
+  {
+    "name": "Kling 4.5 Preview",
+    "job": "video model",
+    "said": "open to everyone, and your agent can connect to it",
+    "quote": "You can also connect via MCP, CLI or plugins",
+    "link": "https://x.com/Kling_ai/status/2133128956073120079",
+    "date": "2026-12-16"
+  },
+  {
+    "name": "Comfy Tatami",
+    "job": "material model",
+    "said": "one texture picture becomes five material maps, without metalness. Free for paid work, Apache-2.0",
+    "quote": "an open-weight model that turns a texture image into a set of PBR material maps",
+    "link": "https://blog.comfy.org/p/comfy-tatami-open-weight-pbr-material",
+    "date": "2026-12-16"
+  },
+  {
+    "name": "Anime.js 5.1",
+    "job": "animation library",
+    "said": "another way to do what GSAP does here. MIT",
+    "quote": "JavaScript animation engine",
+    "link": "https://github.com/juliangarnier/anime",
+    "date": "2026-12-16"
+  },
+  {
+    "name": "Tripo H3.5",
+    "job": "3D model maker",
+    "said": "3D models meant for printing and games, its maker says",
+    "quote": "Built for 3D printing and game asset workflows.",
+    "link": "https://x.com/tripoai/status/2132853203347587244",
+    "date": "2026-12-15"
+  },
+  {
+    "name": "Lyria 4",
+    "job": "music model",
+    "said": "songs up to five minutes, in AI Studio and the Gemini API",
+    "quote": "generate and extend songs up to 5 min in 48kHz",
+    "link": "https://x.com/GoogleAIStudio/status/2132899664890343450",
+    "date": "2026-12-15"
+  },
+  {
+    "name": "Babylon.js 9.40",
+    "job": "3D engine",
+    "said": "the other big 3D engine for web pages, next to Three.js. No post on our wall names it yet. Apache-2.0",
+    "quote": "a powerful, beautiful, simple, and open game and rendering engine packed into a friendly JavaScript framework",
+    "link": "https://github.com/BabylonJS/Babylon.js",
+    "date": "2026-12-14"
+  },
+  {
+    "name": "Motion 15",
+    "job": "animation library",
+    "said": "moves things in React, Vue and plain JavaScript. MIT",
+    "quote": "A modern animation library for React and JavaScript",
+    "link": "https://github.com/motiondivision/motion",
+    "date": "2026-12-04"
+  }
+]

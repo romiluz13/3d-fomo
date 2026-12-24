@@ -1,0 +1,24 @@
+{
+  "name": "Blender animation rendered to MP4",
+  "stack": [
+    "blender"
+  ],
+  "prompt": "Reuse a Blender Python model of a takeaway noodle box on a counter and render a seamless 7 second loop in EEVEE, 1080x1080 at 30 fps: the flaps fold back with a little overshoot, steam rises, chopsticks fly in, dip, lift noodles, put them back and return to rest, and the box closes. Warm lamp light, soft depth of field on a string of bulbs, a slow camera sway that returns to its start. No live 3D. Render frames in short resumable pieces, encode H.264 yuv420p with faststart under 4 MB, and export one open frame as a still. Look at sample frames before rendering them all.",
+  "machine": "Apple M3 Pro",
+  "commands": [
+    "node render.mjs",
+    "node check.mjs box-mp4"
+  ],
+  "date": "2026-12-24",
+  "good_at": "Soft light, blurred bulbs and steam on any phone, because it is only a video.",
+  "bad_at": "You can’t turn it or touch it, and every change means rendering all 210 frames again.",
+  "sizes": {
+    "total_gzip": 1072292,
+    "files": {
+      "box.mp4": {
+        "bytes": 1074031,
+        "gzip": 1072292
+      }
+    }
+  }
+}

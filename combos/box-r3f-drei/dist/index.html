@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Takeaway noodle box, springy</title>
+<link rel="icon" href="data:,">
+<style>
+  html, body, #root { margin: 0; height: 100%; overflow: hidden; background: #3A1440; }
+  #stage { position: fixed; inset: 0; cursor: grab; touch-action: none; user-select: none; -webkit-tap-highlight-color: transparent; font: 700 16px/1 ui-rounded, "SF Pro Rounded", system-ui, sans-serif; }
+  #stage:active { cursor: grabbing; }
+  #stage:focus { outline: none; }
+  #hint { position: absolute; left: 50%; bottom: 2.5%; translate: -50% 0; padding: 12px 20px; border-radius: 99px; background: #FFC22E; color: #2B1230; box-shadow: 0 5px 0 #A66B12; white-space: nowrap; pointer-events: none; }
+  #stage:focus-visible #hint { outline: 4px solid #FFF6E0; outline-offset: 4px; }
+  #still { position: fixed; inset: 0; width: 100%; height: 100%; object-fit: contain; }
+  [hidden] { display: none !important; }
+</style>
+<div id="root"></div>
+<img id="still" src="./still.webp" alt="An open takeaway noodle box with chopsticks lifting noodles" hidden>
+<script type="module" src="./app.js"></script>

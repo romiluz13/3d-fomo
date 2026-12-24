@@ -1,0 +1,7373 @@
+[
+  {
+    "id": "DanielZambrini-2135352552531108343",
+    "url": "https://x.com/DanielZambrini/status/2135352552531108343",
+    "author": "DanielZambrini",
+    "date": "2026-12-22",
+    "title": "The world through the eyes of a squirrel, all code",
+    "result": "video",
+    "tools": [
+      "claude-opus",
+      "python",
+      "blender"
+    ],
+    "tools_link": "https://x.com/DanielZambrini/status/2135352552531108343",
+    "recipe": {
+      "quote": "All the code is in a follow up post for anyone that wants to check/change it.",
+      "link": "https://x.com/DanielZambrini/status/2135448000948302270"
+    },
+    "demo": null,
+    "likes": 8393,
+    "seen_at": "2026-12-24",
+    "link": {
+      "ok": true,
+      "checked": "2026-12-24",
+      "fails": 0
+    },
+    "gone": false,
+    "tested": null
+  },
+  {
+    "id": "shneural-2125658847323017291",
+    "url": "https://x.com/shneural/status/2125658847323017291",
+    "author": "shneural",
+    "date": "2026-11-25",
+    "title": "Anthropic-style launch video for a fake pelican model",
+    "result": "video",
+    "tools": [
+      "claude-opus",
+      "codex",
+      "minimax-h3"
+    ],
+    "tools_link": "https://x.com/shneural/status/2125660205316976956",
+    "recipe": {
+      "quote": "make a 1:1 Anthropic-style launch video (like Opus 5.5 or Fable) for Pelican 1, a specialized model for generating SVG pelicans on bicycles. make",
+      "link": "https://x.com/shneural/status/2125658847323017291"
+    },
+    "demo": null,
+    "likes": 8031,
+    "seen_at": "2026-12-24",
+    "link": {
+      "ok": true,
+      "checked": "2026-12-24",
+      "fails": 0
+    },
+    "gone": false,
+    "tested": null
+  },
+  {
+    "id": "azakhary-2133222828396724334",
+    "url": "https://x.com/azakhary/status/2133222828396724334",
+    "author": "azakhary",
+    "date": "2026-12-16",
+    "title": "Humanoit: open-source browser digital-human editor",
+    "result": "other",
+    "tools": [
+      "gpt-astra",
+      "three"
+    ],
+    "also": [
+      "Nvidia NeDO"
+    ],
+    "tools_link": "https://x.com/azakhary/status/2133222828396724334",
+    "recipe": null,
+    "demo": null,
+    "likes": 7827,
+    "seen_at": "2026-12-24",
+    "link": {
+      "ok": true,
+      "checked": "2026-12-24",
+      "fails": 0
+    },
+    "gone": false,
+    "tested": null
+  },
+  {
+    "id": "krishnerkar-2131877531280347304",
+    "url": "https://x.com/krishnerkar/status/2131877531280347304",
+    "author": "krishnerkar",
+    "date": "2026-12-12",
+    "title": "Timelapse of 144 years of Sagrada Familia construction",
+    "result": "video",
+    "tools": [
+      "gpt-astra",
+      "blender"
+    ],
+    "tools_link": "https://x.com/krishnerkar/status/2131877531280347304",
+    "recipe": {
+      "quote": "full breakdown with all archival photos, 3d models and everything else used to construct the video is now on github",
+      "link": "https://github.com/krishnerkar/sagrada-familia"
+    },
+    "demo": "https://sagrada.krish.sh",
+    "likes": 7400,
+    "seen_at": "2026-12-24",
+    "link": {
+      "ok": true,
+      "checked": "2026-12-24",
+      "fails": 0
+    },
+    "gone": false,
+    "tested": null
+  },
+  {
+    "id": "LexnLin-2133244776971698626",
+    "url": "https://x.com/LexnLin/status/2133244776971698626",
+    "author": "LexnLin",
+    "date": "2026-12-16",
+    "title": "Cinetic v3 motion design skill launch film",
+    "result": "video",
+    "tools": [
+      "cinetic"
+    ],
+    "tools_link": "https://x.com/LexnLin/status/2133244776971698626",
+    "recipe": {
+      "quote": "I used Cinetic v3 to make this launch video. Just give your agent a prompt or a brief and get a film in code.",
+      "link": "https://github.com/Leonxlnx/cinetic"
+    },
+    "demo": null,
+    "likes": 6419,
+    "seen_at": "2026-12-24",
+    "link": {
+      "ok": true,
+      "checked": "2026-12-24",
+      "fails": 0
+    },
+    "gone": false,
+    "tested": null
+  },
+  {
+    "id": "echtzeittokyo-2132880266549174458",
+    "url": "https://x.com/echtzeittokyo/status/2132880266549174458",
+    "author": "echtzeittokyo",
+    "date": "2026-12-15",
+    "title": "Breakdown: Deckard's Blade Runner apartment rebuilt tile by tile",
+    "result": "video",
+    "tools": [
+      "gpt-astra",
+      "blender",
+      "seedream",
+      "tripo",
+      "unreal"
+    ],
+    "also": [
+      "an MCP server for Blender"
+    ],
+    "tools_link": "https://x.com/echtzeittokyo/status/2132880266549174458",
+    "recipe": {
+      "quote": "Astra 6.3 counted the blocks, solved the film cameras and modeled through MCP in Blender. Props via Seedream →  @tripoai.",
+      "link": "https://x.com/echtzeittokyo/status/2132880266549174458"
+    },
+    "demo": null,
+    "likes": 5943,
+    "seen_at": "2026-12-24",
+    "link": {
+      "ok": true,
+      "checked": "2026-12-24",
+      "fails": 0
+    },
+    "gone": false,
+    "tested": null
+  },
+  {
+    "id": "TokenGremlin-2131539183445446770",
+    "url": "https://x.com/TokenGremlin/status/2131539183445446770",
+    "author": "TokenGremlin",
+    "date": "2026-12-11",
+    "title": "Vesper's Requiem: dark fantasy RPG in one HTML file",
+    "result": "game",
+    "tools": [
+      "gpt-astra",
+      "three",
+      "blender"
+    ],
+    "tools_link": "https://x.com/TokenGremlin/status/2131539183445446770",
+    "recipe": {
+      "quote": "Build a photorealistic, AAA-quality third-person dark fantasy RPG in Three.js, inspired by Elden Ring.",
+      "link": "https://vespers-requiem.tokengremlin.chatgpt.site"
+    },
+    "demo": "https://vespers-requiem.tokengremlin.chatgpt.site/",
+    "likes": 5692,
+    "seen_at": "2026-12-24",
+    "link": {
+      "ok": true,
+      "checked": "2026-12-24",
+      "fails": 0
+    },
+    "gone": false,
+    "tested": null
+  },
+  {
+    "id": "gofelixpy-2132500262023799267",
+    "url": "https://x.com/gofelixpy/status/2132500262023799267",
+    "author": "gofelixpy",
+    "date": "2026-12-14",
+    "title": "Tailfin: open-source browser flight sim on real Earth",
+    "result": "game",
+    "tools": [
+      "gpt-astra",
+      "three",
+      "webgpu"
+    ],
+    "tools_link": "https://x.com/gofelixpy/status/2132500262023799267",
+    "recipe": {
+      "quote": "Source code on GitHub, MIT licensed",
+      "link": "https://github.com/felixpy/tailfin"
+    },
+    "demo": null,
+    "likes": 5096,
+    "seen_at": "2026-12-24",
+    "link": {
+      "ok": true,
+      "checked": "2026-12-24",
+      "fails": 0
+    },
+    "gone": false,
+    "tested": null
+  },
+  {
+    "id": "MengTo-2125995984400654658",
+    "url": "https://x.com/MengTo/status/2125995984400654658",
+    "author": "MengTo",
+    "date": "2026-11-26",
+    "title": "Endless three.js motorcycle ride",
+    "result": "website",
+    "tools": [
+      "gpt-astra",
+      "three"
+    ],
+    "tools_link": "https://x.com/MengTo/status/2125995984400654658",
+    "recipe": null,
+    "demo": "https://threeui.com/cloud-pass",
+    "likes": 5017,
+    "seen_at": "2026-12-24",
+    "link": {
+      "ok": true,
+      "checked": "2026-12-24",
+      "fails": 0
+    },
+    "gone": false,
+    "tested": null
+  },
+  {
+    "id": "eminimnim-2132952592451829777",
+    "url": "https://x.com/eminimnim/status/2132952592451829777",
+    "author": "eminimnim",
+    "date": "2026-12-15",
+    "title": "Fly as an eagle over Tenochtitlan in 1500",
+    "result": "game",
+    "tools": [
+      "gpt-astra",
+      "webgpu"
+    ],
+    "tools_link": "https://x.com/eminimnim/status/2132952592451829777",
+    "recipe": {
+      "quote": "play it here https://nim442.github.io/cdmx-eagle/ entire source code + my original prompts",
+      "link": "https://github.com/nim442/cdmx-eagle"
+    },
+    "demo": "https://nim442.github.io/cdmx-eagle/",
+    "likes": 4966,
+    "seen_at": "2026-12-24",
+    "link": {
+      "ok": true,
+      "checked": "2026-12-24",
+      "fails": 0
+    },
+    "gone": false,
+    "tested": null
+  },
+  {
+    "id": "MengTo-2134258391199690925",
+    "url": "https://x.com/MengTo/status/2134258391199690925",
+    "author": "MengTo",
+    "date": "2026-12-19",
+    "title": "Isometric ARPG built in 7 days, skills open-sourced",
+    "result": "game",
+    "tools": [
+      "gpt-astra",
+      "muse-video",
+      "three",
+      "tripo"
+    ],
+    "tools_link": "https://x.com/MengTo/status/2134258391199690925",
+    "recipe": {
+      "quote": "For the spell vfx, I went from Muse Video 2 to three.js. I made every character in Tripo3D.",
+      "link": "https://github.com/MengTo/Skills#alderford-game-skills"
+    },
+    "demo": null,
+    "likes": 3391,
+    "seen_at": "2026-12-24",
+    "link": {
+      "ok": true,
+      "checked": "2026-12-24",
+      "fails": 0
+    },
+    "gone": false,
+    "tested": null
+  },
+  {
+    "id": "Alex_Vainshtein-2134643403908432040",
+    "url": "https://x.com/Alex_Vainshtein/status/2134643403908432040",
+    "author": "Alex_Vainshtein",
+    "date": "2026-12-20",
+    "title": "Deep Orbit: photoreal zero-gravity salvage game slice",
+    "result": "game",
+    "tools": [
+      "gpt-astra",
+      "claude-opus",
+      "unreal",
+      "blender",
+      "codex",
+      "claude-code"
+    ],
+    "tools_link": "https://x.com/Alex_Vainshtein/status/2134672137956807125",
+    "recipe": {
+      "quote": "Most of the 3D assets were generated from scratch using AI-written Blender Python scripts, with procedural materials and custom Unreal shaders.",
+      "link": "https://github.com/Freesoul1982/deep-orbit-ghost-fleet-prompt"
+    },
+    "demo": null,
+    "likes": 3387,
+    "seen_at": "2026-12-24",
+    "link": {
+      "ok": true,
+      "checked": "2026-12-24",
+      "fails": 0
+    },
+    "gone": false,
+    "tested": null
+  },
+  {
+    "id": "just_nikhil01-2132100460861628887",
+    "url": "https://x.com/just_nikhil01/status/2132100460861628887",
+    "author": "just_nikhil01",
+    "date": "2026-12-13",
+    "title": "Opus 5.6 launch video made with Astra",
+    "result": "video",
+    "tools": [
+      "gpt-astra"
+    ],
+    "tools_link": "https://x.com/just_nikhil01/status/2132100460861628887",
+    "recipe": {
+      "quote": "I want you to make a launch video for Claude Opus 5.6, their hypothetical next frontier model. The video should have the exact same",
+      "link": "https://x.com/just_nikhil01/status/2132100460861628887"
+    },
+    "demo": null,
+    "likes": 3208,
+    "seen_at": "2026-12-24",
+    "link": {
+      "ok": true,
+      "checked": "2026-12-24",
+      "fails": 0
+    },
+    "gone": false,
+    "tested": null
+  },
+  {
+    "id": "norio-2132064425373016086",
+    "url": "https://x.com/norio/status/2132064425373016086",
+    "author": "norio",
+    "date": "2026-12-13",
+    "title": "Rainy Japanese alley, photoreal three.js scene",
+    "result": "website",
+    "tools": [
+      "gpt-astra",
+      "three"
+    ],
+    "tools_link": "https://x.com/norio/status/2132064425373016086",
+    "recipe": {
+      "quote": "Using Three.js, implement a complete, fully coded 3D scene that runs in real time in a browser, using HDR-capable global illumination",
+      "link": "https://x.com/norio/status/2132064425373016086"
+    },
+    "demo": null,
+    "likes": 2991,
+    "seen_at": "2026-12-24",
+    "link": {
+      "ok": true,
+      "checked": "2026-12-24",
+      "fails": 0
+    },
+    "gone": false,
+    "tested": null
+  },
+  {
+    "id": "xikhar-2129317488941048166",
+    "url": "https://x.com/xikhar/status/2129317488941048166",
+    "author": "xikhar",
+    "date": "2026-12-05",
+    "title": "Paper Odyssey papercraft three.js world",
+    "result": "video",
+    "tools": [
+      "claude-opus",
+      "three",
+      "fal"
+    ],
+    "tools_link": "https://x.com/xikhar/status/2129317488941048166",
+    "recipe": {
+      "quote": "Try it: npx skills add xikhar/papercraft",
+      "link": "https://x.com/xikhar/status/2129317488941048166"
+    },
+    "demo": null,
+    "likes": 2967,
+    "seen_at": "2026-12-24",
+    "link": {
+      "ok": true,
+      "checked": "2026-12-24",
+      "fails": 0
+    },
+    "gone": false,
+    "tested": null
+  },
+  {
+    "id": "chazm_ball-2134099668636160373",
+    "url": "https://x.com/chazm_ball/status/2134099668636160373",
+    "author": "chazm_ball",
+    "date": "2026-12-19",
+    "title": "Day 1 of a first-person French Revolution game",
+    "result": "game",
+    "tools": [
+      "gpt-astra",
+      "higgsfield",
+      "nano-banana",
+      "blender",
+      "humanoit",
+      "mixamo",
+      "kling",
+      "unreal"
+    ],
+    "tools_link": "https://x.com/chazm_ball/status/2134100694156161136",
+    "recipe": null,
+    "demo": null,
+    "likes": 2894,
+    "seen_at": "2026-12-24",
+    "link": {
+      "ok": true,
+      "checked": "2026-12-24",
+      "fails": 0
+    },
+    "gone": false,
+    "tested": null
+  },
+  {
+    "id": "JackWoth98-2130355135712743776",
+    "url": "https://x.com/JackWoth98/status/2130355135712743776",
+    "author": "JackWoth98",
+    "date": "2026-12-08",
+    "title": "Open-sourced scroll parallax skill with demo",
+    "result": "website",
+    "tools": [
+      "nano-banana",
+      "nano-banana-parallax"
+    ],
+    "tools_link": "https://x.com/JackWoth98/status/2130355135712743776",
+    "recipe": {
+      "quote": "npx skills add google-gemini/demolab --skill nano-banana-parallax",
+      "link": "https://github.com/google-gemini/demolab/blob/main/skills/nano-banana-parallax/"
+    },
+    "demo": null,
+    "likes": 2349,
+    "seen_at": "2026-12-24",
+    "link": {
+      "ok": true,
+      "checked": "2026-12-24",
+      "fails": 0
+    },
+    "gone": false,
+    "tested": null
+  },
+  {
+    "id": "socialwithaayan-2132460956869705833",
+    "url": "https://x.com/socialwithaayan/status/2132460956869705833",
+    "author": "socialwithaayan",
+    "date": "2026-12-14",
+    "title": "Giant creatures in Paris, blockbuster-style footage",
+    "result": "video",
+    "tools": [
+      "gpt-astra",
+      "seedance",
+      "fishcreative"
+    ],
+    "tools_link": "https://x.com/socialwithaayan/status/2132460956869705833",
+    "recipe": {
+      "quote": "Image 1 (Snorlax Character Reference Sheet) Three-panel creature concept art turnaround sheet",
+      "link": "https://x.com/socialwithaayan/status/2132460956869705833"
+    },
+    "demo": null,
+    "likes": 2341,
+    "seen_at": "2026-12-24",
+    "link": {
+      "ok": true,
+      "checked": "2026-12-24",
+      "fails": 0
+    },
+    "gone": false,
+    "tested": null
+  },
+  {
+    "id": "kevin_t_ngo-2130000845865697423",
+    "url": "https://x.com/kevin_t_ngo/status/2130000845865697423",
+    "author": "kevin_t_ngo",
+    "date": "2026-12-07",
+    "title": "Technical breakdown of an anime shooter game",
+    "result": "game",
+    "tools": [
+      "fal",
+      "claude-fable",
+      "gemini-neon"
+    ],
+    "tools_link": "https://x.com/kevin_t_ngo/status/2130000845865697423",
+    "recipe": null,
+    "demo": null,
+    "likes": 2137,
+    "seen_at": "2026-12-24",
+    "link": {
+      "ok": true,
+      "checked": "2026-12-24",
+      "fails": 0
+    },
+    "gone": false,
+    "tested": null
+  },
+  {
+    "id": "RezAIT00-2129648692613234759",
+    "url": "https://x.com/RezAIT00/status/2129648692613234759",
+    "author": "RezAIT00",
+    "date": "2026-12-06",
+    "title": "Living city on a music box cylinder, synthesized song",
+    "result": "video",
+    "tools": [
+      "claude-sonnet",
+      "claude-opus"
+    ],
+    "tools_link": "https://x.com/RezAIT00/status/2129648692613234759",
+    "recipe": {
+      "quote": "Prompt + source",
+      "link": "https://github.com/RezAIT00/agent-demos/tree/main/prompts/music-box-city"
+    },
+    "demo": null,
+    "likes": 2012,
+    "seen_at": "2026-12-24",
+    "link": {
+      "ok": true,
+      "checked": "2026-12-24",
+      "fails": 0
+    },
+    "gone": false,
+    "tested": null
+  },
+  {
+    "id": "PJaccetturo-2131033699370360918",
+    "url": "https://x.com/PJaccetturo/status/2131033699370360918",
+    "author": "PJaccetturo",
+    "date": "2026-12-10",
+    "title": "Castless Blender previz, Seedance adds the actors",
+    "result": "video",
+    "tools": [
+      "claude",
+      "blender",
+      "seedance",
+      "dreamina"
+    ],
+    "tools_link": "https://x.com/PJaccetturo/status/2131033699370360918",
+    "recipe": {
+      "quote": "We render every scene with NO characters, then let Seedance add the actors.",
+      "link": "https://x.com/PJaccetturo/status/2131033699370360918"
+    },
+    "demo": null,
+    "likes": 1875,
+    "seen_at": "2026-12-24",
+    "link": {
+      "ok": true,
+      "checked": "2026-12-24",
+      "fails": 0
+    },
+    "gone": false,
+    "tested": null
+  },
+  {
+    "id": "seeconvm-2135858026498428935",
+    "url": "https://x.com/seeconvm/status/2135858026498428935",
+    "author": "seeconvm",
+    "date": "2026-12-23",
+    "title": "Motion-design skill demo for Claude",
+    "result": "video",
+    "tools": [
+      "claude-opus",
+      "claude-code",
+      "motion-studio"
+    ],
+    "tools_link": "https://x.com/seeconvm/status/2135858026498428935",
+    "recipe": {
+      "quote": "open the site → paste this post → send the skill to Claude",
+      "link": "https://senyo-labs.xyz/motion-studio"
+    },
+    "demo": null,
+    "likes": 2093,
+    "seen_at": "2026-12-24",
+    "link": {
+      "ok": true,
+      "checked": "2026-12-24",
+      "fails": 0
+    },
+    "gone": false,
+    "tested": null
+  },
+  {
+    "id": "baran__robin-2131546810984603878",
+    "url": "https://x.com/baran__robin/status/2131546810984603878",
+    "author": "baran__robin",
+    "date": "2026-12-12",
+    "title": "Higgsfield launch video made in 26 minutes",
+    "result": "video",
+    "tools": [
+      "gpt-astra"
+    ],
+    "tools_link": "https://x.com/baran__robin/status/2131546810984603878",
+    "recipe": {
+      "quote": "Create a 30s launch film for [BRAND] using code-driven motion graphics. Use [URL] for logos, colors, product visuals, UI and videos.",
+      "link": "https://x.com/baran__robin/status/2131546810984603878"
+    },
+    "demo": null,
+    "likes": 1741,
+    "seen_at": "2026-12-24",
+    "link": {
+      "ok": true,
+      "checked": "2026-12-24",
+      "fails": 0
+    },
+    "gone": false,
+    "tested": null
+  },
+  {
+    "id": "finnardley-2130020516262019548",
+    "url": "https://x.com/finnardley/status/2130020516262019548",
+    "author": "finnardley",
+    "date": "2026-12-07",
+    "title": "Claude wired into Blender to render 3D shorts locally",
+    "result": "video",
+    "tools": [
+      "claude",
+      "blender"
+    ],
+    "tools_link": "https://x.com/finnardley/status/2130020516262019548",
+    "recipe": null,
+    "demo": null,
+    "likes": 1704,
+    "seen_at": "2026-12-24",
+    "link": {
+      "ok": true,
+      "checked": "2026-12-24",
+      "fails": 0
+    },
+    "gone": false,
+    "tested": null
+  },
+  {
+    "id": "chetanankola-2133864895154393451",
+    "url": "https://x.com/chetanankola/status/2133864895154393451",
+    "author": "chetanankola",
+    "date": "2026-12-18",
+    "title": "WebGPU ocean scene with live control panel",
+    "result": "website",
+    "tools": [
+      "gpt-astra",
+      "three",
+      "webgpu",
+      "codex"
+    ],
+    "tools_link": "https://x.com/chetanankola/status/2133864895154393451",
+    "recipe": {
+      "quote": "Expose all meaningful parameters as live controls, group them by feature, and let me save presets",
+      "link": "https://x.com/chetanankola/status/2133864895154393451"
+    },
+    "demo": null,
+    "likes": 1692,
+    "seen_at": "2026-12-24",
+    "link": {
+      "ok": true,
+      "checked": "2026-12-24",
+      "fails": 0
+    },
+    "gone": false,
+    "tested": null
+  },
+  {
+    "id": "diegocabezas01-2129638501801144751",
+    "url": "https://x.com/diegocabezas01/status/2129638501801144751",
+    "author": "diegocabezas01",
+    "date": "2026-12-06",
+    "title": "Cutaway city block diorama over a night subway station",
+    "result": "website",
+    "tools": [
+      "gpt-astra"
+    ],
+    "tools_link": "https://x.com/diegocabezas01/status/2129638501801144751",
+    "recipe": {
+      "quote": "Build a cinematic, photorealistic 3D diorama of a city block cut open to show the subway station beneath it",
+      "link": "https://x.com/diegocabezas01/status/2129638501801144751"
+    },
+    "demo": null,
+    "likes": 1644,
+    "seen_at": "2026-12-24",
+    "link": {
+      "ok": true,
+      "checked": "2026-12-24",
+      "fails": 0
+    },
+    "gone": false,
+    "tested": null
+  },
+  {
+    "id": "dkundel-2131537806073684464",
+    "url": "https://x.com/dkundel/status/2131537806073684464",
+    "author": "dkundel",
+    "date": "2026-12-11",
+    "title": "Drive through sunset forest, renderer written from scratch",
+    "result": "video",
+    "tools": [
+      "gpt-astra"
+    ],
+    "also": [
+      "C++"
+    ],
+    "tools_link": "https://x.com/dkundel/status/2131537806073684464",
+    "recipe": {
+      "quote": "Can you render a 40 second clip of driving through a sparse forest",
+      "link": "https://x.com/dkundel/status/2131537806073684464"
+    },
+    "demo": null,
+    "likes": 1471,
+    "seen_at": "2026-12-24",
+    "link": {
+      "ok": true,
+      "checked": "2026-12-24",
+      "fails": 0
+    },
+    "gone": false,
+    "tested": null
+  },
+  {
+    "id": "w1379_-2133134972399784318",
+    "url": "https://x.com/w1379_/status/2133134972399784318",
+    "author": "w1379_",
+    "date": "2026-12-16",
+    "title": "Edinburgh Old Town rebuilt in Blender, 14-shot film",
+    "result": "video",
+    "tools": [
+      "gpt-astra",
+      "blender",
+      "codex",
+      "python"
+    ],
+    "tools_link": "https://x.com/w1379_/status/2133520764506980817",
+    "recipe": {
+      "quote": "Full 3D project:  https://github.com/w1379/Edinburgh-Through-the-Lens … My original prompt:",
+      "link": "https://github.com/w1379/Edinburgh-Through-the-Lens"
+    },
+    "demo": null,
+    "likes": 1356,
+    "seen_at": "2026-12-24",
+    "link": {
+      "ok": true,
+      "checked": "2026-12-24",
+      "fails": 0
+    },
+    "gone": false,
+    "tested": null
+  },
+  {
+    "id": "BlendiByl-2134358303241384348",
+    "url": "https://x.com/BlendiByl/status/2134358303241384348",
+    "author": "BlendiByl",
+    "date": "2026-12-19",
+    "title": "Video-model motion recreated on 3D rigs, playable",
+    "result": "game",
+    "tools": [
+      "kling",
+      "seedance",
+      "gpt-astra",
+      "meshy",
+      "three"
+    ],
+    "tools_link": "https://x.com/BlendiByl/status/2134358308332986708",
+    "recipe": {
+      "quote": "Playable demo, source code and a technical breakdown below",
+      "link": "https://patch.gg/blendi/motion-lab"
+    },
+    "demo": "https://patch.gg/blendi/motion-lab",
+    "likes": 1254,
+    "seen_at": "2026-12-24",
+    "link": {
+      "ok": true,
+      "checked": "2026-12-24",
+      "fails": 0
+    },
+    "gone": false,
+    "tested": null
+  },
+  {
+    "id": "pradeepXkapoor-2135257487913910450",
+    "url": "https://x.com/pradeepXkapoor/status/2135257487913910450",
+    "author": "pradeepXkapoor",
+    "date": "2026-12-22",
+    "title": "One square metre: interactive three.js scenes",
+    "result": "website",
+    "tools": [
+      "gpt-astra",
+      "three"
+    ],
+    "tools_link": "https://x.com/pradeepXkapoor/status/2135257487913910450",
+    "recipe": {
+      "quote": "Made with GPT Astra 6.3, full prompt in replies. Feed those to your agents and remix!",
+      "link": "https://x.com/pradeepXkapoor/status/2135257490078233082"
+    },
+    "demo": "https://one-square-metre.lazypers.chatgpt.site",
+    "likes": 1226,
+    "seen_at": "2026-12-24",
+    "link": {
+      "ok": true,
+      "checked": "2026-12-24",
+      "fails": 0
+    },
+    "gone": false,
+    "tested": null
+  },
+  {
+    "id": "MengTo-2130548559766593564",
+    "url": "https://x.com/MengTo/status/2130548559766593564",
+    "author": "MengTo",
+    "date": "2026-12-09",
+    "title": "27-min tutorial: 3D Mac app with three.js",
+    "result": "video",
+    "tools": [
+      "three",
+      "claude-opus"
+    ],
+    "also": [
+      "REA",
+      "Mobbin",
+      "Blender skills",
+      "dream-loop"
+    ],
+    "tools_link": "https://x.com/MengTo/status/2130548559766593564",
+    "recipe": {
+      "quote": "I recorded a 27-min tutorial on how I built a 3D mac app with three.js and Opus 5.5",
+      "link": "https://youtu.be/aSYzO2FGMpU"
+    },
+    "demo": null,
+    "likes": 1204,
+    "seen_at": "2026-12-24",
+    "link": {
+      "ok": true,
+      "checked": "2026-12-24",
+      "fails": 0
+    },
+    "gone": false,
+    "tested": null
+  },
+  {
+    "id": "vladkrutenyuk-2126703284819751200",
+    "url": "https://x.com/vladkrutenyuk/status/2126703284819751200",
+    "author": "vladkrutenyuk",
+    "date": "2026-11-28",
+    "title": "Octahedral tree impostors demo with full source",
+    "result": "website",
+    "tools": [
+      "three",
+      "kvyverse",
+      "claude-opus",
+      "blender",
+      "webgpu"
+    ],
+    "also": [
+      "an MCP server for Blender"
+    ],
+    "tools_link": "https://x.com/vladkrutenyuk/status/2126703284819751200",
+    "recipe": null,
+    "demo": "https://kvyverse.com/octahedral-tree-impostors",
+    "likes": 1166,
+    "seen_at": "2026-12-24",
+    "link": {
+      "ok": true,
+      "checked": "2026-12-24",
+      "fails": 0
+    },
+    "gone": false,
+    "tested": null
+  },
+  {
+    "id": "semichenkko-2134801075806830611",
+    "url": "https://x.com/semichenkko/status/2134801075806830611",
+    "author": "semichenkko",
+    "date": "2026-12-21",
+    "title": "Photoreal late-1980s metro carriage, first vs final prompt",
+    "result": "video",
+    "tools": [
+      "gpt-astra",
+      "blender"
+    ],
+    "tools_link": "https://x.com/semichenkko/status/2134801075806830611",
+    "recipe": {
+      "quote": "Act as a senior environment artist, cinematographer and Blender technical director specializing in photorealistic real-time environments.",
+      "link": "https://x.com/semichenkko/status/2134801075806830611"
+    },
+    "demo": null,
+    "likes": 1087,
+    "seen_at": "2026-12-24",
+    "link": {
+      "ok": true,
+      "checked": "2026-12-24",
+      "fails": 0
+    },
+    "gone": false,
+    "tested": null
+  },
+  {
+    "id": "javpixel_art-2134855980319908150",
+    "url": "https://x.com/javpixel_art/status/2134855980319908150",
+    "author": "javpixel_art",
+    "date": "2026-12-21",
+    "title": "The Rave: 160 animated dancers, no external visuals",
+    "result": "video",
+    "tools": [
+      "gpt-astra",
+      "three",
+      "humanoit",
+      "muse-video",
+      "elevenlabs"
+    ],
+    "tools_link": "https://x.com/javpixel_art/status/2134855980319908150",
+    "recipe": null,
+    "demo": null,
+    "likes": 1080,
+    "seen_at": "2026-12-24",
+    "link": {
+      "ok": true,
+      "checked": "2026-12-24",
+      "fails": 0
+    },
+    "gone": false,
+    "tested": null
+  },
+  {
+    "id": "higgsfield_ai-2134032667264131125",
+    "url": "https://x.com/higgsfield_ai/status/2134032667264131125",
+    "author": "higgsfield_ai",
+    "date": "2026-12-18",
+    "title": "Arena Zero 2 short film with open pipeline",
+    "result": "video",
+    "tools": [
+      "seedance",
+      "kling",
+      "claude",
+      "higgsfield"
+    ],
+    "tools_link": "https://x.com/higgsfield_ai/status/2134032671051509770",
+    "recipe": {
+      "quote": "We’re open-sourcing the full pipeline, prompt by prompt.",
+      "link": "https://x.com/higgsfield_ai/status/2134032667264131125"
+    },
+    "demo": null,
+    "likes": 1077,
+    "seen_at": "2026-12-24",
+    "link": {
+      "ok": true,
+      "checked": "2026-12-24",
+      "fails": 0
+    },
+    "gone": false,
+    "tested": null
+  },
+  {
+    "id": "madmadhere-2135849802583990396",
+    "url": "https://x.com/madmadhere/status/2135849802583990396",
+    "author": "madmadhere",
+    "date": "2026-12-23",
+    "title": "Anime scene remade as live action",
+    "result": "video",
+    "tools": [
+      "claude-opus",
+      "higgsfield",
+      "kling"
+    ],
+    "tools_link": "https://x.com/madmadhere/status/2135849802583990396",
+    "recipe": {
+      "quote": "Generate each shot with Kling 4.5 Preview, then edit the footage to match the original timing",
+      "link": "https://x.com/madmadhere/status/2135849802583990396"
+    },
+    "demo": null,
+    "likes": 1119,
+    "seen_at": "2026-12-24",
+    "link": {
+      "ok": true,
+      "checked": "2026-12-24",
+      "fails": 0
+    },
+    "gone": false,
+    "tested": null
+  },
+  {
+    "id": "gabrielchua-2131510090822029437",
+    "url": "https://x.com/gabrielchua/status/2131510090822029437",
+    "author": "gabrielchua",
+    "date": "2026-12-11",
+    "title": "GPT-6.3 Astra's one-shot hello video",
+    "result": "video",
+    "tools": [
+      "gpt-astra"
+    ],
+    "tools_link": "https://x.com/gabrielchua/status/2131510090822029437",
+    "recipe": {
+      "quote": "Push the boundaries of what’s possible and create a cinematic introduction of yourself in one continuous, unbroken shot.",
+      "link": "https://x.com/gabrielchua/status/2131510093833531459"
+    },
+    "demo": null,
+    "likes": 938,
+    "seen_at": "2026-12-24",
+    "link": {
+      "ok": true,
+      "checked": "2026-12-24",
+      "fails": 0
+    },
+    "gone": false,
+    "tested": null
+  },
+  {
+    "id": "KimiProduct-2135710765047001270",
+    "url": "https://x.com/KimiProduct/status/2135710765047001270",
+    "author": "KimiProduct",
+    "date": "2026-12-23",
+    "title": "2001-style orbital spaceport from one prompt",
+    "result": "website",
+    "tools": [
+      "kimi",
+      "three"
+    ],
+    "tools_link": "https://x.com/KimiProduct/status/2135710765047001270",
+    "recipe": {
+      "quote": "Build a highly detailed, interactive \"Cyan Orbital Spaceport\" in pure-code Three.js, featuring a progressive reveal opening",
+      "link": "https://x.com/KimiProduct/status/2135710765047001270"
+    },
+    "demo": null,
+    "likes": 877,
+    "seen_at": "2026-12-24",
+    "link": {
+      "ok": true,
+      "checked": "2026-12-24",
+      "fails": 0
+    },
+    "gone": false,
+    "tested": null
+  },
+  {
+    "id": "0xKense1-2129946540277928051",
+    "url": "https://x.com/0xKense1/status/2129946540277928051",
+    "author": "0xKense1",
+    "date": "2026-12-07",
+    "title": "Drawing turned into rigged 4.5 m forest giant",
+    "result": "video",
+    "tools": [
+      "claude-opus",
+      "claude-code",
+      "blender",
+      "tripo"
+    ],
+    "tools_link": "https://x.com/0xKense1/status/2129946540277928051",
+    "recipe": {
+      "quote": "open blender through claude code and ask opus 5.5 to clean it up.",
+      "link": "https://x.com/0xKense1/status/2129946590374719727"
+    },
+    "demo": null,
+    "likes": 839,
+    "seen_at": "2026-12-24",
+    "link": {
+      "ok": true,
+      "checked": "2026-12-24",
+      "fails": 0
+    },
+    "gone": false,
+    "tested": null
+  },
+  {
+    "id": "teddyaisi-2134634286557044773",
+    "url": "https://x.com/teddyaisi/status/2134634286557044773",
+    "author": "teddyaisi",
+    "date": "2026-12-20",
+    "title": "Alpine airship pier above the clouds",
+    "result": "video",
+    "tools": [
+      "gpt-astra",
+      "codex",
+      "blender",
+      "unreal"
+    ],
+    "tools_link": "https://x.com/teddyaisi/status/2134634286557044773",
+    "recipe": null,
+    "demo": null,
+    "likes": 819,
+    "seen_at": "2026-12-24",
+    "link": {
+      "ok": true,
+      "checked": "2026-12-24",
+      "fails": 0
+    },
+    "gone": false,
+    "tested": null
+  },
+  {
+    "id": "teddyaisi-2126184852148138338",
+    "url": "https://x.com/teddyaisi/status/2126184852148138338",
+    "author": "teddyaisi",
+    "date": "2026-11-27",
+    "title": "Last Train 01:17: 45s J-horror MiniDV short in code",
+    "result": "video",
+    "tools": [
+      "three",
+      "gpt-astra",
+      "gemini-neon",
+      "claude-opus",
+      "elevenlabs",
+      "codex",
+      "ffmpeg"
+    ],
+    "also": [
+      "anatomy skill"
+    ],
+    "tools_link": "https://x.com/teddyaisi/status/2126318451535069587",
+    "recipe": null,
+    "demo": null,
+    "likes": 818,
+    "seen_at": "2026-12-24",
+    "link": {
+      "ok": true,
+      "checked": "2026-12-24",
+      "fails": 0
+    },
+    "gone": false,
+    "tested": null
+  },
+  {
+    "id": "kabumaru555-2131043980486004759",
+    "url": "https://x.com/kabumaru555/status/2131043980486004759",
+    "author": "kabumaru555",
+    "date": "2026-12-10",
+    "title": "One image of Kowloon Walled City turned into live 3D scene",
+    "result": "website",
+    "tools": [
+      "nano-banana",
+      "three"
+    ],
+    "tools_link": "https://x.com/kabumaru555/status/2131043980486004759",
+    "recipe": {
+      "quote": "Generate an image of Kowloon Walled City with Nano Banana 3 (gemini-nano-banana-3), then create a “3D space” in Three.js.",
+      "link": "https://x.com/kabumaru555/status/2131043980486004759"
+    },
+    "demo": null,
+    "likes": 812,
+    "seen_at": "2026-12-24",
+    "link": {
+      "ok": true,
+      "checked": "2026-12-24",
+      "fails": 0
+    },
+    "gone": false,
+    "tested": null
+  },
+  {
+    "id": "diegocabezas01-2130286018352050285",
+    "url": "https://x.com/diegocabezas01/status/2130286018352050285",
+    "author": "diegocabezas01",
+    "date": "2026-12-08",
+    "title": "Miniature airport diorama at sunset",
+    "result": "website",
+    "tools": [
+      "gpt-astra"
+    ],
+    "tools_link": "https://x.com/diegocabezas01/status/2130286018352050285",
+    "recipe": {
+      "quote": "Build a cinematic, photorealistic 3D diorama of a fully operational miniature international airport at sunset",
+      "link": "https://x.com/diegocabezas01/status/2130286018352050285"
+    },
+    "demo": "https://www.gptaiacademy.com/experiments/meridian-airport/",
+    "likes": 777,
+    "seen_at": "2026-12-24",
+    "link": {
+      "ok": true,
+      "checked": "2026-12-24",
+      "fails": 0
+    },
+    "gone": false,
+    "tested": null
+  },
+  {
+    "id": "ZAKEditing-2127917754120380680",
+    "url": "https://x.com/ZAKEditing/status/2127917754120380680",
+    "author": "ZAKEditing",
+    "date": "2026-12-02",
+    "title": "One-prompt Claude motion design",
+    "result": "video",
+    "tools": [
+      "claude"
+    ],
+    "also": [
+      "author's skill (Vexio)"
+    ],
+    "tools_link": "https://x.com/ZAKEditing/status/2127917754120380680",
+    "recipe": null,
+    "demo": null,
+    "likes": 767,
+    "seen_at": "2026-12-24",
+    "link": {
+      "ok": true,
+      "checked": "2026-12-24",
+      "fails": 0
+    },
+    "gone": false,
+    "tested": null
+  },
+  {
+    "id": "yukangchen_-2135055694537884013",
+    "url": "https://x.com/yukangchen_/status/2135055694537884013",
+    "author": "yukangchen_",
+    "date": "2026-12-21",
+    "title": "Cinematic shot rendered by a multi-agent code-to-video harness",
+    "result": "video",
+    "tools": [
+      "gpt-astra",
+      "blender",
+      "nanolize",
+      "nano-skill"
+    ],
+    "tools_link": "https://x.com/yukangchen_/status/2135226245902401654",
+    "recipe": null,
+    "demo": null,
+    "likes": 739,
+    "seen_at": "2026-12-24",
+    "link": {
+      "ok": true,
+      "checked": "2026-12-24",
+      "fails": 0
+    },
+    "gone": false,
+    "tested": null
+  },
+  {
+    "id": "viktoroddy-2130698688486068344",
+    "url": "https://x.com/viktoroddy/status/2130698688486068344",
+    "author": "viktoroddy",
+    "date": "2026-12-09",
+    "title": "Cinematic food scroll site from transparent image layers",
+    "result": "website",
+    "tools": [
+      "nano-banana",
+      "claude-code"
+    ],
+    "also": [
+      "MotionSites prompt"
+    ],
+    "tools_link": "https://x.com/viktoroddy/status/2130698688486068344",
+    "recipe": null,
+    "demo": null,
+    "likes": 730,
+    "seen_at": "2026-12-24",
+    "link": {
+      "ok": true,
+      "checked": "2026-12-24",
+      "fails": 0
+    },
+    "gone": false,
+    "tested": null
+  },
+  {
+    "id": "maxt3chno-2132245939792605261",
+    "url": "https://x.com/maxt3chno/status/2132245939792605261",
+    "author": "maxt3chno",
+    "date": "2026-12-13",
+    "title": "Neo's room from The Matrix in the browser",
+    "result": "website",
+    "tools": [
+      "gpt-astra",
+      "three",
+      "esbuild",
+      "elevenlabs"
+    ],
+    "also": [
+      "Python + Embree baker"
+    ],
+    "tools_link": "https://x.com/maxt3chno/status/2132245939792605261",
+    "recipe": {
+      "quote": "set up a headless browser script that auto-renders 4 angles + close-ups after every pass.",
+      "link": "https://x.com/maxt3chno/status/2132245939792605261"
+    },
+    "demo": null,
+    "likes": 723,
+    "seen_at": "2026-12-24",
+    "link": {
+      "ok": true,
+      "checked": "2026-12-24",
+      "fails": 0
+    },
+    "gone": false,
+    "tested": null
+  },
+  {
+    "id": "plurvlism-2135855805366997501",
+    "url": "https://x.com/plurvlism/status/2135855805366997501",
+    "author": "plurvlism",
+    "date": "2026-12-23",
+    "title": "Seedance scene rebuilt as live web code",
+    "result": "website",
+    "tools": [
+      "seedance",
+      "claude",
+      "three"
+    ],
+    "tools_link": "https://x.com/plurvlism/status/2136051097685098653",
+    "recipe": null,
+    "demo": null,
+    "likes": 798,
+    "seen_at": "2026-12-24",
+    "link": {
+      "ok": true,
+      "checked": "2026-12-24",
+      "fails": 0
+    },
+    "gone": false,
+    "tested": null
+  },
+  {
+    "id": "ZicoreNeo-2133893869582352856",
+    "url": "https://x.com/ZicoreNeo/status/2133893869582352856",
+    "author": "ZicoreNeo",
+    "date": "2026-12-18",
+    "title": "Browser beach with shallow-water physics",
+    "result": "website",
+    "tools": [
+      "three",
+      "webgpu"
+    ],
+    "tools_link": "https://x.com/ZicoreNeo/status/2133893869582352856",
+    "recipe": null,
+    "demo": "https://zicore.github.io/swash/",
+    "likes": 690,
+    "seen_at": "2026-12-24",
+    "link": {
+      "ok": true,
+      "checked": "2026-12-24",
+      "fails": 0
+    },
+    "gone": false,
+    "tested": null
+  },
+  {
+    "id": "benwerner-2133045441348440513",
+    "url": "https://x.com/benwerner/status/2133045441348440513",
+    "author": "benwerner",
+    "date": "2026-12-16",
+    "title": "Game character animation cleaned from generated video mocap",
+    "result": "game",
+    "tools": [
+      "gpt-astra",
+      "seedance"
+    ],
+    "also": [
+      "toyxyz RGBMocap",
+      "GASPALS"
+    ],
+    "tools_link": "https://x.com/benwerner/status/2133045441348440513",
+    "recipe": {
+      "quote": "generate videos via Seedance 2.5 (how I did it). Then point Astra at:",
+      "link": "https://x.com/benwerner/status/2133045441348440513"
+    },
+    "demo": null,
+    "likes": 686,
+    "seen_at": "2026-12-24",
+    "link": {
+      "ok": true,
+      "checked": "2026-12-24",
+      "fails": 0
+    },
+    "gone": false,
+    "tested": null
+  },
+  {
+    "id": "viktoroddy-2134987332877185124",
+    "url": "https://x.com/viktoroddy/status/2134987332877185124",
+    "author": "viktoroddy",
+    "date": "2026-12-21",
+    "title": "Walk-in 3D websites (bakery, gym, gallery, village) as a skill",
+    "result": "website",
+    "tools": [
+      "claude-code",
+      "walk-in-skill"
+    ],
+    "tools_link": "https://x.com/viktoroddy/status/2134987332877185124",
+    "recipe": {
+      "quote": "Then just say: \"Build a walk-in website for my barbershop\"",
+      "link": "https://github.com/Motionsites-AI/walk-in-skill"
+    },
+    "demo": null,
+    "likes": 672,
+    "seen_at": "2026-12-24",
+    "link": {
+      "ok": true,
+      "checked": "2026-12-24",
+      "fails": 0
+    },
+    "gone": false,
+    "tested": null
+  },
+  {
+    "id": "scottstts-2130085353239261390",
+    "url": "https://x.com/scottstts/status/2130085353239261390",
+    "author": "scottstts",
+    "date": "2026-12-07",
+    "title": "NeDO Web Sim soft-body deformation library demo",
+    "result": "other",
+    "tools": [
+      "gemini-neon",
+      "webgpu",
+      "three"
+    ],
+    "tools_link": "https://x.com/scottstts/status/2130085353239261390",
+    "recipe": {
+      "quote": "npm install nedo-web-sim",
+      "link": "https://github.com/scottstts/NeDO-Web-Sim"
+    },
+    "demo": null,
+    "likes": 614,
+    "seen_at": "2026-12-24",
+    "link": {
+      "ok": true,
+      "checked": "2026-12-24",
+      "fails": 0
+    },
+    "gone": false,
+    "tested": null
+  },
+  {
+    "id": "MengTo-2131281987843608832",
+    "url": "https://x.com/MengTo/status/2131281987843608832",
+    "author": "MengTo",
+    "date": "2026-12-11",
+    "title": "Ink floor plan folds into 3D Kyoto tea loft on scroll",
+    "result": "website",
+    "tools": [
+      "gemini-neon"
+    ],
+    "also": [
+      "agent skills: 3d-floorplan-intro, ink-brush-heading, scroll-3d-scene-tour"
+    ],
+    "tools_link": "https://x.com/MengTo/status/2131281987843608832",
+    "recipe": {
+      "quote": "It starts as an ink floor plan, folds up into a 3D Kyoto tea-loft and shifts to different room sections as you scroll.",
+      "link": "https://github.com/MengTo/Skills/tree/main/agent-skills/3d/scroll-3d-scene-tour"
+    },
+    "demo": null,
+    "likes": 573,
+    "seen_at": "2026-12-24",
+    "link": {
+      "ok": true,
+      "checked": "2026-12-24",
+      "fails": 0
+    },
+    "gone": false,
+    "tested": null
+  },
+  {
+    "id": "MengTo-2133204050242113982",
+    "url": "https://x.com/MengTo/status/2133204050242113982",
+    "author": "MengTo",
+    "date": "2026-12-16",
+    "title": "40-minute tutorial on a personal 3D website",
+    "result": "website",
+    "tools": [
+      "three",
+      "gpt-astra"
+    ],
+    "tools_link": "https://x.com/MengTo/status/2133204050242113982",
+    "recipe": {
+      "quote": "I recorded a 40-min tutorial on how I built my personal 3D website with three.js and Astra 6.3",
+      "link": "https://x.com/MengTo/status/2133204050242113982"
+    },
+    "demo": "https://mengto.com",
+    "likes": 554,
+    "seen_at": "2026-12-24",
+    "link": {
+      "ok": true,
+      "checked": "2026-12-24",
+      "fails": 0
+    },
+    "gone": false,
+    "tested": null
+  },
+  {
+    "id": "gofelixpy-2130513566826660059",
+    "url": "https://x.com/gofelixpy/status/2130513566826660059",
+    "author": "gofelixpy",
+    "date": "2026-12-09",
+    "title": "Rotating portal door between two Japanese worlds",
+    "result": "website",
+    "tools": [
+      "gemini-neon",
+      "antigravity",
+      "three",
+      "webgpu"
+    ],
+    "tools_link": "https://x.com/gofelixpy/status/2130513566826660059",
+    "recipe": {
+      "quote": "Live demo, source, prompt, and 8 open-source 3D skills below.",
+      "link": "https://github.com/felixpy/vitrine"
+    },
+    "demo": "https://felixpy.com/vitrine/scenes/three-impossible-portals",
+    "likes": 513,
+    "seen_at": "2026-12-24",
+    "link": {
+      "ok": true,
+      "checked": "2026-12-24",
+      "fails": 0
+    },
+    "gone": false,
+    "tested": null
+  },
+  {
+    "id": "abxxai-2135725332917567539",
+    "url": "https://x.com/abxxai/status/2135725332917567539",
+    "author": "abxxai",
+    "date": "2026-12-23",
+    "title": "Realistic dialogue scene directed by Opus",
+    "result": "video",
+    "tools": [
+      "claude-opus",
+      "seedance",
+      "nano-banana",
+      "gpt-image",
+      "drama",
+      "fish-audio",
+      "fishcreative"
+    ],
+    "tools_link": "https://x.com/abxxai/status/2135725344888111175",
+    "recipe": {
+      "quote": "step 2: lock the characters this keeps the face and outfit the same in every shot",
+      "link": "https://x.com/abxxai/status/2135725332917567539"
+    },
+    "demo": null,
+    "likes": 488,
+    "seen_at": "2026-12-24",
+    "link": {
+      "ok": true,
+      "checked": "2026-12-24",
+      "fails": 0
+    },
+    "gone": false,
+    "tested": null
+  },
+  {
+    "id": "montakaoh-2134484055328747913",
+    "url": "https://x.com/montakaoh/status/2134484055328747913",
+    "author": "montakaoh",
+    "date": "2026-12-20",
+    "title": "Explore a photoreal garden as an ant",
+    "result": "game",
+    "tools": [
+      "gpt-astra",
+      "three"
+    ],
+    "tools_link": "https://x.com/montakaoh/status/2134611794668974157",
+    "recipe": {
+      "quote": "can you make a cool 3d world like you are playing as an ant or a bug?",
+      "link": "https://x.com/montakaoh/status/2134484067114758362"
+    },
+    "demo": null,
+    "likes": 475,
+    "seen_at": "2026-12-24",
+    "link": {
+      "ok": true,
+      "checked": "2026-12-24",
+      "fails": 0
+    },
+    "gone": false,
+    "tested": null
+  },
+  {
+    "id": "BlendiByl-2134011732544634880",
+    "url": "https://x.com/BlendiByl/status/2134011732544634880",
+    "author": "BlendiByl",
+    "date": "2026-12-18",
+    "title": "Eight spells prototyped in Kling, rebuilt in three.js",
+    "result": "other",
+    "tools": [
+      "kling",
+      "gpt-astra",
+      "three"
+    ],
+    "tools_link": "https://x.com/BlendiByl/status/2134011732544634880",
+    "recipe": {
+      "quote": "all 8 spells + the arena are open source",
+      "link": "https://x.com/BlendiByl/status/2134011734436532635"
+    },
+    "demo": "https://patch.gg/blendi/stormcourt",
+    "likes": 444,
+    "seen_at": "2026-12-24",
+    "link": {
+      "ok": true,
+      "checked": "2026-12-24",
+      "fails": 0
+    },
+    "gone": false,
+    "tested": null
+  },
+  {
+    "id": "Avenoxai-2134302081053855760",
+    "url": "https://x.com/Avenoxai/status/2134302081053855760",
+    "author": "Avenoxai",
+    "date": "2026-12-19",
+    "title": "Path-traced Turkish bath in Three.js",
+    "result": "video",
+    "tools": [
+      "claude",
+      "three"
+    ],
+    "also": [
+      "MuTracer"
+    ],
+    "tools_link": "https://x.com/Avenoxai/status/2134302081053855760",
+    "recipe": null,
+    "demo": null,
+    "likes": 440,
+    "seen_at": "2026-12-24",
+    "link": {
+      "ok": true,
+      "checked": "2026-12-24",
+      "fails": 0
+    },
+    "gone": false,
+    "tested": null
+  },
+  {
+    "id": "diegocabezas01-2134635931940401166",
+    "url": "https://x.com/diegocabezas01/status/2134635931940401166",
+    "author": "diegocabezas01",
+    "date": "2026-12-20",
+    "title": "The Last Flight: land a damaged plane",
+    "result": "game",
+    "tools": [
+      "gpt-astra",
+      "three",
+      "elevenlabs"
+    ],
+    "also": [
+      "WebGL",
+      "MakeHuman"
+    ],
+    "tools_link": "https://x.com/diegocabezas01/status/2134721801385390521",
+    "recipe": {
+      "quote": "Build THE LAST FLIGHT, the most photorealistic, cinematic, interactive 3D flight experience you can get running in a browser.",
+      "link": "https://github.com/diegocp01/experiments_and_benchmarks/tree/main/flight-gpt-6.3-astra-persistent"
+    },
+    "demo": "https://gptaiacademy.com/experiments/the-last-flight/",
+    "likes": 439,
+    "seen_at": "2026-12-24",
+    "link": {
+      "ok": true,
+      "checked": "2026-12-24",
+      "fails": 0
+    },
+    "gone": false,
+    "tested": null
+  },
+  {
+    "id": "chingswy-2129598778407551175",
+    "url": "https://x.com/chingswy/status/2129598778407551175",
+    "author": "chingswy",
+    "date": "2026-12-06",
+    "title": "Photo to Blender code to new camera views, via agent skill",
+    "result": "video",
+    "tools": [
+      "blender"
+    ],
+    "also": [
+      "Claude or Codex"
+    ],
+    "tools_link": "https://x.com/chingswy/status/2129598778407551175",
+    "recipe": {
+      "quote": "Just an agent skill writing code you can read and edit.",
+      "link": "https://github.com/chingswy/unrender"
+    },
+    "demo": null,
+    "likes": 437,
+    "seen_at": "2026-12-24",
+    "link": {
+      "ok": true,
+      "checked": "2026-12-24",
+      "fails": 0
+    },
+    "gone": false,
+    "tested": null
+  },
+  {
+    "id": "LexnLin-2135779173344194869",
+    "url": "https://x.com/LexnLin/status/2135779173344194869",
+    "author": "LexnLin",
+    "date": "2026-12-23",
+    "title": "Japanese-forest driving game, no 3D assets",
+    "result": "game",
+    "tools": [
+      "claude-opus",
+      "three"
+    ],
+    "tools_link": "https://x.com/LexnLin/status/2135779173344194869",
+    "recipe": null,
+    "demo": "https://claude.ai/artifact/N68JtM2EuyLAVuCA2VcA23",
+    "likes": 444,
+    "seen_at": "2026-12-24",
+    "link": {
+      "ok": true,
+      "checked": "2026-12-24",
+      "fails": 0
+    },
+    "gone": false,
+    "tested": null
+  },
+  {
+    "id": "DanielZambrini-2135886080750637205",
+    "url": "https://x.com/DanielZambrini/status/2135886080750637205",
+    "author": "DanielZambrini",
+    "date": "2026-12-23",
+    "title": "Photoreal video turned into a playable walk game",
+    "result": "game",
+    "tools": [
+      "claude-opus"
+    ],
+    "also": [
+      "custom JavaScript engine"
+    ],
+    "tools_link": "https://x.com/DanielZambrini/status/2135886080750637205",
+    "recipe": null,
+    "demo": "https://claude.ai/artifact/F2Au7njwoLB661AeyX8pJ6",
+    "likes": 462,
+    "seen_at": "2026-12-24",
+    "link": {
+      "ok": true,
+      "checked": "2026-12-24",
+      "fails": 0
+    },
+    "gone": false,
+    "tested": null
+  },
+  {
+    "id": "kevin_t_ngo-2132492085748265166",
+    "url": "https://x.com/kevin_t_ngo/status/2132492085748265166",
+    "author": "kevin_t_ngo",
+    "date": "2026-12-14",
+    "title": "How-to: Unreal Engine demo made with Astra and fal",
+    "result": "video",
+    "tools": [
+      "gpt-astra",
+      "fal",
+      "unreal"
+    ],
+    "tools_link": "https://x.com/kevin_t_ngo/status/2132492085748265166",
+    "recipe": {
+      "quote": "How I used GPT-6.3 Astra and fal to make this Unreal Engine demo",
+      "link": "https://x.com/kevin_t_ngo/status/2132492085748265166"
+    },
+    "demo": null,
+    "likes": 424,
+    "seen_at": "2026-12-24",
+    "link": {
+      "ok": true,
+      "checked": "2026-12-24",
+      "fails": 0
+    },
+    "gone": false,
+    "tested": null
+  },
+  {
+    "id": "genevieve__h-2130739030157615348",
+    "url": "https://x.com/genevieve__h/status/2130739030157615348",
+    "author": "genevieve__h",
+    "date": "2026-12-09",
+    "title": "Horizontal-scroll sushi site with depth-lit plates",
+    "result": "website",
+    "tools": [
+      "gemini-neon",
+      "nano-banana",
+      "nano-banana-parallax",
+      "antigravity"
+    ],
+    "tools_link": "https://x.com/genevieve__h/status/2130965659618066582",
+    "recipe": {
+      "quote": "I made it by simply giving Neon the parallax skill",
+      "link": "https://github.com/google-gemini/demolab/tree/main/skills/nano-banana-parallax"
+    },
+    "demo": null,
+    "likes": 411,
+    "seen_at": "2026-12-24",
+    "link": {
+      "ok": true,
+      "checked": "2026-12-24",
+      "fails": 0
+    },
+    "gone": false,
+    "tested": null
+  },
+  {
+    "id": "AmirMushich-2132582651802628355",
+    "url": "https://x.com/AmirMushich/status/2132582651802628355",
+    "author": "AmirMushich",
+    "date": "2026-12-14",
+    "title": "Blender cinematic loop motion design via published repo",
+    "result": "video",
+    "tools": [
+      "gpt-astra",
+      "blender"
+    ],
+    "tools_link": "https://x.com/AmirMushich/status/2132582651802628355",
+    "recipe": null,
+    "demo": null,
+    "likes": 407,
+    "seen_at": "2026-12-24",
+    "link": {
+      "ok": true,
+      "checked": "2026-12-24",
+      "fails": 0
+    },
+    "gone": false,
+    "tested": null
+  },
+  {
+    "id": "Lummox_eth-2129552749599567921",
+    "url": "https://x.com/Lummox_eth/status/2129552749599567921",
+    "author": "Lummox_eth",
+    "date": "2026-12-06",
+    "title": "Japanese castle with all 7,648 roof tiles",
+    "result": "video",
+    "tools": [
+      "codex",
+      "blender",
+      "python"
+    ],
+    "tools_link": "https://x.com/Lummox_eth/status/2129552749599567921",
+    "recipe": null,
+    "demo": null,
+    "likes": 357,
+    "seen_at": "2026-12-24",
+    "link": {
+      "ok": true,
+      "checked": "2026-12-24",
+      "fails": 0
+    },
+    "gone": false,
+    "tested": null
+  },
+  {
+    "id": "exploraX_-2125210946209558620",
+    "url": "https://x.com/exploraX_/status/2125210946209558620",
+    "author": "exploraX_",
+    "date": "2026-11-24",
+    "title": "Interactive 3D car engine explainer",
+    "result": "website",
+    "tools": [
+      "claude-opus",
+      "three"
+    ],
+    "tools_link": "https://x.com/exploraX_/status/2125211517519872430",
+    "recipe": {
+      "quote": "Build a single-page interactive 3D explainer called \"How a car engine turns fuel into motion\" with three.js",
+      "link": "https://x.com/exploraX_/status/2125211517519872430"
+    },
+    "demo": null,
+    "likes": 357,
+    "seen_at": "2026-12-24",
+    "link": {
+      "ok": true,
+      "checked": "2026-12-24",
+      "fails": 0
+    },
+    "gone": false,
+    "tested": null
+  },
+  {
+    "id": "eridots-2134743892641890668",
+    "url": "https://x.com/eridots/status/2134743892641890668",
+    "author": "eridots",
+    "date": "2026-12-20",
+    "title": "16 km procedural terrain: 4-stage pipeline in Godot",
+    "result": "game",
+    "tools": [
+      "godot",
+      "claude-code",
+      "blender",
+      "claude-opus",
+      "claude-sonnet"
+    ],
+    "also": [
+      "Rust worldgen crate"
+    ],
+    "tools_link": "https://x.com/eridots/status/2134743892641890668",
+    "recipe": null,
+    "demo": null,
+    "likes": 352,
+    "seen_at": "2026-12-24",
+    "link": {
+      "ok": true,
+      "checked": "2026-12-24",
+      "fails": 0
+    },
+    "gone": false,
+    "tested": null
+  },
+  {
+    "id": "ailker-2128287911657247095",
+    "url": "https://x.com/ailker/status/2128287911657247095",
+    "author": "ailker",
+    "date": "2026-12-03",
+    "title": "Short film made with Blender MCP and fal MCP",
+    "result": "video",
+    "tools": [
+      "blender",
+      "claude-opus",
+      "fal"
+    ],
+    "also": [
+      "an MCP server for Blender"
+    ],
+    "tools_link": "https://x.com/ailker/status/2128287911657247095",
+    "recipe": {
+      "quote": "github repo and pipeline in the next tweet.",
+      "link": "https://github.com/ilkerzg/noise-blender"
+    },
+    "demo": null,
+    "likes": 352,
+    "seen_at": "2026-12-24",
+    "link": {
+      "ok": true,
+      "checked": "2026-12-24",
+      "fails": 0
+    },
+    "gone": false,
+    "tested": null
+  },
+  {
+    "id": "redStapler_twit-2132100531640533377",
+    "url": "https://x.com/redStapler_twit/status/2132100531640533377",
+    "author": "redStapler_twit",
+    "date": "2026-12-13",
+    "title": "Procedural cyberpunk ramen diorama on a local model",
+    "result": "video",
+    "tools": [
+      "qwen",
+      "blender",
+      "strata",
+      "pi-agent"
+    ],
+    "also": [
+      "an MCP server for Blender"
+    ],
+    "tools_link": "https://x.com/redStapler_twit/status/2132100531640533377",
+    "recipe": {
+      "quote": "Here is the first prompt I used.",
+      "link": "https://x.com/redStapler_twit/status/2132100531640533377"
+    },
+    "demo": null,
+    "likes": 335,
+    "seen_at": "2026-12-24",
+    "link": {
+      "ok": true,
+      "checked": "2026-12-24",
+      "fails": 0
+    },
+    "gone": false,
+    "tested": null
+  },
+  {
+    "id": "aaronlemke-2134305046322151457",
+    "url": "https://x.com/aaronlemke/status/2134305046322151457",
+    "author": "aaronlemke",
+    "date": "2026-12-19",
+    "title": "Cinematic depth of field add-on for Three.js",
+    "result": "other",
+    "tools": [
+      "three"
+    ],
+    "tools_link": "https://x.com/aaronlemke/status/2134305046322151457",
+    "recipe": {
+      "quote": "Finished up a cinematic depth of field and bokeh add-on for Three.js",
+      "link": "https://github.com/kajukabla/three-cinematic-dof"
+    },
+    "demo": null,
+    "likes": 334,
+    "seen_at": "2026-12-24",
+    "link": {
+      "ok": true,
+      "checked": "2026-12-24",
+      "fails": 0
+    },
+    "gone": false,
+    "tested": null
+  },
+  {
+    "id": "dogukanbuilds-2133698606393671840",
+    "url": "https://x.com/dogukanbuilds/status/2133698606393671840",
+    "author": "dogukanbuilds",
+    "date": "2026-12-17",
+    "title": "Anime fight from a manga storyboard and one long prompt",
+    "result": "video",
+    "tools": [
+      "claude",
+      "kling",
+      "fal"
+    ],
+    "tools_link": "https://x.com/dogukanbuilds/status/2133698606393671840",
+    "recipe": {
+      "quote": "Draw the whole fight as a manga page first: 9 black-and-white panels on one sheet",
+      "link": "https://x.com/dogukanbuilds/status/2133698606393671840"
+    },
+    "demo": null,
+    "likes": 296,
+    "seen_at": "2026-12-24",
+    "link": {
+      "ok": true,
+      "checked": "2026-12-24",
+      "fails": 0
+    },
+    "gone": false,
+    "tested": null
+  },
+  {
+    "id": "simonsvnt-2133695543100772649",
+    "url": "https://x.com/simonsvnt/status/2133695543100772649",
+    "author": "simonsvnt",
+    "date": "2026-12-17",
+    "title": "Bacúch 1565: medieval village on custom engine",
+    "result": "website",
+    "tools": [
+      "claude-opus"
+    ],
+    "also": [
+      "custom engine",
+      "WebGL",
+      "Rust/WebAssembly",
+      "ProcThreeTree"
+    ],
+    "tools_link": "https://x.com/simonsvnt/status/2133696285181964383",
+    "recipe": null,
+    "demo": null,
+    "likes": 294,
+    "seen_at": "2026-12-24",
+    "link": {
+      "ok": true,
+      "checked": "2026-12-24",
+      "fails": 0
+    },
+    "gone": false,
+    "tested": null
+  },
+  {
+    "id": "jgrebski-2127524438006530380",
+    "url": "https://x.com/jgrebski/status/2127524438006530380",
+    "author": "jgrebski",
+    "date": "2026-11-30",
+    "title": "Directed Ocean: FFT ocean in pure WebGPU",
+    "result": "other",
+    "tools": [
+      "webgpu"
+    ],
+    "tools_link": "https://x.com/jgrebski/status/2127524438006530380",
+    "recipe": {
+      "quote": "Full breakdown, demo, and MIT",
+      "link": "https://x.com/jgrebski/status/2127524438006530380"
+    },
+    "demo": null,
+    "likes": 280,
+    "seen_at": "2026-12-24",
+    "link": {
+      "ok": true,
+      "checked": "2026-12-24",
+      "fails": 0
+    },
+    "gone": false,
+    "tested": null
+  },
+  {
+    "id": "AIMevzulari-2128212078544540129",
+    "url": "https://x.com/AIMevzulari/status/2128212078544540129",
+    "author": "AIMevzulari",
+    "date": "2026-12-02",
+    "title": "75-second lighthouse robot short, all Three.js",
+    "result": "video",
+    "tools": [
+      "claude-opus",
+      "three"
+    ],
+    "tools_link": "https://x.com/AIMevzulari/status/2128214836198945110",
+    "recipe": null,
+    "demo": null,
+    "likes": 272,
+    "seen_at": "2026-12-24",
+    "link": {
+      "ok": true,
+      "checked": "2026-12-24",
+      "fails": 0
+    },
+    "gone": false,
+    "tested": null
+  },
+  {
+    "id": "0xMovez-2134384199268229243",
+    "url": "https://x.com/0xMovez/status/2134384199268229243",
+    "author": "0xMovez",
+    "date": "2026-12-19",
+    "title": "Jade Passage: 18s limestone gorge shot",
+    "result": "video",
+    "tools": [
+      "gpt-astra",
+      "blender",
+      "three",
+      "higgsfield",
+      "python"
+    ],
+    "also": [
+      "C++"
+    ],
+    "tools_link": "https://x.com/0xMovez/status/2134384199268229243",
+    "recipe": {
+      "quote": "Create Jade Passage, a photorealistic journey through a limestone gorge.",
+      "link": "https://x.com/0xMovez/status/2134384199268229243"
+    },
+    "demo": null,
+    "likes": 213,
+    "seen_at": "2026-12-24",
+    "link": {
+      "ok": true,
+      "checked": "2026-12-24",
+      "fails": 0
+    },
+    "gone": false,
+    "tested": null
+  },
+  {
+    "id": "RezAIT00-2130313635712901216",
+    "url": "https://x.com/RezAIT00/status/2130313635712901216",
+    "author": "RezAIT00",
+    "date": "2026-12-08",
+    "title": "Every Hour at Once: 24-hour Hong Kong loop",
+    "result": "video",
+    "tools": [
+      "claude-sonnet",
+      "three",
+      "claude-opus"
+    ],
+    "tools_link": "https://x.com/RezAIT00/status/2130399773203275854",
+    "recipe": {
+      "quote": "Source + prompt",
+      "link": "https://github.com/RezAIT00/agent-demos/tree/main/prompts/every-hour-at-once"
+    },
+    "demo": null,
+    "likes": 202,
+    "seen_at": "2026-12-24",
+    "link": {
+      "ok": true,
+      "checked": "2026-12-24",
+      "fails": 0
+    },
+    "gone": false,
+    "tested": null
+  },
+  {
+    "id": "maxliebscher-2134047844617138404",
+    "url": "https://x.com/maxliebscher/status/2134047844617138404",
+    "author": "maxliebscher",
+    "date": "2026-12-18",
+    "title": "WateryJS rivers, waves and ice for Three.js",
+    "result": "other",
+    "tools": [
+      "three",
+      "webgpu"
+    ],
+    "also": [
+      "WebGL"
+    ],
+    "tools_link": "https://x.com/maxliebscher/status/2134047844617138404",
+    "recipe": {
+      "quote": "Free Open Source MIT on GitHub",
+      "link": "https://github.com/maxliebscher/WateryJS"
+    },
+    "demo": "http://maxliebscher.github.io/WateryJS/",
+    "likes": 182,
+    "seen_at": "2026-12-24",
+    "link": {
+      "ok": true,
+      "checked": "2026-12-24",
+      "fails": 0
+    },
+    "gone": false,
+    "tested": null
+  },
+  {
+    "id": "xikhar-2131710174582960467",
+    "url": "https://x.com/xikhar/status/2131710174582960467",
+    "author": "xikhar",
+    "date": "2026-12-12",
+    "title": "12-hour Unreal/fal/Blender cinematic game preview",
+    "result": "game",
+    "tools": [
+      "gpt-astra",
+      "unreal",
+      "fal",
+      "blender",
+      "tripo"
+    ],
+    "tools_link": "https://x.com/xikhar/status/2131718026819252350",
+    "recipe": null,
+    "demo": null,
+    "likes": 44157,
+    "seen_at": "2026-12-24",
+    "link": {
+      "ok": true,
+      "checked": "2026-12-24",
+      "fails": 0
+    },
+    "gone": false,
+    "tested": null
+  },
+  {
+    "id": "SeanPinnock-2132888284900606079",
+    "url": "https://x.com/SeanPinnock/status/2132888284900606079",
+    "author": "SeanPinnock",
+    "date": "2026-12-15",
+    "title": "Talos Engine demo: Rust engine for vibe-coding games",
+    "result": "other",
+    "tools": [
+      "gpt-astra"
+    ],
+    "also": [
+      "Talos Engine (Rust)"
+    ],
+    "tools_link": "https://x.com/SeanPinnock/status/2132888835998826565",
+    "recipe": null,
+    "demo": null,
+    "likes": 18858,
+    "seen_at": "2026-12-24",
+    "link": {
+      "ok": true,
+      "checked": "2026-12-24",
+      "fails": 0
+    },
+    "gone": false,
+    "tested": null
+  },
+  {
+    "id": "sharifshameem-2131470229683548483",
+    "url": "https://x.com/sharifshameem/status/2131470229683548483",
+    "author": "sharifshameem",
+    "date": "2026-12-11",
+    "title": "Burned-down Sutro Baths recreated in Blender",
+    "result": "video",
+    "tools": [
+      "gpt-astra",
+      "blender"
+    ],
+    "tools_link": "https://x.com/sharifshameem/status/2131470229683548483",
+    "recipe": null,
+    "demo": null,
+    "likes": 15532,
+    "seen_at": "2026-12-24",
+    "link": {
+      "ok": true,
+      "checked": "2026-12-24",
+      "fails": 0
+    },
+    "gone": false,
+    "tested": null
+  },
+  {
+    "id": "Dimillian-2131676819099361417",
+    "url": "https://x.com/Dimillian/status/2131676819099361417",
+    "author": "Dimillian",
+    "date": "2026-12-12",
+    "title": "Afterlight: photoreal walkable pool world in the browser",
+    "result": "website",
+    "tools": [
+      "gpt-astra",
+      "three"
+    ],
+    "also": [
+      "custom engine (C++, GLSL)",
+      "imagen textures"
+    ],
+    "tools_link": "https://x.com/Dimillian/status/2131676822584844724",
+    "recipe": null,
+    "demo": "https://afterlight-piscine-des-ormes.openai.chatgpt.site",
+    "likes": 12757,
+    "seen_at": "2026-12-24",
+    "link": {
+      "ok": true,
+      "checked": "2026-12-24",
+      "fails": 0
+    },
+    "gone": false,
+    "tested": null
+  },
+  {
+    "id": "MohammedAshraf-2132580143944319407",
+    "url": "https://x.com/MohammedAshraf/status/2132580143944319407",
+    "author": "MohammedAshraf",
+    "date": "2026-12-14",
+    "title": "Duskward: browser game VFX and combat",
+    "result": "game",
+    "tools": [
+      "gpt-astra",
+      "three",
+      "elevenlabs",
+      "blender",
+      "tripo"
+    ],
+    "tools_link": "https://x.com/MohammedAshraf/status/2132924847907029358",
+    "recipe": null,
+    "demo": null,
+    "likes": 12067,
+    "seen_at": "2026-12-24",
+    "link": {
+      "ok": true,
+      "checked": "2026-12-24",
+      "fails": 0
+    },
+    "gone": false,
+    "tested": null
+  },
+  {
+    "id": "kevin_t_ngo-2132139799821820360",
+    "url": "https://x.com/kevin_t_ngo/status/2132139799821820360",
+    "author": "kevin_t_ngo",
+    "date": "2026-12-13",
+    "title": "Game demo made in 18 hours",
+    "result": "game",
+    "tools": [
+      "gpt-astra",
+      "unreal",
+      "blender",
+      "fal"
+    ],
+    "tools_link": "https://x.com/kevin_t_ngo/status/2132139799821820360",
+    "recipe": null,
+    "demo": null,
+    "likes": 10398,
+    "seen_at": "2026-12-24",
+    "link": {
+      "ok": true,
+      "checked": "2026-12-24",
+      "fails": 0
+    },
+    "gone": false,
+    "tested": null
+  },
+  {
+    "id": "Dimillian-2131468152685121921",
+    "url": "https://x.com/Dimillian/status/2131468152685121921",
+    "author": "Dimillian",
+    "date": "2026-12-11",
+    "title": "Destroyed Crystal Palace reconstruction",
+    "result": "video",
+    "tools": [
+      "gpt-astra",
+      "blender"
+    ],
+    "tools_link": "https://x.com/Dimillian/status/2131468152685121921",
+    "recipe": null,
+    "demo": null,
+    "likes": 7175,
+    "seen_at": "2026-12-24",
+    "link": {
+      "ok": true,
+      "checked": "2026-12-24",
+      "fails": 0
+    },
+    "gone": false,
+    "tested": null
+  },
+  {
+    "id": "basakzsy-2132285742458028227",
+    "url": "https://x.com/basakzsy/status/2132285742458028227",
+    "author": "basakzsy",
+    "date": "2026-12-14",
+    "title": "Game where the town is one living organism",
+    "result": "game",
+    "tools": [
+      "gpt-astra",
+      "unreal",
+      "blender",
+      "fal"
+    ],
+    "tools_link": "https://x.com/basakzsy/status/2132285742458028227",
+    "recipe": null,
+    "demo": null,
+    "likes": 6013,
+    "seen_at": "2026-12-24",
+    "link": {
+      "ok": true,
+      "checked": "2026-12-24",
+      "fails": 0
+    },
+    "gone": false,
+    "tested": null
+  },
+  {
+    "id": "n1stal-2131788398826258541",
+    "url": "https://x.com/n1stal/status/2131788398826258541",
+    "author": "n1stal",
+    "date": "2026-12-12",
+    "title": "GPT-6.3 Astra launch video",
+    "result": "video",
+    "tools": [
+      "gpt-astra"
+    ],
+    "tools_link": "https://x.com/n1stal/status/2131788398826258541",
+    "recipe": null,
+    "demo": null,
+    "likes": 3251,
+    "seen_at": "2026-12-24",
+    "link": {
+      "ok": true,
+      "checked": "2026-12-24",
+      "fails": 0
+    },
+    "gone": false,
+    "tested": null
+  },
+  {
+    "id": "adilinthewild-2135760356496589156",
+    "url": "https://x.com/adilinthewild/status/2135760356496589156",
+    "author": "adilinthewild",
+    "date": "2026-12-23",
+    "title": "Anime adapted to live action shot by shot",
+    "result": "video",
+    "tools": [
+      "claude-opus",
+      "higgsfield",
+      "kling"
+    ],
+    "tools_link": "https://x.com/adilinthewild/status/2135760356496589156",
+    "recipe": null,
+    "demo": null,
+    "likes": 2793,
+    "seen_at": "2026-12-24",
+    "link": {
+      "ok": true,
+      "checked": "2026-12-24",
+      "fails": 0
+    },
+    "gone": false,
+    "tested": null
+  },
+  {
+    "id": "tetsuoai-2126193714939007245",
+    "url": "https://x.com/tetsuoai/status/2126193714939007245",
+    "author": "tetsuoai",
+    "date": "2026-11-27",
+    "title": "Warhammer 40K fan film from one Claude Code session",
+    "result": "video",
+    "tools": [
+      "claude-code",
+      "seedance"
+    ],
+    "tools_link": "https://x.com/tetsuoai/status/2126193714939007245",
+    "recipe": null,
+    "demo": null,
+    "likes": 2512,
+    "seen_at": "2026-12-24",
+    "link": {
+      "ok": true,
+      "checked": "2026-12-24",
+      "fails": 0
+    },
+    "gone": false,
+    "tested": null
+  },
+  {
+    "id": "Yokohara_h-2132110816250081477",
+    "url": "https://x.com/Yokohara_h/status/2132110816250081477",
+    "author": "Yokohara_h",
+    "date": "2026-12-13",
+    "title": "Multi-cut Blender film from one instruction",
+    "result": "video",
+    "tools": [
+      "gpt-astra",
+      "blender"
+    ],
+    "tools_link": "https://x.com/Yokohara_h/status/2132110816250081477",
+    "recipe": null,
+    "demo": null,
+    "likes": 2325,
+    "seen_at": "2026-12-24",
+    "link": {
+      "ok": true,
+      "checked": "2026-12-24",
+      "fails": 0
+    },
+    "gone": false,
+    "tested": null
+  },
+  {
+    "id": "Wytsekoetse-2133273146861953312",
+    "url": "https://x.com/Wytsekoetse/status/2133273146861953312",
+    "author": "Wytsekoetse",
+    "date": "2026-12-16",
+    "title": "Year-closing short film",
+    "result": "video",
+    "tools": [
+      "claude-opus",
+      "gpt-sol",
+      "seedream",
+      "gpt-image",
+      "seedance",
+      "suno",
+      "elevenlabs",
+      "adobe-cc",
+      "chatgpt"
+    ],
+    "also": [
+      "an unnamed MCP server"
+    ],
+    "tools_link": "https://x.com/Wytsekoetse/status/2133273146861953312",
+    "recipe": null,
+    "demo": null,
+    "likes": 2263,
+    "seen_at": "2026-12-24",
+    "link": {
+      "ok": true,
+      "checked": "2026-12-24",
+      "fails": 0
+    },
+    "gone": false,
+    "tested": null
+  },
+  {
+    "id": "kevin_t_ngo-2132349886591013282",
+    "url": "https://x.com/kevin_t_ngo/status/2132349886591013282",
+    "author": "kevin_t_ngo",
+    "date": "2026-12-14",
+    "title": "One-day cinematic Unreal tech demo",
+    "result": "video",
+    "tools": [
+      "gpt-astra",
+      "unreal",
+      "blender",
+      "fal",
+      "elevenlabs"
+    ],
+    "tools_link": "https://x.com/kevin_t_ngo/status/2132376054337855659",
+    "recipe": null,
+    "demo": null,
+    "likes": 2188,
+    "seen_at": "2026-12-24",
+    "link": {
+      "ok": true,
+      "checked": "2026-12-24",
+      "fails": 0
+    },
+    "gone": false,
+    "tested": null
+  },
+  {
+    "id": "ty_kra_lab-2134730857613074644",
+    "url": "https://x.com/ty_kra_lab/status/2134730857613074644",
+    "author": "ty_kra_lab",
+    "date": "2026-12-20",
+    "title": "Photoreal three.js render using SDF materials",
+    "result": "website",
+    "tools": [
+      "three"
+    ],
+    "tools_link": "https://x.com/ty_kra_lab/status/2134730857613074644",
+    "recipe": null,
+    "demo": null,
+    "likes": 2155,
+    "seen_at": "2026-12-24",
+    "link": {
+      "ok": true,
+      "checked": "2026-12-24",
+      "fails": 0
+    },
+    "gone": false,
+    "tested": null
+  },
+  {
+    "id": "echtzeittokyo-2131845061910372816",
+    "url": "https://x.com/echtzeittokyo/status/2131845061910372816",
+    "author": "echtzeittokyo",
+    "date": "2026-12-12",
+    "title": "Deckard's apartment real-time in Unreal",
+    "result": "video",
+    "tools": [
+      "gpt-astra",
+      "unreal",
+      "blender",
+      "tripo"
+    ],
+    "also": [
+      "an MCP server for Blender"
+    ],
+    "tools_link": "https://x.com/echtzeittokyo/status/2131845061910372816",
+    "recipe": null,
+    "demo": null,
+    "likes": 2137,
+    "seen_at": "2026-12-24",
+    "link": {
+      "ok": true,
+      "checked": "2026-12-24",
+      "fails": 0
+    },
+    "gone": false,
+    "tested": null
+  },
+  {
+    "id": "vfxproxima-2134770380053340636",
+    "url": "https://x.com/vfxproxima/status/2134770380053340636",
+    "author": "vfxproxima",
+    "date": "2026-12-20",
+    "title": "Recreated Astra launch video with no AI generation spend",
+    "result": "video",
+    "tools": [
+      "gpt-astra"
+    ],
+    "tools_link": "https://x.com/vfxproxima/status/2134770380053340636",
+    "recipe": null,
+    "demo": null,
+    "likes": 1968,
+    "seen_at": "2026-12-24",
+    "link": {
+      "ok": true,
+      "checked": "2026-12-24",
+      "fails": 0
+    },
+    "gone": false,
+    "tested": null
+  },
+  {
+    "id": "athrix_codes-2135646790628389208",
+    "url": "https://x.com/athrix_codes/status/2135646790628389208",
+    "author": "athrix_codes",
+    "date": "2026-12-23",
+    "title": "A film by eptastudios, recreated in code",
+    "result": "video",
+    "tools": [
+      "claude-opus",
+      "claude-code"
+    ],
+    "tools_link": "https://x.com/athrix_codes/status/2135727201391964622",
+    "recipe": null,
+    "demo": null,
+    "likes": 2003,
+    "seen_at": "2026-12-24",
+    "link": {
+      "ok": true,
+      "checked": "2026-12-24",
+      "fails": 0
+    },
+    "gone": false,
+    "tested": null
+  },
+  {
+    "id": "bilawalsidhu-2128962576596013397",
+    "url": "https://x.com/bilawalsidhu/status/2128962576596013397",
+    "author": "bilawalsidhu",
+    "date": "2026-12-04",
+    "title": "Golden Temple digital twin from YouTube videos",
+    "result": "other",
+    "tools": [
+      "claude-opus",
+      "gemini-neon"
+    ],
+    "also": [
+      "3D gaussian splat",
+      "an unnamed AI agent"
+    ],
+    "tools_link": "https://x.com/bilawalsidhu/status/2128962576596013397",
+    "recipe": null,
+    "demo": null,
+    "likes": 1799,
+    "seen_at": "2026-12-24",
+    "link": {
+      "ok": true,
+      "checked": "2026-12-24",
+      "fails": 0
+    },
+    "gone": false,
+    "tested": null
+  },
+  {
+    "id": "IntLab0000-2132512632410431659",
+    "url": "https://x.com/IntLab0000/status/2132512632410431659",
+    "author": "IntLab0000",
+    "date": "2026-12-14",
+    "title": "Music-synced animation from Kling with Astra-built MIDI",
+    "result": "video",
+    "tools": [
+      "kling",
+      "gpt-astra",
+      "suno"
+    ],
+    "tools_link": "https://x.com/IntLab0000/status/2132512632410431659",
+    "recipe": null,
+    "demo": null,
+    "likes": 1695,
+    "seen_at": "2026-12-24",
+    "link": {
+      "ok": true,
+      "checked": "2026-12-24",
+      "fails": 0
+    },
+    "gone": false,
+    "tested": null
+  },
+  {
+    "id": "eliott__mogenet-2133290569510043980",
+    "url": "https://x.com/eliott__mogenet/status/2133290569510043980",
+    "author": "eliott__mogenet",
+    "date": "2026-12-16",
+    "title": "Texas town tracking shot for a short film",
+    "result": "video",
+    "tools": [
+      "gpt-astra",
+      "three",
+      "blender"
+    ],
+    "also": [
+      "startvoyager cloud GPUs"
+    ],
+    "tools_link": "https://x.com/eliott__mogenet/status/2134645619939516647",
+    "recipe": null,
+    "demo": null,
+    "likes": 1506,
+    "seen_at": "2026-12-24",
+    "link": {
+      "ok": true,
+      "checked": "2026-12-24",
+      "fails": 0
+    },
+    "gone": false,
+    "tested": null
+  },
+  {
+    "id": "DhruvvSaroha-2135275965295308849",
+    "url": "https://x.com/DhruvvSaroha/status/2135275965295308849",
+    "author": "DhruvvSaroha",
+    "date": "2026-12-22",
+    "title": "A Blender scene by Claude, in 6 minutes",
+    "result": "video",
+    "tools": [
+      "claude-opus",
+      "blender"
+    ],
+    "tools_link": "https://x.com/DhruvvSaroha/status/2135275965295308849",
+    "recipe": null,
+    "demo": null,
+    "likes": 1499,
+    "seen_at": "2026-12-24",
+    "link": {
+      "ok": true,
+      "checked": "2026-12-24",
+      "fails": 0
+    },
+    "gone": false,
+    "tested": null
+  },
+  {
+    "id": "rms80-2128534751686619166",
+    "url": "https://x.com/rms80/status/2128534751686619166",
+    "author": "rms80",
+    "date": "2026-12-03",
+    "title": "iPhone video turned into a Blender 3D scene",
+    "result": "video",
+    "tools": [
+      "codex",
+      "gpt-astra",
+      "blender",
+      "colmap"
+    ],
+    "also": [
+      "an MCP server for Blender"
+    ],
+    "tools_link": "https://x.com/rms80/status/2128709318312612088",
+    "recipe": null,
+    "demo": null,
+    "likes": 1374,
+    "seen_at": "2026-12-24",
+    "link": {
+      "ok": true,
+      "checked": "2026-12-24",
+      "fails": 0
+    },
+    "gone": false,
+    "tested": null
+  },
+  {
+    "id": "kevin_t_ngo-2135614268926316634",
+    "url": "https://x.com/kevin_t_ngo/status/2135614268926316634",
+    "author": "kevin_t_ngo",
+    "date": "2026-12-23",
+    "title": "Browser mini-planet builder",
+    "result": "website",
+    "tools": [
+      "fal",
+      "claude-opus"
+    ],
+    "tools_link": "https://x.com/kevin_t_ngo/status/2135614268926316634",
+    "recipe": null,
+    "demo": "https://small-gravity.vercel.app/",
+    "likes": 1383,
+    "seen_at": "2026-12-24",
+    "link": {
+      "ok": true,
+      "checked": "2026-12-24",
+      "fails": 0
+    },
+    "gone": false,
+    "tested": null
+  },
+  {
+    "id": "echtzeittokyo-2127086575121043602",
+    "url": "https://x.com/echtzeittokyo/status/2127086575121043602",
+    "author": "echtzeittokyo",
+    "date": "2026-11-29",
+    "title": "The Bradbury street of Blade Runner rebuilt in Unreal",
+    "result": "video",
+    "tools": [
+      "claude",
+      "blender",
+      "unreal",
+      "tripo"
+    ],
+    "also": [
+      "an MCP server for Blender"
+    ],
+    "tools_link": "https://x.com/echtzeittokyo/status/2128474215061868711",
+    "recipe": null,
+    "demo": null,
+    "likes": 1655,
+    "seen_at": "2026-12-24",
+    "link": {
+      "ok": true,
+      "checked": "2026-12-24",
+      "fails": 0
+    },
+    "gone": false,
+    "tested": null
+  },
+  {
+    "id": "danluu-2135251978267840560",
+    "url": "https://x.com/danluu/status/2135251978267840560",
+    "author": "danluu",
+    "date": "2026-12-22",
+    "title": "Ray-traced Vancouver with inline skating game",
+    "result": "game",
+    "tools": [
+      "claude-opus"
+    ],
+    "also": [
+      "custom ray tracer"
+    ],
+    "tools_link": "https://x.com/danluu/status/2135251978267840560",
+    "recipe": null,
+    "demo": "https://danluu.com/game/vancouver/",
+    "likes": 1154,
+    "seen_at": "2026-12-24",
+    "link": {
+      "ok": true,
+      "checked": "2026-12-24",
+      "fails": 0
+    },
+    "gone": false,
+    "tested": null
+  },
+  {
+    "id": "alexfredo87-2135118331770552616",
+    "url": "https://x.com/alexfredo87/status/2135118331770552616",
+    "author": "alexfredo87",
+    "date": "2026-12-21",
+    "title": "Game where everything around you melts",
+    "result": "game",
+    "tools": [
+      "gpt-astra",
+      "three"
+    ],
+    "tools_link": "https://x.com/alexfredo87/status/2135118331770552616",
+    "recipe": null,
+    "demo": null,
+    "likes": 1103,
+    "seen_at": "2026-12-24",
+    "link": {
+      "ok": true,
+      "checked": "2026-12-24",
+      "fails": 0
+    },
+    "gone": false,
+    "tested": null
+  },
+  {
+    "id": "dangreenheck-2130957856774013216",
+    "url": "https://x.com/dangreenheck/status/2130957856774013216",
+    "author": "dangreenheck",
+    "date": "2026-12-10",
+    "title": "Realistic water in Three.js",
+    "result": "other",
+    "tools": [
+      "three"
+    ],
+    "tools_link": "https://x.com/dangreenheck/status/2130957856774013216",
+    "recipe": null,
+    "demo": null,
+    "likes": 989,
+    "seen_at": "2026-12-24",
+    "link": {
+      "ok": true,
+      "checked": "2026-12-24",
+      "fails": 0
+    },
+    "gone": false,
+    "tested": null
+  },
+  {
+    "id": "Alex_Vainshtein-2127797601047089201",
+    "url": "https://x.com/Alex_Vainshtein/status/2127797601047089201",
+    "author": "Alex_Vainshtein",
+    "date": "2026-12-01",
+    "title": "ENVAREL photoreal environment engine for Three.js",
+    "result": "other",
+    "tools": [
+      "three",
+      "claude",
+      "chatgpt",
+      "blender",
+      "webgpu"
+    ],
+    "tools_link": "https://x.com/Alex_Vainshtein/status/2127978007415459983",
+    "recipe": null,
+    "demo": null,
+    "likes": 902,
+    "seen_at": "2026-12-24",
+    "link": {
+      "ok": true,
+      "checked": "2026-12-24",
+      "fails": 0
+    },
+    "gone": false,
+    "tested": null
+  },
+  {
+    "id": "Dimillian-2132519915836088373",
+    "url": "https://x.com/Dimillian/status/2132519915836088373",
+    "author": "Dimillian",
+    "date": "2026-12-14",
+    "title": "La Nocturne pool zone added to Afterlight",
+    "result": "website",
+    "tools": [
+      "gpt-astra",
+      "three"
+    ],
+    "also": [
+      "custom engine"
+    ],
+    "tools_link": "https://x.com/Dimillian/status/2132519915836088373",
+    "recipe": null,
+    "demo": "https://afterlight-piscine-des-ormes.openai.chatgpt.site/?start=nocturne",
+    "likes": 893,
+    "seen_at": "2026-12-24",
+    "link": {
+      "ok": true,
+      "checked": "2026-12-24",
+      "fails": 0
+    },
+    "gone": false,
+    "tested": null
+  },
+  {
+    "id": "scottstts-2126411782411427883",
+    "url": "https://x.com/scottstts/status/2126411782411427883",
+    "author": "scottstts",
+    "date": "2026-11-27",
+    "title": "First-person virtual spaceship in the browser",
+    "result": "website",
+    "tools": [
+      "three",
+      "claude-fable",
+      "gemini-neon"
+    ],
+    "tools_link": "https://x.com/scottstts/status/2126411782411427883",
+    "recipe": null,
+    "demo": "http://exponential.scottsun.io",
+    "likes": 805,
+    "seen_at": "2026-12-24",
+    "link": {
+      "ok": true,
+      "checked": "2026-12-24",
+      "fails": 0
+    },
+    "gone": false,
+    "tested": null
+  },
+  {
+    "id": "AristideBenoist-2127457640179523885",
+    "url": "https://x.com/AristideBenoist/status/2127457640179523885",
+    "author": "AristideBenoist",
+    "date": "2026-11-30",
+    "title": "WebGPU slider engine demo",
+    "result": "website",
+    "tools": [
+      "webgpu"
+    ],
+    "tools_link": "https://x.com/AristideBenoist/status/2127457640179523885",
+    "recipe": null,
+    "demo": null,
+    "likes": 785,
+    "seen_at": "2026-12-24",
+    "link": {
+      "ok": true,
+      "checked": "2026-12-24",
+      "fails": 0
+    },
+    "gone": false,
+    "tested": null
+  },
+  {
+    "id": "AiNamanari33743-2128232741754097700",
+    "url": "https://x.com/AiNamanari33743/status/2128232741754097700",
+    "author": "AiNamanari33743",
+    "date": "2026-12-02",
+    "title": "Dusk Train music video",
+    "result": "video",
+    "tools": [
+      "gemini-neon",
+      "blender"
+    ],
+    "also": [
+      "an MCP server for Blender"
+    ],
+    "tools_link": "https://x.com/AiNamanari33743/status/2128232741754097700",
+    "recipe": null,
+    "demo": null,
+    "likes": 767,
+    "seen_at": "2026-12-24",
+    "link": {
+      "ok": true,
+      "checked": "2026-12-24",
+      "fails": 0
+    },
+    "gone": false,
+    "tested": null
+  },
+  {
+    "id": "javpixel_art-2125403467942654008",
+    "url": "https://x.com/javpixel_art/status/2125403467942654008",
+    "author": "javpixel_art",
+    "date": "2026-11-25",
+    "title": "The Abduction: fully 3D three.js short",
+    "result": "video",
+    "tools": [
+      "three",
+      "gpt-astra",
+      "suno"
+    ],
+    "also": [
+      "ImageGen"
+    ],
+    "tools_link": "https://x.com/javpixel_art/status/2125635106517950667",
+    "recipe": null,
+    "demo": null,
+    "likes": 737,
+    "seen_at": "2026-12-24",
+    "link": {
+      "ok": true,
+      "checked": "2026-12-24",
+      "fails": 0
+    },
+    "gone": false,
+    "tested": null
+  },
+  {
+    "id": "PBarbaste-2134691680829759811",
+    "url": "https://x.com/PBarbaste/status/2134691680829759811",
+    "author": "PBarbaste",
+    "date": "2026-12-20",
+    "title": "Atlas: flight simulator for the observable universe",
+    "result": "website",
+    "tools": [
+      "gpt-astra",
+      "three",
+      "webgpu"
+    ],
+    "tools_link": "https://x.com/PBarbaste/status/2134691680829759811",
+    "recipe": null,
+    "demo": null,
+    "likes": 674,
+    "seen_at": "2026-12-24",
+    "link": {
+      "ok": true,
+      "checked": "2026-12-24",
+      "fails": 0
+    },
+    "gone": false,
+    "tested": null
+  },
+  {
+    "id": "Leo_Elory-2135460106351612299",
+    "url": "https://x.com/Leo_Elory/status/2135460106351612299",
+    "author": "Leo_Elory",
+    "date": "2026-12-22",
+    "title": "Tokyo street racing game in raw three.js",
+    "result": "game",
+    "tools": [
+      "claude-opus",
+      "three"
+    ],
+    "tools_link": "https://x.com/Leo_Elory/status/2135460106351612299",
+    "recipe": null,
+    "demo": null,
+    "likes": 643,
+    "seen_at": "2026-12-24",
+    "link": {
+      "ok": true,
+      "checked": "2026-12-24",
+      "fails": 0
+    },
+    "gone": false,
+    "tested": null
+  },
+  {
+    "id": "kevin_t_ngo-2135235385257271552",
+    "url": "https://x.com/kevin_t_ngo/status/2135235385257271552",
+    "author": "kevin_t_ngo",
+    "date": "2026-12-22",
+    "title": "Browser boat ride through eight worlds",
+    "result": "game",
+    "tools": [
+      "claude-opus",
+      "fal",
+      "blender"
+    ],
+    "tools_link": "https://x.com/kevin_t_ngo/status/2135235385257271552",
+    "recipe": null,
+    "demo": "https://water-boat-ride.vercel.app/",
+    "likes": 630,
+    "seen_at": "2026-12-24",
+    "link": {
+      "ok": true,
+      "checked": "2026-12-24",
+      "fails": 0
+    },
+    "gone": false,
+    "tested": null
+  },
+  {
+    "id": "Nkondo_funtech-2127939196350501022",
+    "url": "https://x.com/Nkondo_funtech/status/2127939196350501022",
+    "author": "Nkondo_funtech",
+    "date": "2026-12-02",
+    "title": "A scramble crossing ported from Blender to UE5",
+    "result": "video",
+    "tools": [
+      "claude",
+      "blender",
+      "unreal"
+    ],
+    "tools_link": "https://x.com/Nkondo_funtech/status/2127939196350501022",
+    "recipe": null,
+    "demo": null,
+    "likes": 628,
+    "seen_at": "2026-12-24",
+    "link": {
+      "ok": true,
+      "checked": "2026-12-24",
+      "fails": 0
+    },
+    "gone": false,
+    "tested": null
+  },
+  {
+    "id": "SamyazaSpeaks-2134094511211261999",
+    "url": "https://x.com/SamyazaSpeaks/status/2134094511211261999",
+    "author": "SamyazaSpeaks",
+    "date": "2026-12-19",
+    "title": "Ancient Rome: Blender blockout restyled by Seedance",
+    "result": "video",
+    "tools": [
+      "gpt-astra",
+      "blender",
+      "seedance",
+      "venice"
+    ],
+    "tools_link": "https://x.com/SamyazaSpeaks/status/2134094511211261999",
+    "recipe": null,
+    "demo": null,
+    "likes": 586,
+    "seen_at": "2026-12-24",
+    "link": {
+      "ok": true,
+      "checked": "2026-12-24",
+      "fails": 0
+    },
+    "gone": false,
+    "tested": null
+  },
+  {
+    "id": "LeeLinAI123-2132881762363879505",
+    "url": "https://x.com/LeeLinAI123/status/2132881762363879505",
+    "author": "LeeLinAI123",
+    "date": "2026-12-15",
+    "title": "Beijing tourism ad in launch-video style",
+    "result": "video",
+    "tools": [
+      "gpt-astra"
+    ],
+    "tools_link": "https://x.com/LeeLinAI123/status/2132881762363879505",
+    "recipe": null,
+    "demo": null,
+    "likes": 580,
+    "seen_at": "2026-12-24",
+    "link": {
+      "ok": true,
+      "checked": "2026-12-24",
+      "fails": 0
+    },
+    "gone": false,
+    "tested": null
+  },
+  {
+    "id": "OdinLovis-2127503576696287687",
+    "url": "https://x.com/OdinLovis/status/2127503576696287687",
+    "author": "OdinLovis",
+    "date": "2026-11-30",
+    "title": "Browser crash-physics toy at 60 fps",
+    "result": "website",
+    "tools": [
+      "claude",
+      "fal"
+    ],
+    "tools_link": "https://x.com/OdinLovis/status/2127503576696287687",
+    "recipe": null,
+    "demo": "https://low-sun-five.vercel.app",
+    "likes": 511,
+    "seen_at": "2026-12-24",
+    "link": {
+      "ok": true,
+      "checked": "2026-12-24",
+      "fails": 0
+    },
+    "gone": false,
+    "tested": null
+  },
+  {
+    "id": "maindrovex-2129659643584454719",
+    "url": "https://x.com/maindrovex/status/2129659643584454719",
+    "author": "maindrovex",
+    "date": "2026-12-06",
+    "title": "Rainy street scene generated by code",
+    "result": "video",
+    "tools": [
+      "claude",
+      "blender"
+    ],
+    "also": [
+      "custom skill"
+    ],
+    "tools_link": "https://x.com/maindrovex/status/2129659643584454719",
+    "recipe": null,
+    "demo": null,
+    "likes": 467,
+    "seen_at": "2026-12-24",
+    "link": {
+      "ok": true,
+      "checked": "2026-12-24",
+      "fails": 0
+    },
+    "gone": false,
+    "tested": null
+  },
+  {
+    "id": "kapish_dima-2127429889926246671",
+    "url": "https://x.com/kapish_dima/status/2127429889926246671",
+    "author": "kapish_dima",
+    "date": "2026-11-30",
+    "title": "Video recreated in Remotion in almost 12 hours",
+    "result": "video",
+    "tools": [
+      "remotion"
+    ],
+    "tools_link": "https://x.com/kapish_dima/status/2127429889926246671",
+    "recipe": null,
+    "demo": null,
+    "likes": 465,
+    "seen_at": "2026-12-24",
+    "link": {
+      "ok": true,
+      "checked": "2026-12-24",
+      "fails": 0
+    },
+    "gone": false,
+    "tested": null
+  },
+  {
+    "id": "axultan-2135461470641193176",
+    "url": "https://x.com/axultan/status/2135461470641193176",
+    "author": "axultan",
+    "date": "2026-12-22",
+    "title": "18-shot product commercial from chat, by Higgsfield’s head of product",
+    "result": "video",
+    "tools": [
+      "claude-opus",
+      "higgsfield",
+      "cinema-4d",
+      "redshift"
+    ],
+    "tools_link": "https://x.com/axultan/status/2135461470641193176",
+    "recipe": null,
+    "demo": null,
+    "likes": 445,
+    "seen_at": "2026-12-24",
+    "link": {
+      "ok": true,
+      "checked": "2026-12-24",
+      "fails": 0
+    },
+    "gone": false,
+    "tested": null
+  },
+  {
+    "id": "mhilmi-2135258199099850983",
+    "url": "https://x.com/mhilmi/status/2135258199099850983",
+    "author": "mhilmi",
+    "date": "2026-12-22",
+    "title": "1999 Lower East Side graffiti game",
+    "result": "game",
+    "tools": [
+      "gpt-astra",
+      "unreal",
+      "runreal-tools"
+    ],
+    "tools_link": "https://x.com/mhilmi/status/2135258199099850983",
+    "recipe": null,
+    "demo": null,
+    "likes": 439,
+    "seen_at": "2026-12-24",
+    "link": {
+      "ok": true,
+      "checked": "2026-12-24",
+      "fails": 0
+    },
+    "gone": false,
+    "tested": null
+  },
+  {
+    "id": "iamchuck504-2128353925380080013",
+    "url": "https://x.com/iamchuck504/status/2128353925380080013",
+    "author": "iamchuck504",
+    "date": "2026-12-03",
+    "title": "Crashterra: one-shot FPS with no asset files",
+    "result": "game",
+    "tools": [
+      "claude-fable",
+      "claude-opus",
+      "gpt-astra",
+      "three"
+    ],
+    "also": [
+      "TypeScript"
+    ],
+    "tools_link": "https://x.com/iamchuck504/status/2128353925380080013",
+    "recipe": null,
+    "demo": "https://crashterra.vercel.app",
+    "likes": 426,
+    "seen_at": "2026-12-24",
+    "link": {
+      "ok": true,
+      "checked": "2026-12-24",
+      "fails": 0
+    },
+    "gone": false,
+    "tested": null
+  },
+  {
+    "id": "dhruvalgolakiya-2133650477057450274",
+    "url": "https://x.com/dhruvalgolakiya/status/2133650477057450274",
+    "author": "dhruvalgolakiya",
+    "date": "2026-12-17",
+    "title": "White Hull: a browser scene with a custom C++ lighting engine",
+    "result": "website",
+    "tools": [
+      "gpt-astra",
+      "blender",
+      "three"
+    ],
+    "also": [
+      "custom C++ lighting engine",
+      "startvoyager cloud GPUs"
+    ],
+    "tools_link": "https://x.com/dhruvalgolakiya/status/2133650477057450274",
+    "recipe": null,
+    "demo": "https://patch.gg/play/dhruval-golakiya/white-hull",
+    "likes": 399,
+    "seen_at": "2026-12-24",
+    "link": {
+      "ok": true,
+      "checked": "2026-12-24",
+      "fails": 0
+    },
+    "gone": false,
+    "tested": null
+  },
+  {
+    "id": "gane0wav-2125413988943171769",
+    "url": "https://x.com/gane0wav/status/2125413988943171769",
+    "author": "gane0wav",
+    "date": "2026-11-25",
+    "title": "576 tiles moving as one motion graphic",
+    "result": "video",
+    "tools": [
+      "claude"
+    ],
+    "tools_link": "https://x.com/gane0wav/status/2125413988943171769",
+    "recipe": null,
+    "demo": null,
+    "likes": 391,
+    "seen_at": "2026-12-24",
+    "link": {
+      "ok": true,
+      "checked": "2026-12-24",
+      "fails": 0
+    },
+    "gone": false,
+    "tested": null
+  },
+  {
+    "id": "YevhenNL-2126749008962183500",
+    "url": "https://x.com/YevhenNL/status/2126749008962183500",
+    "author": "YevhenNL",
+    "date": "2026-11-28",
+    "title": "3D ski piste map coloured by gradient",
+    "result": "website",
+    "tools": [
+      "three"
+    ],
+    "also": [
+      "an unnamed AI agent",
+      "IGN DEM data"
+    ],
+    "tools_link": "https://x.com/YevhenNL/status/2126749008962183500",
+    "recipe": null,
+    "demo": "https://skichart.com/la-plagne/",
+    "likes": 379,
+    "seen_at": "2026-12-24",
+    "link": {
+      "ok": true,
+      "checked": "2026-12-24",
+      "fails": 0
+    },
+    "gone": false,
+    "tested": null
+  },
+  {
+    "id": "javpixel_art-2132507591414554981",
+    "url": "https://x.com/javpixel_art/status/2132507591414554981",
+    "author": "javpixel_art",
+    "date": "2026-12-14",
+    "title": "Hellrally: heavy-metal 90s racing game",
+    "result": "game",
+    "tools": [
+      "gpt-astra",
+      "three",
+      "suno",
+      "elevenlabs"
+    ],
+    "tools_link": "https://x.com/javpixel_art/status/2132507591414554981",
+    "recipe": null,
+    "demo": null,
+    "likes": 356,
+    "seen_at": "2026-12-24",
+    "link": {
+      "ok": true,
+      "checked": "2026-12-24",
+      "fails": 0
+    },
+    "gone": false,
+    "tested": null
+  },
+  {
+    "id": "kitsutoma1345-2130420377939747212",
+    "url": "https://x.com/kitsutoma1345/status/2130420377939747212",
+    "author": "kitsutoma1345",
+    "date": "2026-12-08",
+    "title": "Low-poly GTA-style delivery driver game",
+    "result": "game",
+    "tools": [
+      "three"
+    ],
+    "tools_link": "https://x.com/kitsutoma1345/status/2130420377939747212",
+    "recipe": null,
+    "demo": "https://opengame.io/g/g9i9u4gyhk",
+    "likes": 342,
+    "seen_at": "2026-12-24",
+    "link": {
+      "ok": true,
+      "checked": "2026-12-24",
+      "fails": 0
+    },
+    "gone": false,
+    "tested": null
+  },
+  {
+    "id": "javpixel_art-2133332563414413810",
+    "url": "https://x.com/javpixel_art/status/2133332563414413810",
+    "author": "javpixel_art",
+    "date": "2026-12-16",
+    "title": "Tilt!: atmospheric real-time 3D scene",
+    "result": "website",
+    "tools": [
+      "gpt-astra",
+      "three",
+      "suno",
+      "elevenlabs"
+    ],
+    "also": [
+      "MetaHuman"
+    ],
+    "tools_link": "https://x.com/javpixel_art/status/2133614157945606341",
+    "recipe": null,
+    "demo": null,
+    "likes": 341,
+    "seen_at": "2026-12-24",
+    "link": {
+      "ok": true,
+      "checked": "2026-12-24",
+      "fails": 0
+    },
+    "gone": false,
+    "tested": null
+  },
+  {
+    "id": "BrandynShips-2135783885677944887",
+    "url": "https://x.com/BrandynShips/status/2135783885677944887",
+    "author": "BrandynShips",
+    "date": "2026-12-23",
+    "title": "Volumetric clouds and weather for browser games",
+    "result": "other",
+    "tools": [
+      "three",
+      "webgpu"
+    ],
+    "tools_link": "https://x.com/BrandynShips/status/2135783885677944887",
+    "recipe": null,
+    "demo": null,
+    "likes": 350,
+    "seen_at": "2026-12-24",
+    "link": {
+      "ok": true,
+      "checked": "2026-12-24",
+      "fails": 0
+    },
+    "gone": false,
+    "tested": null
+  },
+  {
+    "id": "john__allard-2131896385876439300",
+    "url": "https://x.com/john__allard/status/2131896385876439300",
+    "author": "john__allard",
+    "date": "2026-12-12",
+    "title": "Somme artillery barrage film remade in 12 hours",
+    "result": "video",
+    "tools": [
+      "gpt-astra",
+      "blender"
+    ],
+    "also": [
+      "CUDA volumetric renderer"
+    ],
+    "tools_link": "https://x.com/john__allard/status/2131896385876439300",
+    "recipe": null,
+    "demo": "https://ww1-simulations.jhallard.com/somme/play/",
+    "likes": 271,
+    "seen_at": "2026-12-24",
+    "link": {
+      "ok": true,
+      "checked": "2026-12-24",
+      "fails": 0
+    },
+    "gone": false,
+    "tested": null
+  },
+  {
+    "id": "PranitAgrawal4-2132165057203282401",
+    "url": "https://x.com/PranitAgrawal4/status/2132165057203282401",
+    "author": "PranitAgrawal4",
+    "date": "2026-12-13",
+    "title": "Entering the Colosseum as a gladiator, 100 AD",
+    "result": "video",
+    "tools": [
+      "gpt-astra",
+      "blender"
+    ],
+    "tools_link": "https://x.com/PranitAgrawal4/status/2132165057203282401",
+    "recipe": null,
+    "demo": null,
+    "likes": 200,
+    "seen_at": "2026-12-24",
+    "link": {
+      "ok": true,
+      "checked": "2026-12-24",
+      "fails": 0
+    },
+    "gone": false,
+    "tested": null
+  },
+  {
+    "id": "viktoroddy-2134335144823783468",
+    "url": "https://x.com/viktoroddy/status/2134335144823783468",
+    "author": "viktoroddy",
+    "date": "2026-12-19",
+    "title": "Scroll-driven food product site",
+    "result": "website",
+    "tools": [
+      "seedance",
+      "claude"
+    ],
+    "tools_link": "https://x.com/viktoroddy/status/2134335144823783468",
+    "recipe": null,
+    "demo": null,
+    "likes": 146,
+    "seen_at": "2026-12-24",
+    "link": {
+      "ok": true,
+      "checked": "2026-12-24",
+      "fails": 0
+    },
+    "gone": false,
+    "tested": null
+  },
+  {
+    "id": "chesny-2131468154761003149",
+    "url": "https://x.com/chesny/status/2131468154761003149",
+    "author": "chesny",
+    "date": "2026-12-11",
+    "title": "Fictional perfume drama ad",
+    "result": "video",
+    "tools": [
+      "dreamina"
+    ],
+    "tools_link": "https://x.com/chesny/status/2131468154761003149",
+    "recipe": null,
+    "demo": null,
+    "likes": 123,
+    "seen_at": "2026-12-24",
+    "link": {
+      "ok": true,
+      "checked": "2026-12-24",
+      "fails": 0
+    },
+    "gone": false,
+    "tested": null
+  },
+  {
+    "id": "Avenoxai-2135303038168686971",
+    "url": "https://x.com/Avenoxai/status/2135303038168686971",
+    "author": "Avenoxai",
+    "date": "2026-12-22",
+    "title": "Chalk in an empty classroom tells the story of the singularity",
+    "result": "video",
+    "tools": [
+      "claude-opus",
+      "three",
+      "blender",
+      "python"
+    ],
+    "tools_link": "https://github.com/avenoxai/tebesir",
+    "recipe": {
+      "quote": "make me feel the singularity",
+      "link": "https://github.com/avenoxai/tebesir"
+    },
+    "demo": null,
+    "likes": 37170,
+    "seen_at": "2026-12-24",
+    "link": {
+      "ok": true,
+      "checked": "2026-12-24",
+      "fails": 0
+    },
+    "gone": false,
+    "tested": null
+  },
+  {
+    "id": "anmoltukrel-2135147978532737435",
+    "url": "https://x.com/anmoltukrel/status/2135147978532737435",
+    "author": "anmoltukrel",
+    "date": "2026-12-21",
+    "title": "Manhattan rebuilt in code, explored by bike",
+    "result": "game",
+    "tools": [
+      "claude-opus"
+    ],
+    "tools_link": "https://x.com/anmoltukrel/status/2135147978532737435",
+    "recipe": null,
+    "demo": null,
+    "likes": 23157,
+    "seen_at": "2026-12-24",
+    "link": {
+      "ok": true,
+      "checked": "2026-12-24",
+      "fails": 0
+    },
+    "gone": false,
+    "tested": null
+  },
+  {
+    "id": "mattshumer_-2131474253505573013",
+    "url": "https://x.com/mattshumer_/status/2131474253505573013",
+    "author": "mattshumer_",
+    "date": "2026-12-11",
+    "title": "A destruction game from one prompt",
+    "result": "game",
+    "tools": [
+      "gpt-astra"
+    ],
+    "tools_link": "https://x.com/mattshumer_/status/2131474253505573013",
+    "recipe": null,
+    "demo": "https://www.spawn.co/@mattshumer/aftershock",
+    "likes": 17801,
+    "seen_at": "2026-12-24",
+    "link": {
+      "ok": true,
+      "checked": "2026-12-24",
+      "fails": 0
+    },
+    "gone": false,
+    "tested": null
+  },
+  {
+    "id": "Khazix0918-2132275712455540912",
+    "url": "https://x.com/Khazix0918/status/2132275712455540912",
+    "author": "Khazix0918",
+    "date": "2026-12-14",
+    "title": "Old Summer Palace restored, time running backwards",
+    "result": "video",
+    "tools": [
+      "gpt-astra"
+    ],
+    "tools_link": "https://x.com/Khazix0918/status/2132275712455540912",
+    "recipe": null,
+    "demo": null,
+    "likes": 17753,
+    "seen_at": "2026-12-24",
+    "link": {
+      "ok": true,
+      "checked": "2026-12-24",
+      "fails": 0
+    },
+    "gone": false,
+    "tested": null
+  },
+  {
+    "id": "boilerplatedev-2135389921548403091",
+    "url": "https://x.com/boilerplatedev/status/2135389921548403091",
+    "author": "boilerplatedev",
+    "date": "2026-12-22",
+    "title": "A seaplane through 50 years of graphics",
+    "result": "video",
+    "tools": [
+      "claude-opus",
+      "blender"
+    ],
+    "tools_link": "https://x.com/boilerplatedev/status/2135389921548403091",
+    "recipe": null,
+    "demo": null,
+    "likes": 12234,
+    "seen_at": "2026-12-24",
+    "link": {
+      "ok": true,
+      "checked": "2026-12-24",
+      "fails": 0
+    },
+    "gone": false,
+    "tested": null
+  },
+  {
+    "id": "TokenGremlin-2131553197080576035",
+    "url": "https://x.com/TokenGremlin/status/2131553197080576035",
+    "author": "TokenGremlin",
+    "date": "2026-12-12",
+    "title": "A 3D world in one HTML file under 15 MB",
+    "result": "game",
+    "tools": [
+      "gpt-astra"
+    ],
+    "tools_link": "https://x.com/TokenGremlin/status/2131553197080576035",
+    "recipe": null,
+    "demo": "https://sunwind-cycling-h7k9.tokengremlin.chatgpt.site/",
+    "likes": 11095,
+    "seen_at": "2026-12-24",
+    "link": {
+      "ok": true,
+      "checked": "2026-12-24",
+      "fails": 0
+    },
+    "gone": false,
+    "tested": null
+  },
+  {
+    "id": "alexalbert__-2135115179168072052",
+    "url": "https://x.com/alexalbert__/status/2135115179168072052",
+    "author": "alexalbert__",
+    "date": "2026-12-21",
+    "title": "Two race cars in heavy rain, all code",
+    "result": "video",
+    "tools": [
+      "claude-opus"
+    ],
+    "tools_link": "https://x.com/alexalbert__/status/2135115179168072052",
+    "recipe": {
+      "quote": "give me a 30 sec clip of two invented open-wheel cars fighting for the last lap in heavy rain at night, shot like a…",
+      "link": "https://x.com/alexalbert__/status/2135115181240066430"
+    },
+    "demo": null,
+    "likes": 9393,
+    "seen_at": "2026-12-24",
+    "link": {
+      "ok": true,
+      "checked": "2026-12-24",
+      "fails": 0
+    },
+    "gone": false,
+    "tested": null
+  },
+  {
+    "id": "TokenGremlin-2132062028676112460",
+    "url": "https://x.com/TokenGremlin/status/2132062028676112460",
+    "author": "TokenGremlin",
+    "date": "2026-12-13",
+    "title": "Cyberpunk open-world racing from two prompts",
+    "result": "game",
+    "tools": [
+      "gpt-astra",
+      "three",
+      "webgpu",
+      "blender",
+      "python"
+    ],
+    "tools_link": "https://x.com/TokenGremlin/status/2132062028676112460",
+    "recipe": null,
+    "demo": "https://shuto-edenfall.tokengremlin.chatgpt.site/",
+    "likes": 8291,
+    "seen_at": "2026-12-24",
+    "link": {
+      "ok": true,
+      "checked": "2026-12-24",
+      "fails": 0
+    },
+    "gone": false,
+    "tested": null
+  },
+  {
+    "id": "jsnnsa-2128957518655180985",
+    "url": "https://x.com/jsnnsa/status/2128957518655180985",
+    "author": "jsnnsa",
+    "date": "2026-12-04",
+    "title": "Orrow: an open world built by 1,600 agents",
+    "result": "game",
+    "tools": [
+      "claude-fable",
+      "midjourney"
+    ],
+    "tools_link": "https://x.com/jsnnsa/status/2128957518655180985",
+    "recipe": null,
+    "demo": "https://www.spawn.co/@j/orrow",
+    "likes": 7137,
+    "seen_at": "2026-12-24",
+    "link": {
+      "ok": true,
+      "checked": "2026-12-24",
+      "fails": 0
+    },
+    "gone": false,
+    "tested": null
+  },
+  {
+    "id": "Khazix0918-2131535183144996911",
+    "url": "https://x.com/Khazix0918/status/2131535183144996911",
+    "author": "Khazix0918",
+    "date": "2026-12-11",
+    "title": "The \"Along the River\" scroll as a 3D world",
+    "result": "video",
+    "tools": [
+      "gpt-astra"
+    ],
+    "tools_link": "https://x.com/Khazix0918/status/2131535183144996911",
+    "recipe": null,
+    "demo": null,
+    "likes": 6064,
+    "seen_at": "2026-12-24",
+    "link": {
+      "ok": true,
+      "checked": "2026-12-24",
+      "fails": 0
+    },
+    "gone": false,
+    "tested": null
+  },
+  {
+    "id": "ARTiV3RSE-2135631281547558982",
+    "url": "https://x.com/ARTiV3RSE/status/2135631281547558982",
+    "author": "ARTiV3RSE",
+    "date": "2026-12-23",
+    "title": "Liminal bowling alley",
+    "result": "video",
+    "tools": [
+      "claude-opus",
+      "blender",
+      "gpt-astra",
+      "python"
+    ],
+    "tools_link": "https://x.com/ARTiV3RSE/status/2135807747170226312",
+    "recipe": null,
+    "demo": null,
+    "likes": 5200,
+    "seen_at": "2026-12-24",
+    "link": {
+      "ok": true,
+      "checked": "2026-12-24",
+      "fails": 0
+    },
+    "gone": false,
+    "tested": null
+  },
+  {
+    "id": "GaryAIytb-2135698097284194445",
+    "url": "https://x.com/GaryAIytb/status/2135698097284194445",
+    "author": "GaryAIytb",
+    "date": "2026-12-23",
+    "title": "An old family home in rural Jiangnan, rendered from code",
+    "result": "video",
+    "tools": [
+      "claude-opus",
+      "blender"
+    ],
+    "tools_link": "https://x.com/GaryAIytb/status/2135698097284194445",
+    "recipe": {
+      "quote": "整个江南老家，是 Opus 5.6 写代码在 Blender 里搭出来",
+      "link": "https://github.com/garycaogan/gary-hometown-3d"
+    },
+    "demo": null,
+    "likes": 4938,
+    "seen_at": "2026-12-24",
+    "link": {
+      "ok": true,
+      "checked": "2026-12-24",
+      "fails": 0
+    },
+    "gone": false,
+    "tested": null
+  },
+  {
+    "id": "nikosolenne-2135162828592189906",
+    "url": "https://x.com/nikosolenne/status/2135162828592189906",
+    "author": "nikosolenne",
+    "date": "2026-12-21",
+    "title": "Big-wave surfing game in one hour",
+    "result": "game",
+    "tools": [
+      "claude-opus"
+    ],
+    "tools_link": "https://x.com/nikosolenne/status/2135162828592189906",
+    "recipe": null,
+    "demo": null,
+    "likes": 4285,
+    "seen_at": "2026-12-24",
+    "link": {
+      "ok": true,
+      "checked": "2026-12-24",
+      "fails": 0
+    },
+    "gone": false,
+    "tested": null
+  },
+  {
+    "id": "Avenoxai-2135226062032498837",
+    "url": "https://x.com/Avenoxai/status/2135226062032498837",
+    "author": "Avenoxai",
+    "date": "2026-12-22",
+    "title": "Kayıp Adam: a night search in a forest, built in Blender",
+    "result": "video",
+    "tools": [
+      "claude-opus",
+      "blender",
+      "elevenlabs"
+    ],
+    "tools_link": "https://x.com/Avenoxai/status/2135226062032498837",
+    "recipe": null,
+    "demo": null,
+    "likes": 3986,
+    "seen_at": "2026-12-24",
+    "link": {
+      "ok": true,
+      "checked": "2026-12-24",
+      "fails": 0
+    },
+    "gone": false,
+    "tested": null
+  },
+  {
+    "id": "NawafAi_-2131899404621922799",
+    "url": "https://x.com/NawafAi_/status/2131899404621922799",
+    "author": "NawafAi_",
+    "date": "2026-12-12",
+    "title": "Greek and Arab architecture in one walkable place",
+    "result": "website",
+    "tools": [
+      "gpt-astra",
+      "blender",
+      "three",
+      "gpt-image"
+    ],
+    "tools_link": "https://x.com/NawafAi_/status/2132042050938065078",
+    "recipe": null,
+    "demo": "https://bustan-al-naseem.n200n.chatgpt.site",
+    "likes": 3711,
+    "seen_at": "2026-12-24",
+    "link": {
+      "ok": true,
+      "checked": "2026-12-24",
+      "fails": 0
+    },
+    "gone": false,
+    "tested": null
+  },
+  {
+    "id": "matthewabides-2135357554809004311",
+    "url": "https://x.com/matthewabides/status/2135357554809004311",
+    "author": "matthewabides",
+    "date": "2026-12-22",
+    "title": "Trollvei 84: a rally road with its own engine",
+    "result": "game",
+    "tools": [
+      "claude",
+      "webgpu"
+    ],
+    "tools_link": "https://x.com/matthewabides/status/2135357557908603091",
+    "recipe": null,
+    "demo": null,
+    "likes": 3476,
+    "seen_at": "2026-12-24",
+    "link": {
+      "ok": true,
+      "checked": "2026-12-24",
+      "fails": 0
+    },
+    "gone": false,
+    "tested": null
+  },
+  {
+    "id": "edwinarbus-2135116148907888835",
+    "url": "https://x.com/edwinarbus/status/2135116148907888835",
+    "author": "edwinarbus",
+    "date": "2026-12-21",
+    "title": "500 cities in nested snow globes",
+    "result": "video",
+    "tools": [
+      "claude-opus",
+      "blender"
+    ],
+    "tools_link": "https://x.com/edwinarbus/status/2135215465991709042",
+    "recipe": null,
+    "demo": null,
+    "likes": 3375,
+    "seen_at": "2026-12-24",
+    "link": {
+      "ok": true,
+      "checked": "2026-12-24",
+      "fails": 0
+    },
+    "gone": false,
+    "tested": null
+  },
+  {
+    "id": "semichenkko-2135450436022817118",
+    "url": "https://x.com/semichenkko/status/2135450436022817118",
+    "author": "semichenkko",
+    "date": "2026-12-22",
+    "title": "First prompt vs final prompt: a desert storm",
+    "result": "video",
+    "tools": [
+      "claude-opus",
+      "blender"
+    ],
+    "also": [
+      "an unnamed MCP server"
+    ],
+    "tools_link": "https://x.com/semichenkko/status/2135450436022817118",
+    "recipe": null,
+    "demo": null,
+    "likes": 3234,
+    "seen_at": "2026-12-24",
+    "link": {
+      "ok": true,
+      "checked": "2026-12-24",
+      "fails": 0
+    },
+    "gone": false,
+    "tested": null
+  },
+  {
+    "id": "RezAIT00-2135379666839933154",
+    "url": "https://x.com/RezAIT00/status/2135379666839933154",
+    "author": "RezAIT00",
+    "date": "2026-12-22",
+    "title": "One minute through a man's own eyes",
+    "result": "video",
+    "tools": [
+      "claude-opus",
+      "blender"
+    ],
+    "tools_link": "https://x.com/RezAIT00/status/2135379666839933154",
+    "recipe": {
+      "quote": "No camera and no AI video model. Build entirely in blender.",
+      "link": "https://github.com/RezAIT00/agent-demos/tree/main/prompts/backyard-pov"
+    },
+    "demo": null,
+    "likes": 3221,
+    "seen_at": "2026-12-24",
+    "link": {
+      "ok": true,
+      "checked": "2026-12-24",
+      "fails": 0
+    },
+    "gone": false,
+    "tested": null
+  },
+  {
+    "id": "DaLucasGonzalez-2135110849840972190",
+    "url": "https://x.com/DaLucasGonzalez/status/2135110849840972190",
+    "author": "DaLucasGonzalez",
+    "date": "2026-12-21",
+    "title": "Short films made with code and 3D software",
+    "result": "video",
+    "tools": [
+      "claude-opus"
+    ],
+    "tools_link": "https://x.com/DaLucasGonzalez/status/2135110849840972190",
+    "recipe": null,
+    "demo": null,
+    "likes": 2957,
+    "seen_at": "2026-12-24",
+    "link": {
+      "ok": true,
+      "checked": "2026-12-24",
+      "fails": 0
+    },
+    "gone": false,
+    "tested": null
+  },
+  {
+    "id": "kevin_t_ngo-2132577679430037902",
+    "url": "https://x.com/kevin_t_ngo/status/2132577679430037902",
+    "author": "kevin_t_ngo",
+    "date": "2026-12-14",
+    "title": "Browser battle arena game",
+    "result": "game",
+    "tools": [
+      "gpt-astra",
+      "three",
+      "fal"
+    ],
+    "tools_link": "https://x.com/kevin_t_ngo/status/2132577679430037902",
+    "recipe": null,
+    "demo": "https://kevintngo.github.io/starglade-astra/",
+    "likes": 3295,
+    "seen_at": "2026-12-24",
+    "link": {
+      "ok": true,
+      "checked": "2026-12-24",
+      "fails": 0
+    },
+    "gone": false,
+    "tested": null
+  },
+  {
+    "id": "gokayfem-2131692150463271202",
+    "url": "https://x.com/gokayfem/status/2131692150463271202",
+    "author": "gokayfem",
+    "date": "2026-12-12",
+    "title": "A whole scene from one mathematical function",
+    "result": "video",
+    "tools": [
+      "gpt-astra"
+    ],
+    "tools_link": "https://x.com/gokayfem/status/2131692150463271202",
+    "recipe": null,
+    "demo": null,
+    "likes": 2652,
+    "seen_at": "2026-12-24",
+    "link": {
+      "ok": true,
+      "checked": "2026-12-24",
+      "fails": 0
+    },
+    "gone": false,
+    "tested": null
+  },
+  {
+    "id": "venturetwins-2131605814012154240",
+    "url": "https://x.com/venturetwins/status/2131605814012154240",
+    "author": "venturetwins",
+    "date": "2026-12-12",
+    "title": "A house walk-through from a listing link",
+    "result": "video",
+    "tools": [
+      "gpt-astra"
+    ],
+    "also": [
+      "custom C++ ray tracer"
+    ],
+    "tools_link": "https://x.com/venturetwins/status/2131638378135486906",
+    "recipe": null,
+    "demo": null,
+    "likes": 2425,
+    "seen_at": "2026-12-24",
+    "link": {
+      "ok": true,
+      "checked": "2026-12-24",
+      "fails": 0
+    },
+    "gone": false,
+    "tested": null
+  },
+  {
+    "id": "ForwardEditor-2135105319038865833",
+    "url": "https://x.com/ForwardEditor/status/2135105319038865833",
+    "author": "ForwardEditor",
+    "date": "2026-12-21",
+    "title": "Overnight ant terrarium simulation",
+    "result": "other",
+    "tools": [
+      "claude-opus"
+    ],
+    "tools_link": "https://x.com/ForwardEditor/status/2135105319038865833",
+    "recipe": null,
+    "demo": "https://soulful-quill-cgp7.here.now/",
+    "likes": 2293,
+    "seen_at": "2026-12-24",
+    "link": {
+      "ok": true,
+      "checked": "2026-12-24",
+      "fails": 0
+    },
+    "gone": false,
+    "tested": null
+  },
+  {
+    "id": "RezAIT00-2125766502985224495",
+    "url": "https://x.com/RezAIT00/status/2125766502985224495",
+    "author": "RezAIT00",
+    "date": "2026-11-26",
+    "title": "Opus Creates: a one-take film from code",
+    "result": "video",
+    "tools": [
+      "webgpu"
+    ],
+    "also": [
+      "Opus 5.6 (next)"
+    ],
+    "tools_link": "https://x.com/RezAIT00/status/2125766502985224495",
+    "recipe": {
+      "quote": "This took Opus 2 hours to create.",
+      "link": "https://github.com/RezAIT00/agent-demos/tree/main/prompts/creates-everything"
+    },
+    "demo": null,
+    "likes": 2083,
+    "seen_at": "2026-12-24",
+    "link": {
+      "ok": true,
+      "checked": "2026-12-24",
+      "fails": 0
+    },
+    "gone": false,
+    "tested": null
+  },
+  {
+    "id": "imjustnewatai-2135619409486168065",
+    "url": "https://x.com/imjustnewatai/status/2135619409486168065",
+    "author": "imjustnewatai",
+    "date": "2026-12-23",
+    "title": "All 117 billion people who ever lived, in one place",
+    "result": "video",
+    "tools": [
+      "claude-opus"
+    ],
+    "tools_link": "https://x.com/imjustnewatai/status/2135619409486168065",
+    "recipe": null,
+    "demo": null,
+    "likes": 1972,
+    "seen_at": "2026-12-24",
+    "link": {
+      "ok": true,
+      "checked": "2026-12-24",
+      "fails": 0
+    },
+    "gone": false,
+    "tested": null
+  },
+  {
+    "id": "ARTiV3RSE-2135237883074101551",
+    "url": "https://x.com/ARTiV3RSE/status/2135237883074101551",
+    "author": "ARTiV3RSE",
+    "date": "2026-12-22",
+    "title": "Dashcam footage of a tornado",
+    "result": "video",
+    "tools": [
+      "claude-opus",
+      "blender",
+      "gpt-astra"
+    ],
+    "tools_link": "https://x.com/ARTiV3RSE/status/2135259734093512826",
+    "recipe": null,
+    "demo": null,
+    "likes": 1414,
+    "seen_at": "2026-12-24",
+    "link": {
+      "ok": true,
+      "checked": "2026-12-24",
+      "fails": 0
+    },
+    "gone": false,
+    "tested": null
+  },
+  {
+    "id": "brainstormity-2128157518731862126",
+    "url": "https://x.com/brainstormity/status/2128157518731862126",
+    "author": "brainstormity",
+    "date": "2026-12-02",
+    "title": "A snap-fit Dash Button case from one Claude prompt, printed",
+    "result": "image",
+    "tools": [
+      "claude",
+      "a1-mini"
+    ],
+    "tools_link": "https://x.com/brainstormity/status/2128157518731862126",
+    "recipe": {
+      "quote": "\"You know the dimensions of the dash button, design a snap fit reusable case I can 3d print\"",
+      "link": "https://x.com/brainstormity/status/2128157518731862126"
+    },
+    "demo": null,
+    "likes": 339,
+    "seen_at": "2026-12-24",
+    "link": {
+      "ok": true,
+      "checked": "2026-12-24",
+      "fails": 0
+    },
+    "gone": false,
+    "tested": null
+  },
+  {
+    "id": "KakuDrop-2129723652858065277",
+    "url": "https://x.com/KakuDrop/status/2129723652858065277",
+    "author": "KakuDrop",
+    "date": "2026-12-06",
+    "title": "4DGS previs: a captured performer placed in Blender, then generative AI",
+    "result": "video",
+    "tools": [
+      "blender",
+      "virtucamera"
+    ],
+    "tools_link": "https://x.com/KakuDrop/status/2129723652858065277",
+    "recipe": null,
+    "demo": null,
+    "likes": 2707,
+    "seen_at": "2026-12-24",
+    "link": {
+      "ok": true,
+      "checked": "2026-12-24",
+      "fails": 0
+    },
+    "gone": false,
+    "tested": null
+  },
+  {
+    "id": "jgrebski-2132579816498925906",
+    "url": "https://x.com/jgrebski/status/2132579816498925906",
+    "author": "jgrebski",
+    "date": "2026-12-14",
+    "title": "charbaby: reference photos to rigged, relightable characters",
+    "result": "other",
+    "tools": [
+      "charbaby"
+    ],
+    "tools_link": "https://x.com/jgrebski/status/2132579816498925906",
+    "recipe": {
+      "quote": "https://github.com/directed-games/charbaby",
+      "link": "https://x.com/jgrebski/status/2132587738499256590"
+    },
+    "demo": null,
+    "likes": 360,
+    "seen_at": "2026-12-24",
+    "link": {
+      "ok": true,
+      "checked": "2026-12-24",
+      "fails": 0
+    },
+    "gone": false,
+    "tested": null
+  },
+  {
+    "id": "jitsukawaM-2130134421001117861",
+    "url": "https://x.com/jitsukawaM/status/2130134421001117861",
+    "author": "jitsukawaM",
+    "date": "2026-12-08",
+    "title": "A crab mech modelled and rigged in Cinema 4D from Codex",
+    "result": "video",
+    "tools": [
+      "codex",
+      "cinema-4d"
+    ],
+    "also": [
+      "an unnamed MCP server"
+    ],
+    "tools_link": "https://x.com/jitsukawaM/status/2130134421001117861",
+    "recipe": null,
+    "demo": null,
+    "likes": 109,
+    "seen_at": "2026-12-24",
+    "link": {
+      "ok": true,
+      "checked": "2026-12-24",
+      "fails": 0
+    },
+    "gone": false,
+    "tested": null
+  },
+  {
+    "id": "0xaneri-2135104672897827060",
+    "url": "https://x.com/0xaneri/status/2135104672897827060",
+    "author": "0xaneri",
+    "date": "2026-12-21",
+    "title": "A 3-device laptop stand designed, tested and sent to the printer",
+    "result": "video",
+    "tools": [
+      "claude-3d-builds"
+    ],
+    "tools_link": "https://x.com/0xaneri/status/2135104672897827060",
+    "recipe": null,
+    "demo": null,
+    "likes": 1073,
+    "seen_at": "2026-12-24",
+    "link": {
+      "ok": true,
+      "checked": "2026-12-24",
+      "fails": 0
+    },
+    "gone": false,
+    "tested": null
+  },
+  {
+    "id": "dfeinition-2135098550564348191",
+    "url": "https://x.com/dfeinition/status/2135098550564348191",
+    "author": "dfeinition",
+    "date": "2026-12-21",
+    "title": "A house in 3D from its blueprints, with Claude 3D Builds",
+    "result": "video",
+    "tools": [
+      "claude-opus",
+      "claude-3d-builds"
+    ],
+    "tools_link": "https://x.com/dfeinition/status/2135098550564348191",
+    "recipe": null,
+    "demo": null,
+    "likes": 1027,
+    "seen_at": "2026-12-24",
+    "link": {
+      "ok": true,
+      "checked": "2026-12-24",
+      "fails": 0
+    },
+    "gone": false,
+    "tested": null
+  },
+  {
+    "id": "lyzzz97-2135584367972098053",
+    "url": "https://x.com/lyzzz97/status/2135584367972098053",
+    "author": "lyzzz97",
+    "date": "2026-12-23",
+    "title": "Storm Meadow: an interactive meadow of 3 million procedural splats",
+    "result": "video",
+    "tools": [
+      "three",
+      "gaussian-splat-lite"
+    ],
+    "tools_link": "https://x.com/lyzzz97/status/2135584367972098053",
+    "recipe": null,
+    "demo": "https://gaussian-splat-lite.vercel.app/examples/#storm-meadow",
+    "likes": 936,
+    "seen_at": "2026-12-24",
+    "link": {
+      "ok": true,
+      "checked": "2026-12-24",
+      "fails": 0
+    },
+    "gone": false,
+    "tested": null
+  },
+  {
+    "id": "lyzzz97-2134907850631921868",
+    "url": "https://x.com/lyzzz97/status/2134907850631921868",
+    "author": "lyzzz97",
+    "date": "2026-12-21",
+    "title": "Gaussian Splat Lite 2.0, an open renderer for three.js",
+    "result": "video",
+    "tools": [
+      "gaussian-splat-lite",
+      "three"
+    ],
+    "tools_link": "https://x.com/lyzzz97/status/2134907850631921868",
+    "recipe": null,
+    "demo": "https://gaussian-splat-lite.vercel.app/examples/",
+    "likes": 714,
+    "seen_at": "2026-12-24",
+    "link": {
+      "ok": true,
+      "checked": "2026-12-24",
+      "fails": 0
+    },
+    "gone": false,
+    "tested": null
+  },
+  {
+    "id": "my189-2126183775390556639",
+    "url": "https://x.com/my189/status/2126183775390556639",
+    "author": "my189",
+    "date": "2026-11-27",
+    "title": "A sunset coast-road racing game made with Genie 4",
+    "result": "video",
+    "tools": [
+      "genie"
+    ],
+    "tools_link": "https://x.com/my189/status/2126183775390556639",
+    "recipe": null,
+    "demo": null,
+    "likes": 117,
+    "seen_at": "2026-12-24",
+    "link": {
+      "ok": true,
+      "checked": "2026-12-24",
+      "fails": 0
+    },
+    "gone": false,
+    "tested": null
+  },
+  {
+    "id": "mazisel-2126466131804164432",
+    "url": "https://x.com/mazisel/status/2126466131804164432",
+    "author": "mazisel",
+    "date": "2026-11-28",
+    "title": "Day 1 of a solo mystery game made by talking to agents",
+    "result": "image",
+    "tools": [
+      "godot",
+      "meshy",
+      "claude",
+      "codex",
+      "antigravity"
+    ],
+    "also": [
+      "an unnamed MCP server",
+      "Artlist"
+    ],
+    "tools_link": "https://x.com/mazisel/status/2126466131804164432",
+    "recipe": null,
+    "demo": null,
+    "likes": 525,
+    "seen_at": "2026-12-24",
+    "link": {
+      "ok": true,
+      "checked": "2026-12-24",
+      "fails": 0
+    },
+    "gone": false,
+    "tested": null
+  },
+  {
+    "id": "BigdreamVFX-2129911301187203352",
+    "url": "https://x.com/BigdreamVFX/status/2129911301187203352",
+    "author": "BigdreamVFX",
+    "date": "2026-12-07",
+    "title": "A fire tornado effect built by AI driving UE, Houdini, EmberGen and Blender",
+    "result": "video",
+    "tools": [
+      "unreal",
+      "houdini",
+      "embergen",
+      "blender",
+      "claude-opus"
+    ],
+    "also": [
+      "an unnamed MCP server",
+      "GPT"
+    ],
+    "tools_link": "https://x.com/BigdreamVFX/status/2129913154704732360",
+    "recipe": {
+      "quote": "【AI＋MCPでのエフェクト制作フロー】",
+      "link": "https://x.com/BigdreamVFX/status/2129913154704732360"
+    },
+    "demo": null,
+    "likes": 1005,
+    "seen_at": "2026-12-24",
+    "link": {
+      "ok": true,
+      "checked": "2026-12-24",
+      "fails": 0
+    },
+    "gone": false,
+    "tested": null
+  },
+  {
+    "id": "dhruvalgolakiya-2125627355301560355",
+    "url": "https://x.com/dhruvalgolakiya/status/2125627355301560355",
+    "author": "dhruvalgolakiya",
+    "date": "2026-11-25",
+    "title": "A machine built in Blender and shown in Unreal from one app",
+    "result": "video",
+    "tools": [
+      "claude-fable",
+      "meshy",
+      "blender",
+      "unreal",
+      "fal",
+      "gpt-image",
+      "claude-opus",
+      "gemini-neon"
+    ],
+    "also": [
+      "anymachine"
+    ],
+    "tools_link": "https://x.com/dhruvalgolakiya/status/2125627357826527317",
+    "recipe": null,
+    "demo": null,
+    "likes": 16777,
+    "seen_at": "2026-12-24",
+    "link": {
+      "ok": true,
+      "checked": "2026-12-24",
+      "fails": 0
+    },
+    "gone": false,
+    "tested": null
+  },
+  {
+    "id": "RasterRain-2135327258609156525",
+    "url": "https://x.com/RasterRain/status/2135327258609156525",
+    "author": "RasterRain",
+    "date": "2026-12-22",
+    "title": "A first-person downhill game in the browser, no engine",
+    "result": "video",
+    "tools": [
+      "gpt-astra",
+      "meshy"
+    ],
+    "tools_link": "https://x.com/RasterRain/status/2135327258609156525",
+    "recipe": null,
+    "demo": "https://meshy.land/s/n73jyL",
+    "likes": 2491,
+    "seen_at": "2026-12-24",
+    "link": {
+      "ok": true,
+      "checked": "2026-12-24",
+      "fails": 0
+    },
+    "gone": false,
+    "tested": null
+  },
+  {
+    "id": "karankendre-2130220134216442012",
+    "url": "https://x.com/karankendre/status/2130220134216442012",
+    "author": "karankendre",
+    "date": "2026-12-08",
+    "title": "Nova, a tiny robot that writes Breakout, all in code",
+    "result": "video",
+    "tools": [
+      "minimax-m4"
+    ],
+    "tools_link": "https://x.com/karankendre/status/2130220134216442012",
+    "recipe": null,
+    "demo": null,
+    "likes": 216,
+    "seen_at": "2026-12-24",
+    "link": {
+      "ok": true,
+      "checked": "2026-12-24",
+      "fails": 0
+    },
+    "gone": false,
+    "tested": null
+  },
+  {
+    "id": "leomllt-2125590328434741396",
+    "url": "https://x.com/leomllt/status/2125590328434741396",
+    "author": "leomllt",
+    "date": "2026-11-25",
+    "title": "An interior tour in the browser with a movable sun",
+    "result": "video",
+    "tools": [
+      "playcanvas",
+      "webgpu"
+    ],
+    "tools_link": "https://x.com/leomllt/status/2125590328434741396",
+    "recipe": null,
+    "demo": null,
+    "likes": 244,
+    "seen_at": "2026-12-24",
+    "link": {
+      "ok": true,
+      "checked": "2026-12-24",
+      "fails": 0
+    },
+    "gone": false,
+    "tested": null
+  },
+  {
+    "id": "marcelkargul-2133505329216344335",
+    "url": "https://x.com/marcelkargul/status/2133505329216344335",
+    "author": "marcelkargul",
+    "date": "2026-12-17",
+    "title": "How one team makes its website animations: Claude, Figma, Rive",
+    "result": "other",
+    "tools": [
+      "claude",
+      "figma",
+      "rive",
+      "nextjs"
+    ],
+    "tools_link": "https://x.com/marcelkargul/status/2133505329216344335",
+    "recipe": {
+      "quote": "1.ideate with Claude. rough ideas of what illustrations could work for each visual 2.illustrate in Figma. a few iterations until the best direction is…",
+      "link": "https://x.com/marcelkargul/status/2133505329216344335"
+    },
+    "demo": null,
+    "likes": 108,
+    "seen_at": "2026-12-24",
+    "link": {
+      "ok": true,
+      "checked": "2026-12-24",
+      "fails": 0
+    },
+    "gone": false,
+    "tested": null
+  },
+  {
+    "id": "sendskills-2134626350635810982",
+    "url": "https://x.com/sendskills/status/2134626350635810982",
+    "author": "sendskills",
+    "date": "2026-12-20",
+    "title": "Six rigged, animated Roblox models from an AI and Blender skill",
+    "result": "video",
+    "tools": [
+      "voxel-classic",
+      "roblox-studio",
+      "blender"
+    ],
+    "tools_link": "https://x.com/sendskills/status/2134626350635810982",
+    "recipe": null,
+    "demo": null,
+    "likes": 135,
+    "seen_at": "2026-12-24",
+    "link": {
+      "ok": true,
+      "checked": "2026-12-24",
+      "fails": 0
+    },
+    "gone": false,
+    "tested": null
+  },
+  {
+    "id": "DamianCatanzaro-2131831133646311750",
+    "url": "https://x.com/DamianCatanzaro/status/2131831133646311750",
+    "author": "DamianCatanzaro",
+    "date": "2026-12-12",
+    "title": "A CoreXY printer redesigned from two old Ender 3s",
+    "result": "image",
+    "tools": [
+      "solidcraft",
+      "gpt-astra"
+    ],
+    "also": [
+      "an unnamed MCP server"
+    ],
+    "tools_link": "https://x.com/DamianCatanzaro/status/2131831133646311750",
+    "recipe": null,
+    "demo": null,
+    "likes": 1123,
+    "seen_at": "2026-12-24",
+    "link": {
+      "ok": true,
+      "checked": "2026-12-24",
+      "fails": 0
+    },
+    "gone": false,
+    "tested": null
+  },
+  {
+    "id": "abspawnd-2126651661733278193",
+    "url": "https://x.com/abspawnd/status/2126651661733278193",
+    "author": "abspawnd",
+    "date": "2026-11-28",
+    "title": "Close-ups: World Labs Atlas splats-to-mesh against the author's pure mesh",
+    "result": "video",
+    "tools": [
+      "world-labs"
+    ],
+    "tools_link": "https://x.com/abspawnd/status/2126651661733278193",
+    "recipe": null,
+    "demo": null,
+    "likes": 2185,
+    "seen_at": "2026-12-24",
+    "link": {
+      "ok": true,
+      "checked": "2026-12-24",
+      "fails": 0
+    },
+    "gone": false,
+    "tested": null
+  },
+  {
+    "id": "earthtojake-2131102146309632145",
+    "url": "https://x.com/earthtojake/status/2131102146309632145",
+    "author": "earthtojake",
+    "date": "2026-12-10",
+    "title": "A sandworm model that is one signed-distance function",
+    "result": "video",
+    "tools": [
+      "text-to-cad"
+    ],
+    "tools_link": "https://x.com/earthtojake/status/2131138718886998148",
+    "recipe": {
+      "quote": "Use the /implicit skill. Works with any coding agent.",
+      "link": "https://x.com/earthtojake/status/2131102148629061704"
+    },
+    "demo": null,
+    "likes": 865,
+    "seen_at": "2026-12-24",
+    "link": {
+      "ok": true,
+      "checked": "2026-12-24",
+      "fails": 0
+    },
+    "gone": false,
+    "tested": null
+  },
+  {
+    "id": "heistruthX-2128738574250156463",
+    "url": "https://x.com/heistruthX/status/2128738574250156463",
+    "author": "heistruthX",
+    "date": "2026-12-04",
+    "title": "Editorial motion piece with the exact prompt",
+    "result": "video",
+    "tools": [
+      "remotion",
+      "react"
+    ],
+    "tools_link": "https://x.com/heistruthX/status/2128738574250156463",
+    "recipe": {
+      "quote": "build a 10-second motion design using remotion and React.",
+      "link": "https://x.com/heistruthX/status/2128738575076425994"
+    },
+    "demo": null,
+    "likes": 43,
+    "seen_at": "2026-12-24",
+    "link": {
+      "ok": true,
+      "checked": "2026-12-24",
+      "fails": 0
+    },
+    "gone": false,
+    "tested": null
+  },
+  {
+    "id": "aura_uniiiii-2126107363191234774",
+    "url": "https://x.com/aura_uniiiii/status/2126107363191234774",
+    "author": "aura_uniiiii",
+    "date": "2026-11-27",
+    "title": "One scene made four ways with Claude",
+    "result": "video",
+    "tools": [
+      "claude",
+      "motion-canvas",
+      "three",
+      "blender",
+      "python"
+    ],
+    "tools_link": "https://x.com/aura_uniiiii/status/2126107363191234774",
+    "recipe": null,
+    "demo": null,
+    "likes": 7410,
+    "seen_at": "2026-12-24",
+    "link": {
+      "ok": true,
+      "checked": "2026-12-24",
+      "fails": 0
+    },
+    "gone": false,
+    "tested": null
+  },
+  {
+    "id": "insaneUEFN-2128157073338696148",
+    "url": "https://x.com/insaneUEFN/status/2128157073338696148",
+    "author": "insaneUEFN",
+    "date": "2026-12-02",
+    "title": "Mechanical character walking, built with Unreal Engine MCP",
+    "result": "video",
+    "tools": [
+      "unreal",
+      "tripo",
+      "seedream",
+      "nano-banana",
+      "gpt-astra",
+      "blender"
+    ],
+    "also": [
+      "an MCP server for Blender",
+      "Atlas by @Atlas3DAI"
+    ],
+    "tools_link": "https://x.com/insaneUEFN/status/2128157073338696148",
+    "recipe": null,
+    "demo": null,
+    "likes": 843,
+    "seen_at": "2026-12-24",
+    "link": {
+      "ok": true,
+      "checked": "2026-12-24",
+      "fails": 0
+    },
+    "gone": false,
+    "tested": null
+  },
+  {
+    "id": "memorealm-2135016486326657338",
+    "url": "https://x.com/memorealm/status/2135016486326657338",
+    "author": "memorealm",
+    "date": "2026-12-21",
+    "title": "Antigravity editing a VRChat avatar through Unity MCP",
+    "result": "other",
+    "tools": [
+      "antigravity",
+      "unity"
+    ],
+    "tools_link": "https://x.com/memorealm/status/2135016486326657338",
+    "recipe": {
+      "quote": "I want a slightly alluring, enchanting gaze. Give me 4 preview variants.",
+      "link": "https://x.com/memorealm/status/2135016486326657338"
+    },
+    "demo": null,
+    "likes": 236,
+    "seen_at": "2026-12-24",
+    "link": {
+      "ok": true,
+      "checked": "2026-12-24",
+      "fails": 0
+    },
+    "gone": false,
+    "tested": null
+  },
+  {
+    "id": "marcelkargul-2119406341206724799",
+    "url": "https://x.com/marcelkargul/status/2119406341206724799",
+    "author": "marcelkargul",
+    "date": "2026-11-08",
+    "title": "An icon drawing itself, filmed in 100% code",
+    "result": "video",
+    "tools": [
+      "remotion",
+      "claude-code",
+      "figma",
+      "ffmpeg",
+      "python",
+      "react"
+    ],
+    "tools_link": "https://x.com/marcelkargul/status/2119406341206724799",
+    "recipe": {
+      "quote": "3. Animating the drawing (Remotion + React + SVG)",
+      "link": "https://x.com/marcelkargul/status/2119406341206724799"
+    },
+    "demo": null,
+    "likes": 438,
+    "seen_at": "2026-12-24",
+    "link": {
+      "ok": true,
+      "checked": "2026-12-24",
+      "fails": 0
+    },
+    "gone": false,
+    "tested": null
+  },
+  {
+    "id": "caesarscales-2127072330312823166",
+    "url": "https://x.com/caesarscales/status/2127072330312823166",
+    "author": "caesarscales",
+    "date": "2026-11-29",
+    "title": "Motion cutout explainer Short, with the full prompt",
+    "result": "video",
+    "tools": [
+      "claude",
+      "remotion",
+      "ffmpeg",
+      "python",
+      "whisper"
+    ],
+    "tools_link": "https://x.com/caesarscales/status/2127072330312823166",
+    "recipe": {
+      "quote": "here is the free prompt just paste it in claude to recreate it",
+      "link": "https://x.com/caesarscales/status/2127072330312823166"
+    },
+    "demo": null,
+    "likes": 387,
+    "seen_at": "2026-12-24",
+    "link": {
+      "ok": true,
+      "checked": "2026-12-24",
+      "fails": 0
+    },
+    "gone": false,
+    "tested": null
+  },
+  {
+    "id": "EnriTarta-2116251755851989096",
+    "url": "https://x.com/EnriTarta/status/2116251755851989096",
+    "author": "EnriTarta",
+    "date": "2026-10-30",
+    "title": "A YouTube show intro made entirely with code",
+    "result": "video",
+    "tools": [
+      "hyperframes",
+      "flask-do",
+      "claude-opus"
+    ],
+    "tools_link": "https://x.com/EnriTarta/status/2116251755851989096",
+    "recipe": null,
+    "demo": null,
+    "likes": 823,
+    "seen_at": "2026-12-24",
+    "link": {
+      "ok": true,
+      "checked": "2026-12-24",
+      "fails": 0
+    },
+    "gone": false,
+    "tested": null
+  },
+  {
+    "id": "niramayo2096-2124741484125544880",
+    "url": "https://x.com/niramayo2096/status/2124741484125544880",
+    "author": "niramayo2096",
+    "date": "2026-11-23",
+    "title": "Island ad video with lyrics and beat-matched EQ",
+    "result": "video",
+    "tools": [
+      "antigravity",
+      "hyperframes",
+      "blender",
+      "suno",
+      "gemini-omni",
+      "gemini-neon",
+      "whisper"
+    ],
+    "tools_link": "https://x.com/niramayo2096/status/2124741484125544880",
+    "recipe": {
+      "quote": "④ HyperFramesでリリック＆音ハメEQ",
+      "link": "https://x.com/niramayo2096/status/2124741484125544880"
+    },
+    "demo": null,
+    "likes": 201,
+    "seen_at": "2026-12-24",
+    "link": {
+      "ok": true,
+      "checked": "2026-12-24",
+      "fails": 0
+    },
+    "gone": false,
+    "tested": null
+  },
+  {
+    "id": "ai_Tyler_no_bu-2121134450167914744",
+    "url": "https://x.com/ai_Tyler_no_bu/status/2121134450167914744",
+    "author": "ai_Tyler_no_bu",
+    "date": "2026-11-13",
+    "title": "A \"just make it cool\" HyperFrames film from a three-line prompt",
+    "result": "video",
+    "tools": [
+      "hyperframes",
+      "claude-fable"
+    ],
+    "tools_link": "https://x.com/ai_Tyler_no_bu/status/2121134450167914744",
+    "recipe": {
+      "quote": "エフェクトはHyperFramesで",
+      "link": "https://x.com/ai_Tyler_no_bu/status/2121134450167914744"
+    },
+    "demo": null,
+    "likes": 124,
+    "seen_at": "2026-12-24",
+    "link": {
+      "ok": true,
+      "checked": "2026-12-24",
+      "fails": 0
+    },
+    "gone": false,
+    "tested": null
+  },
+  {
+    "id": "noel_ai_lab-2116888231140860099",
+    "url": "https://x.com/noel_ai_lab/status/2116888231140860099",
+    "author": "noel_ai_lab",
+    "date": "2026-11-01",
+    "title": "Motion graphics cut to the beat, no video model",
+    "result": "video",
+    "tools": [
+      "hyperframes",
+      "suno"
+    ],
+    "tools_link": "https://x.com/noel_ai_lab/status/2116888231140860099",
+    "recipe": null,
+    "demo": null,
+    "likes": 320,
+    "seen_at": "2026-12-24",
+    "link": {
+      "ok": true,
+      "checked": "2026-12-24",
+      "fails": 0
+    },
+    "gone": false,
+    "tested": null
+  },
+  {
+    "id": "KeWai386772-2130236848417161673",
+    "url": "https://x.com/KeWai386772/status/2130236848417161673",
+    "author": "KeWai386772",
+    "date": "2026-12-08",
+    "title": "A 30-second app launch film: Blender world, HTML text, FFmpeg edit",
+    "result": "video",
+    "tools": [
+      "blender",
+      "ffmpeg"
+    ],
+    "also": [
+      "HTML/JS"
+    ],
+    "tools_link": "https://x.com/KeWai386772/status/2130236848417161673",
+    "recipe": {
+      "quote": "项目已开源，欢迎大家来玩～",
+      "link": "https://x.com/KeWai386772/status/2130236848417161673"
+    },
+    "demo": null,
+    "likes": 157,
+    "seen_at": "2026-12-24",
+    "link": {
+      "ok": true,
+      "checked": "2026-12-24",
+      "fails": 0
+    },
+    "gone": false,
+    "tested": null
+  },
+  {
+    "id": "caesarscales-2125632809008250970",
+    "url": "https://x.com/caesarscales/status/2125632809008250970",
+    "author": "caesarscales",
+    "date": "2026-11-25",
+    "title": "A 2.5D story animation rebuilt in code and Blender",
+    "result": "video",
+    "tools": [
+      "claude",
+      "three",
+      "blender",
+      "ffmpeg",
+      "elevenlabs",
+      "whisper"
+    ],
+    "also": [
+      "canvas"
+    ],
+    "tools_link": "https://x.com/caesarscales/status/2125632809008250970",
+    "recipe": {
+      "quote": "4. the characters are drawn with CODE on an html canvas so the face never changes between shots",
+      "link": "https://x.com/caesarscales/status/2125632809008250970"
+    },
+    "demo": null,
+    "likes": 1114,
+    "seen_at": "2026-12-24",
+    "link": {
+      "ok": true,
+      "checked": "2026-12-24",
+      "fails": 0
+    },
+    "gone": false,
+    "tested": null
+  },
+  {
+    "id": "chetaslua-2125226204764733481",
+    "url": "https://x.com/chetaslua/status/2125226204764733481",
+    "author": "chetaslua",
+    "date": "2026-11-24",
+    "title": "A fox wakes a library: 65 s anime short painted in pure Python",
+    "result": "video",
+    "tools": [
+      "python",
+      "claude-opus"
+    ],
+    "tools_link": "https://x.com/chetaslua/status/2125226204764733481",
+    "recipe": {
+      "quote": "Code and prompt : https://github.com/ChetasLua/the-last-page",
+      "link": "https://x.com/chetaslua/status/2125226218362663193"
+    },
+    "demo": null,
+    "likes": 3757,
+    "seen_at": "2026-12-24",
+    "link": {
+      "ok": true,
+      "checked": "2026-12-24",
+      "fails": 0
+    },
+    "gone": false,
+    "tested": null
+  },
+  {
+    "id": "bobaaa_ai-2115486834755035178",
+    "url": "https://x.com/bobaaa_ai/status/2115486834755035178",
+    "author": "bobaaa_ai",
+    "date": "2026-10-28",
+    "title": "A floating island grows a town in a 60-second 3D film",
+    "result": "video",
+    "tools": [
+      "three",
+      "claude-opus"
+    ],
+    "tools_link": "https://x.com/bobaaa_ai/status/2115486834755035178",
+    "recipe": {
+      "quote": "Make a one-minute video about Skyhold's floating island (image attached).",
+      "link": "https://x.com/bobaaa_ai/status/2115486838110429297"
+    },
+    "demo": null,
+    "likes": 280,
+    "seen_at": "2026-12-24",
+    "link": {
+      "ok": true,
+      "checked": "2026-12-24",
+      "fails": 0
+    },
+    "gone": false,
+    "tested": null
+  },
+  {
+    "id": "prasenx-2127035541594296533",
+    "url": "https://x.com/prasenx/status/2127035541594296533",
+    "author": "prasenx",
+    "date": "2026-11-29",
+    "title": "An endless cinematic train ride, all drawn in code",
+    "result": "video",
+    "tools": [
+      "claude-code",
+      "three",
+      "claude-sonnet"
+    ],
+    "tools_link": "https://x.com/prasenx/status/2127035541594296533",
+    "recipe": {
+      "quote": "code is open source:",
+      "link": "https://x.com/prasenx/status/2127080202786525444"
+    },
+    "demo": "https://starknightt.github.io/golden-line",
+    "likes": 2468,
+    "seen_at": "2026-12-24",
+    "link": {
+      "ok": true,
+      "checked": "2026-12-24",
+      "fails": 0
+    },
+    "gone": false,
+    "tested": null
+  },
+  {
+    "id": "RezAIT00-2126726641929843051",
+    "url": "https://x.com/RezAIT00/status/2126726641929843051",
+    "author": "RezAIT00",
+    "date": "2026-11-28",
+    "title": "Slow Light: a street where light travels at 5 m/s",
+    "result": "video",
+    "tools": [
+      "three",
+      "claude-sonnet"
+    ],
+    "tools_link": "https://x.com/RezAIT00/status/2126726641929843051",
+    "recipe": {
+      "quote": "For anyone that wants the source / repo :)",
+      "link": "https://x.com/RezAIT00/status/2126729134739009981"
+    },
+    "demo": null,
+    "likes": 491,
+    "seen_at": "2026-12-24",
+    "link": {
+      "ok": true,
+      "checked": "2026-12-24",
+      "fails": 0
+    },
+    "gone": false,
+    "tested": null
+  },
+  {
+    "id": "RezAIT00-2127630382912733412",
+    "url": "https://x.com/RezAIT00/status/2127630382912733412",
+    "author": "RezAIT00",
+    "date": "2026-12-01",
+    "title": "One unbroken shot through five worlds nested in glass globes",
+    "result": "video",
+    "tools": [
+      "three",
+      "claude-sonnet"
+    ],
+    "tools_link": "https://x.com/RezAIT00/status/2127630382912733412",
+    "recipe": {
+      "quote": "Link to source and prompt.",
+      "link": "https://x.com/RezAIT00/status/2127631022409891967"
+    },
+    "demo": null,
+    "likes": 111,
+    "seen_at": "2026-12-24",
+    "link": {
+      "ok": true,
+      "checked": "2026-12-24",
+      "fails": 0
+    },
+    "gone": false,
+    "tested": null
+  },
+  {
+    "id": "Jimosax-2127275816841310270",
+    "url": "https://x.com/Jimosax/status/2127275816841310270",
+    "author": "Jimosax",
+    "date": "2026-11-30",
+    "title": "A short film from scratch in code, with the skill that made it",
+    "result": "video",
+    "tools": [
+      "make-the-film",
+      "claude-fable"
+    ],
+    "tools_link": "https://x.com/Jimosax/status/2127275816841310270",
+    "recipe": {
+      "quote": "make-the-film is now open source: a 57 line skill for making short films from scratch in pure code",
+      "link": "https://x.com/Jimosax/status/2127275816841310270"
+    },
+    "demo": null,
+    "likes": 724,
+    "seen_at": "2026-12-24",
+    "link": {
+      "ok": true,
+      "checked": "2026-12-24",
+      "fails": 0
+    },
+    "gone": false,
+    "tested": null
+  },
+  {
+    "id": "gokayfem-2131840435026821544",
+    "url": "https://x.com/gokayfem/status/2131840435026821544",
+    "author": "gokayfem",
+    "date": "2026-12-12",
+    "title": "Reverse Engineering Life: a procedural film rendered from code",
+    "result": "video",
+    "tools": [
+      "gpt-astra"
+    ],
+    "also": [
+      "WebGL"
+    ],
+    "tools_link": "https://x.com/gokayfem/status/2131840435026821544",
+    "recipe": {
+      "quote": "Here is the code for life in Astra's eyes",
+      "link": "https://x.com/gokayfem/status/2131840521941532883"
+    },
+    "demo": null,
+    "likes": 134,
+    "seen_at": "2026-12-24",
+    "link": {
+      "ok": true,
+      "checked": "2026-12-24",
+      "fails": 0
+    },
+    "gone": false,
+    "tested": null
+  },
+  {
+    "id": "teddyaisi-2128496526779728055",
+    "url": "https://x.com/teddyaisi/status/2128496526779728055",
+    "author": "teddyaisi",
+    "date": "2026-12-03",
+    "title": "A 45-second found-footage horror short in the browser",
+    "result": "video",
+    "tools": [
+      "three",
+      "gpt-astra",
+      "elevenlabs",
+      "claude-opus",
+      "gemini-neon"
+    ],
+    "tools_link": "https://x.com/teddyaisi/status/2128496526779728055",
+    "recipe": null,
+    "demo": null,
+    "likes": 115,
+    "seen_at": "2026-12-24",
+    "link": {
+      "ok": true,
+      "checked": "2026-12-24",
+      "fails": 0
+    },
+    "gone": false,
+    "tested": null
+  },
+  {
+    "id": "korodesign-2135307345446178843",
+    "url": "https://x.com/korodesign/status/2135307345446178843",
+    "author": "korodesign",
+    "date": "2026-12-22",
+    "title": "A photoreal 3D film made only with code, with a live site",
+    "result": "video",
+    "tools": [
+      "three",
+      "claude-opus",
+      "python"
+    ],
+    "also": [
+      "C++"
+    ],
+    "tools_link": "https://x.com/korodesign/status/2135385103371219360",
+    "recipe": null,
+    "demo": "https://shirasagi-kappa.vercel.app/",
+    "likes": 649,
+    "seen_at": "2026-12-24",
+    "link": {
+      "ok": true,
+      "checked": "2026-12-24",
+      "fails": 0
+    },
+    "gone": false,
+    "tested": null
+  },
+  {
+    "id": "mizugame_22-2131365884534886462",
+    "url": "https://x.com/mizugame_22/status/2131365884534886462",
+    "author": "mizugame_22",
+    "date": "2026-12-11",
+    "title": "Bodycam horror walk at a Japanese railway crossing, one HTML file",
+    "result": "video",
+    "tools": [
+      "claude-code",
+      "three",
+      "claude-fable",
+      "claude-opus"
+    ],
+    "tools_link": "https://x.com/mizugame_22/status/2131367873545412906",
+    "recipe": null,
+    "demo": null,
+    "likes": 498,
+    "seen_at": "2026-12-24",
+    "link": {
+      "ok": true,
+      "checked": "2026-12-24",
+      "fails": 0
+    },
+    "gone": false,
+    "tested": null
+  },
+  {
+    "id": "chasen_liao-2114194687959740679",
+    "url": "https://x.com/chasen_liao/status/2114194687959740679",
+    "author": "chasen_liao",
+    "date": "2026-10-25",
+    "title": "A 52-second media kit video and intro animation in Remotion",
+    "result": "video",
+    "tools": [
+      "claude-code",
+      "deepseek",
+      "remotion"
+    ],
+    "tools_link": "https://x.com/chasen_liao/status/2114194687959740679",
+    "recipe": null,
+    "demo": null,
+    "likes": 117,
+    "seen_at": "2026-12-24",
+    "link": {
+      "ok": true,
+      "checked": "2026-12-24",
+      "fails": 0
+    },
+    "gone": false,
+    "tested": null
+  },
+  {
+    "id": "Leo_Elory-2135137966590984366",
+    "url": "https://x.com/Leo_Elory/status/2135137966590984366",
+    "author": "Leo_Elory",
+    "date": "2026-12-21",
+    "title": "Big-wave surfing game from raw code, in the browser",
+    "result": "game",
+    "tools": [
+      "claude-opus"
+    ],
+    "also": [
+      "WebGL"
+    ],
+    "tools_link": "https://x.com/Leo_Elory/status/2135152231540257180",
+    "recipe": null,
+    "demo": null,
+    "likes": 21142,
+    "seen_at": "2026-12-24",
+    "link": {
+      "ok": true,
+      "checked": "2026-12-24",
+      "fails": 0
+    },
+    "gone": false,
+    "tested": null
+  },
+  {
+    "id": "BlendiByl-2135099139574861872",
+    "url": "https://x.com/BlendiByl/status/2135099139574861872",
+    "author": "BlendiByl",
+    "date": "2026-12-21",
+    "title": "Open-world dark fantasy game in the browser",
+    "result": "game",
+    "tools": [
+      "gpt-astra"
+    ],
+    "tools_link": "https://x.com/BlendiByl/status/2135099139574861872",
+    "recipe": {
+      "quote": "i've also made the source available for anyone who wants to build on it",
+      "link": "https://x.com/BlendiByl/status/2135099141558575460"
+    },
+    "demo": "https://patch.gg/games/blendi/eldermere",
+    "likes": 9938,
+    "seen_at": "2026-12-24",
+    "link": {
+      "ok": true,
+      "checked": "2026-12-24",
+      "fails": 0
+    },
+    "gone": false,
+    "tested": null
+  },
+  {
+    "id": "Pixel369-2135591660533002438",
+    "url": "https://x.com/Pixel369/status/2135591660533002438",
+    "author": "Pixel369",
+    "date": "2026-12-23",
+    "title": "Multiplayer storm-chasing game in the browser",
+    "result": "game",
+    "tools": [
+      "claude-opus",
+      "three",
+      "spawnite"
+    ],
+    "tools_link": "https://x.com/Pixel369/status/2135591660533002438",
+    "recipe": {
+      "quote": "https://github.com/spawnite/arcade/tree/main/too-close",
+      "link": "https://x.com/Pixel369/status/2135592256501608496"
+    },
+    "demo": "https://spawnite.com/games/too-close/85618478",
+    "likes": 9749,
+    "seen_at": "2026-12-24",
+    "link": {
+      "ok": true,
+      "checked": "2026-12-24",
+      "fails": 0
+    },
+    "gone": false,
+    "tested": null
+  },
+  {
+    "id": "AmirMushich-2135153900714160129",
+    "url": "https://x.com/AmirMushich/status/2135153900714160129",
+    "author": "AmirMushich",
+    "date": "2026-12-21",
+    "title": "Object motion guiding digital animation",
+    "result": "video",
+    "tools": [
+      "claude-opus"
+    ],
+    "tools_link": "https://x.com/AmirMushich/status/2135153900714160129",
+    "recipe": null,
+    "demo": null,
+    "likes": 6366,
+    "seen_at": "2026-12-24",
+    "link": {
+      "ok": true,
+      "checked": "2026-12-24",
+      "fails": 0
+    },
+    "gone": false,
+    "tested": null
+  },
+  {
+    "id": "chaoyu62981-2135006843454066973",
+    "url": "https://x.com/chaoyu62981/status/2135006843454066973",
+    "author": "chaoyu62981",
+    "date": "2026-12-21",
+    "title": "A mystery RPG from Dream of the Red Chamber, made by one person",
+    "result": "game",
+    "tools": [
+      "gpt-astra",
+      "blender",
+      "unreal",
+      "tripo"
+    ],
+    "tools_link": "https://x.com/chaoyu62981/status/2135026032596140385",
+    "recipe": null,
+    "demo": null,
+    "likes": 5918,
+    "seen_at": "2026-12-24",
+    "link": {
+      "ok": true,
+      "checked": "2026-12-24",
+      "fails": 0
+    },
+    "gone": false,
+    "tested": null
+  },
+  {
+    "id": "EpicVogel-2135074158677557334",
+    "url": "https://x.com/EpicVogel/status/2135074158677557334",
+    "author": "EpicVogel",
+    "date": "2026-12-21",
+    "title": "Malé, Maldives rebuilt with code-generated meshes",
+    "result": "video",
+    "tools": [
+      "gpt-ada",
+      "unreal",
+      "nano-banana"
+    ],
+    "also": [
+      "MetaHuman"
+    ],
+    "tools_link": "https://x.com/EpicVogel/status/2135378759406760079",
+    "recipe": null,
+    "demo": null,
+    "likes": 4545,
+    "seen_at": "2026-12-24",
+    "link": {
+      "ok": true,
+      "checked": "2026-12-24",
+      "fails": 0
+    },
+    "gone": false,
+    "tested": null
+  },
+  {
+    "id": "felixrieseberg-2135104418165211159",
+    "url": "https://x.com/felixrieseberg/status/2135104418165211159",
+    "author": "felixrieseberg",
+    "date": "2026-12-21",
+    "title": "A German hometown as an open-world sandbox",
+    "result": "game",
+    "tools": [
+      "claude-opus"
+    ],
+    "tools_link": "https://x.com/felixrieseberg/status/2135104418165211159",
+    "recipe": null,
+    "demo": "https://ruhrside.com",
+    "likes": 3840,
+    "seen_at": "2026-12-24",
+    "link": {
+      "ok": true,
+      "checked": "2026-12-24",
+      "fails": 0
+    },
+    "gone": false,
+    "tested": null
+  },
+  {
+    "id": "notargs-2134837728151994739",
+    "url": "https://x.com/notargs/status/2134837728151994739",
+    "author": "notargs",
+    "date": "2026-12-21",
+    "title": "A character modelled by Astra, without Tripo",
+    "result": "video",
+    "tools": [
+      "gpt-astra",
+      "muse-video",
+      "gpt-image"
+    ],
+    "tools_link": "https://x.com/notargs/status/2134874321013313697",
+    "recipe": null,
+    "demo": null,
+    "likes": 3776,
+    "seen_at": "2026-12-24",
+    "link": {
+      "ok": true,
+      "checked": "2026-12-24",
+      "fails": 0
+    },
+    "gone": false,
+    "tested": null
+  },
+  {
+    "id": "fuzzwaa-2135855222354546728",
+    "url": "https://x.com/fuzzwaa/status/2135855222354546728",
+    "author": "fuzzwaa",
+    "date": "2026-12-23",
+    "title": "Tiny wind-up delivery van game, live on an iPhone",
+    "result": "game",
+    "tools": [
+      "claude",
+      "blender"
+    ],
+    "also": [
+      "WebGL"
+    ],
+    "tools_link": "https://x.com/fuzzwaa/status/2135855222354546728",
+    "recipe": null,
+    "demo": null,
+    "likes": 3143,
+    "seen_at": "2026-12-24",
+    "link": {
+      "ok": true,
+      "checked": "2026-12-24",
+      "fails": 0
+    },
+    "gone": false,
+    "tested": null
+  },
+  {
+    "id": "Leo_Elory-2135818473142120490",
+    "url": "https://x.com/Leo_Elory/status/2135818473142120490",
+    "author": "Leo_Elory",
+    "date": "2026-12-23",
+    "title": "One-prompt city driving game in the browser",
+    "result": "game",
+    "tools": [
+      "claude-opus",
+      "three",
+      "blender",
+      "rapier"
+    ],
+    "tools_link": "https://x.com/Leo_Elory/status/2135838644191838242",
+    "recipe": null,
+    "demo": null,
+    "likes": 3060,
+    "seen_at": "2026-12-24",
+    "link": {
+      "ok": true,
+      "checked": "2026-12-24",
+      "fails": 0
+    },
+    "gone": false,
+    "tested": null
+  },
+  {
+    "id": "zaramentic-2135735519447597542",
+    "url": "https://x.com/zaramentic/status/2135735519447597542",
+    "author": "zaramentic",
+    "date": "2026-12-23",
+    "title": "3D character modelled from a turntable reference",
+    "result": "video",
+    "tools": [
+      "claude-opus"
+    ],
+    "tools_link": "https://x.com/zaramentic/status/2135735519447597542",
+    "recipe": null,
+    "demo": null,
+    "likes": 2907,
+    "seen_at": "2026-12-24",
+    "link": {
+      "ok": true,
+      "checked": "2026-12-24",
+      "fails": 0
+    },
+    "gone": false,
+    "tested": null
+  },
+  {
+    "id": "Jeremybtc-2135816896213864585",
+    "url": "https://x.com/Jeremybtc/status/2135816896213864585",
+    "author": "Jeremybtc",
+    "date": "2026-12-23",
+    "title": "The world through the eyes of an ant",
+    "result": "video",
+    "tools": [
+      "claude-opus",
+      "python"
+    ],
+    "tools_link": "https://x.com/Jeremybtc/status/2135816896213864585",
+    "recipe": null,
+    "demo": null,
+    "likes": 2520,
+    "seen_at": "2026-12-24",
+    "link": {
+      "ok": true,
+      "checked": "2026-12-24",
+      "fails": 0
+    },
+    "gone": false,
+    "tested": null
+  },
+  {
+    "id": "norio-2135423715362140325",
+    "url": "https://x.com/norio/status/2135423715362140325",
+    "author": "norio",
+    "date": "2026-12-22",
+    "title": "Convenience store under Mt Fuji at dusk",
+    "result": "video",
+    "tools": [
+      "claude-opus",
+      "three"
+    ],
+    "tools_link": "https://x.com/norio/status/2135423715362140325",
+    "recipe": {
+      "quote": "使用したプロンプトも下に載せてるので",
+      "link": "https://x.com/norio/status/2135423715362140325"
+    },
+    "demo": null,
+    "likes": 2384,
+    "seen_at": "2026-12-24",
+    "link": {
+      "ok": true,
+      "checked": "2026-12-24",
+      "fails": 0
+    },
+    "gone": false,
+    "tested": null
+  },
+  {
+    "id": "aryagm01-2135087909267197980",
+    "url": "https://x.com/aryagm01/status/2135087909267197980",
+    "author": "aryagm01",
+    "date": "2026-12-21",
+    "title": "Endless browser driving game on real map roads",
+    "result": "game",
+    "tools": [
+      "claude-opus",
+      "gpt-astra",
+      "three",
+      "webgpu"
+    ],
+    "tools_link": "https://x.com/aryagm01/status/2135123947104710680",
+    "recipe": null,
+    "demo": "http://sorpasso.club",
+    "likes": 1917,
+    "seen_at": "2026-12-24",
+    "link": {
+      "ok": true,
+      "checked": "2026-12-24",
+      "fails": 0
+    },
+    "gone": false,
+    "tested": null
+  },
+  {
+    "id": "ty_kra_lab-2135005611016523997",
+    "url": "https://x.com/ty_kra_lab/status/2135005611016523997",
+    "author": "ty_kra_lab",
+    "date": "2026-12-21",
+    "title": "Real-estate scene in three.js, SDF and WebGPU",
+    "result": "video",
+    "tools": [
+      "three",
+      "webgpu"
+    ],
+    "tools_link": "https://x.com/ty_kra_lab/status/2135005611016523997",
+    "recipe": null,
+    "demo": null,
+    "likes": 1865,
+    "seen_at": "2026-12-24",
+    "link": {
+      "ok": true,
+      "checked": "2026-12-24",
+      "fails": 0
+    },
+    "gone": false,
+    "tested": null
+  },
+  {
+    "id": "maxleiter-2135110195638628677",
+    "url": "https://x.com/maxleiter/status/2135110195638628677",
+    "author": "maxleiter",
+    "date": "2026-12-21",
+    "title": "Snowboarding game steered by your body via camera",
+    "result": "game",
+    "tools": [
+      "claude-opus",
+      "blender"
+    ],
+    "tools_link": "https://x.com/maxleiter/status/2135176242244812936",
+    "recipe": null,
+    "demo": "https://claude.ai/artifact/RcbnU7bwzvEfy3DLerYxSz?sk=kQ7u0Ou0XD5TywQZg23w_A",
+    "likes": 2002,
+    "seen_at": "2026-12-24",
+    "link": {
+      "ok": true,
+      "checked": "2026-12-24",
+      "fails": 0
+    },
+    "gone": false,
+    "tested": null
+  },
+  {
+    "id": "wyzga-2135847618232385590",
+    "url": "https://x.com/wyzga/status/2135847618232385590",
+    "author": "wyzga",
+    "date": "2026-12-23",
+    "title": "A 1990s winter sled ride as a mini game",
+    "result": "game",
+    "tools": [
+      "claude-opus",
+      "blender",
+      "elevenlabs",
+      "nano-banana"
+    ],
+    "tools_link": "https://x.com/wyzga/status/2135866197442723960",
+    "recipe": null,
+    "demo": "https://web.wyzga.com/sanki90/",
+    "likes": 1729,
+    "seen_at": "2026-12-24",
+    "link": {
+      "ok": true,
+      "checked": "2026-12-24",
+      "fails": 0
+    },
+    "gone": false,
+    "tested": null
+  },
+  {
+    "id": "deepwhitman-2135130524498952401",
+    "url": "https://x.com/deepwhitman/status/2135130524498952401",
+    "author": "deepwhitman",
+    "date": "2026-12-21",
+    "title": "A walk down Market Street, every frame code",
+    "result": "video",
+    "tools": [
+      "claude-opus"
+    ],
+    "tools_link": "https://x.com/deepwhitman/status/2135130524498952401",
+    "recipe": null,
+    "demo": null,
+    "likes": 954,
+    "seen_at": "2026-12-24",
+    "link": {
+      "ok": true,
+      "checked": "2026-12-24",
+      "fails": 0
+    },
+    "gone": false,
+    "tested": null
+  },
+  {
+    "id": "mr_igor_sanz-2135464464610627762",
+    "url": "https://x.com/mr_igor_sanz/status/2135464464610627762",
+    "author": "mr_igor_sanz",
+    "date": "2026-12-22",
+    "title": "A movie scene through a cinema pipeline, AI-driven",
+    "result": "video",
+    "tools": [
+      "gpt-astra",
+      "claude-opus"
+    ],
+    "tools_link": "https://x.com/mr_igor_sanz/status/2135464464610627762",
+    "recipe": null,
+    "demo": null,
+    "likes": 1348,
+    "seen_at": "2026-12-24",
+    "link": {
+      "ok": true,
+      "checked": "2026-12-24",
+      "fails": 0
+    },
+    "gone": false,
+    "tested": null
+  },
+  {
+    "id": "ARTiV3RSE-2135965617916190854",
+    "url": "https://x.com/ARTiV3RSE/status/2135965617916190854",
+    "author": "ARTiV3RSE",
+    "date": "2026-12-24",
+    "title": "After Hours: a liminal analog scene",
+    "result": "video",
+    "tools": [
+      "claude-opus",
+      "blender",
+      "python"
+    ],
+    "tools_link": "https://x.com/ARTiV3RSE/status/2136123406286532749",
+    "recipe": null,
+    "demo": null,
+    "likes": 675,
+    "seen_at": "2026-12-24",
+    "link": {
+      "ok": true,
+      "checked": "2026-12-24",
+      "fails": 0
+    },
+    "gone": false,
+    "tested": null
+  },
+  {
+    "id": "sharifshameem-2135271633669837282",
+    "url": "https://x.com/sharifshameem/status/2135271633669837282",
+    "author": "sharifshameem",
+    "date": "2026-12-22",
+    "title": "Time-of-day relighting slider from one RAW photo",
+    "result": "website",
+    "tools": [
+      "gpt-astra"
+    ],
+    "also": [
+      "WebGL"
+    ],
+    "tools_link": "https://x.com/sharifshameem/status/2135271633669837282",
+    "recipe": null,
+    "demo": "https://thariq.samin.chatgpt.site/",
+    "likes": 808,
+    "seen_at": "2026-12-24",
+    "link": {
+      "ok": true,
+      "checked": "2026-12-24",
+      "fails": 0
+    },
+    "gone": false,
+    "tested": null
+  },
+  {
+    "id": "wobsobby-2135856472932368562",
+    "url": "https://x.com/wobsobby/status/2135856472932368562",
+    "author": "wobsobby",
+    "date": "2026-12-23",
+    "title": "Water shaders broken down in an interactive pond",
+    "result": "website",
+    "tools": [
+      "three"
+    ],
+    "tools_link": "https://x.com/wobsobby/status/2135856472932368562",
+    "recipe": {
+      "quote": "breaking down water shaders 💦 (source included ⬇️)",
+      "link": "https://x.com/wobsobby/status/2135856472932368562"
+    },
+    "demo": "https://dxu.github.io/water-shader-lab/",
+    "likes": 797,
+    "seen_at": "2026-12-24",
+    "link": {
+      "ok": true,
+      "checked": "2026-12-24",
+      "fails": 0
+    },
+    "gone": false,
+    "tested": null
+  },
+  {
+    "id": "Aaron_porter-2135107961726865868",
+    "url": "https://x.com/Aaron_porter/status/2135107961726865868",
+    "author": "Aaron_porter",
+    "date": "2026-12-21",
+    "title": "Living landscape painting running on an iPhone",
+    "result": "video",
+    "tools": [
+      "blender"
+    ],
+    "also": [
+      "Swift",
+      "Metal"
+    ],
+    "tools_link": "https://x.com/Aaron_porter/status/2135107961726865868",
+    "recipe": null,
+    "demo": null,
+    "likes": 663,
+    "seen_at": "2026-12-24",
+    "link": {
+      "ok": true,
+      "checked": "2026-12-24",
+      "fails": 0
+    },
+    "gone": false,
+    "tested": null
+  },
+  {
+    "id": "Ash700461187134-2135347156953571417",
+    "url": "https://x.com/Ash700461187134/status/2135347156953571417",
+    "author": "Ash700461187134",
+    "date": "2026-12-22",
+    "title": "Browser Shibuya with street racing and a train line",
+    "result": "game",
+    "tools": [
+      "three"
+    ],
+    "tools_link": "https://x.com/Ash700461187134/status/2135347156953571417",
+    "recipe": null,
+    "demo": "https://ash-in-shibuya.vercel.app/",
+    "likes": 757,
+    "seen_at": "2026-12-24",
+    "link": {
+      "ok": true,
+      "checked": "2026-12-24",
+      "fails": 0
+    },
+    "gone": false,
+    "tested": null
+  },
+  {
+    "id": "rafaelcaricio-2135200126557630898",
+    "url": "https://x.com/rafaelcaricio/status/2135200126557630898",
+    "author": "rafaelcaricio",
+    "date": "2026-12-22",
+    "title": "1.1M rig-bound splats face, 60 FPS in WebGL 2",
+    "result": "video",
+    "tools": [
+      "gemini-neon",
+      "nano-banana"
+    ],
+    "also": [
+      "WebGL"
+    ],
+    "tools_link": "https://x.com/rafaelcaricio/status/2135200126557630898",
+    "recipe": null,
+    "demo": null,
+    "likes": 672,
+    "seen_at": "2026-12-24",
+    "link": {
+      "ok": true,
+      "checked": "2026-12-24",
+      "fails": 0
+    },
+    "gone": false,
+    "tested": null
+  },
+  {
+    "id": "agrande-2133245786293178399",
+    "url": "https://x.com/agrande/status/2133245786293178399",
+    "author": "agrande",
+    "date": "2026-12-16",
+    "title": "A game built with Astra, TRELLIS.2, Tripo and Unreal",
+    "result": "game",
+    "tools": [
+      "gpt-astra",
+      "trellis2",
+      "tripo",
+      "blender",
+      "unreal",
+      "fal",
+      "nano-banana",
+      "elevenlabs"
+    ],
+    "tools_link": "https://x.com/agrande/status/2133245786293178399",
+    "recipe": null,
+    "demo": null,
+    "likes": 904,
+    "seen_at": "2026-12-24",
+    "link": {
+      "ok": true,
+      "checked": "2026-12-24",
+      "fails": 0
+    },
+    "gone": false,
+    "tested": null
+  },
+  {
+    "id": "luccacerf-2128151578058047730",
+    "url": "https://x.com/luccacerf/status/2128151578058047730",
+    "author": "luccacerf",
+    "date": "2026-12-02",
+    "title": "Hunyuan characters rigged in Blender, battling in Unity",
+    "result": "video",
+    "tools": [
+      "hunyuan3d",
+      "blender",
+      "claude",
+      "unity"
+    ],
+    "also": [
+      "an MCP server for Blender"
+    ],
+    "tools_link": "https://x.com/luccacerf/status/2128151578058047730",
+    "recipe": {
+      "quote": "1. Generated the characters with Hy3D 3.6",
+      "link": "https://x.com/luccacerf/status/2128151578058047730"
+    },
+    "demo": null,
+    "likes": 533,
+    "seen_at": "2026-12-24",
+    "link": {
+      "ok": true,
+      "checked": "2026-12-24",
+      "fails": 0
+    },
+    "gone": false,
+    "tested": null
+  },
+  {
+    "id": "Stefan_3D_AI-2130213550824259812",
+    "url": "https://x.com/Stefan_3D_AI/status/2130213550824259812",
+    "author": "Stefan_3D_AI",
+    "date": "2026-12-08",
+    "title": "A rigged red panda made with Hunyuan 3D 3.6",
+    "result": "video",
+    "tools": [
+      "hunyuan3d"
+    ],
+    "tools_link": "https://x.com/Stefan_3D_AI/status/2130213550824259812",
+    "recipe": null,
+    "demo": null,
+    "likes": 351,
+    "seen_at": "2026-12-24",
+    "link": {
+      "ok": true,
+      "checked": "2026-12-24",
+      "fails": 0
+    },
+    "gone": false,
+    "tested": null
+  },
+  {
+    "id": "icelaglace-2126277912248959039",
+    "url": "https://x.com/icelaglace/status/2126277912248959039",
+    "author": "icelaglace",
+    "date": "2026-11-27",
+    "title": "Relightable Gaussian splats in a SuperSplat fork",
+    "result": "video",
+    "tools": [
+      "octane",
+      "supersplat"
+    ],
+    "tools_link": "https://x.com/icelaglace/status/2126277912248959039",
+    "recipe": null,
+    "demo": null,
+    "likes": 289,
+    "seen_at": "2026-12-24",
+    "link": {
+      "ok": true,
+      "checked": "2026-12-24",
+      "fails": 0
+    },
+    "gone": false,
+    "tested": null
+  },
+  {
+    "id": "guidorosso-2133612583173423566",
+    "url": "https://x.com/guidorosso/status/2133612583173423566",
+    "author": "guidorosso",
+    "date": "2026-12-17",
+    "title": "Multiplayer 3D soccer game made with an agent and Rive",
+    "result": "game",
+    "tools": [
+      "rive",
+      "gpt-astra"
+    ],
+    "tools_link": "https://x.com/guidorosso/status/2133641238058545503",
+    "recipe": {
+      "quote": "Tell your agent: \"install the Rive CLI from",
+      "link": "https://x.com/guidorosso/status/2133612606950949062"
+    },
+    "demo": "https://bicycle-kicks-e179jl.uat.rive.to/",
+    "likes": 5667,
+    "seen_at": "2026-12-24",
+    "link": {
+      "ok": true,
+      "checked": "2026-12-24",
+      "fails": 0
+    },
+    "gone": false,
+    "tested": null
+  },
+  {
+    "id": "alanomrv-2130294575193641092",
+    "url": "https://x.com/alanomrv/status/2130294575193641092",
+    "author": "alanomrv",
+    "date": "2026-12-08",
+    "title": "3D head and 2D body driven by one joystick",
+    "result": "video",
+    "tools": [
+      "rive"
+    ],
+    "tools_link": "https://x.com/alanomrv/status/2130294575193641092",
+    "recipe": null,
+    "demo": null,
+    "likes": 1938,
+    "seen_at": "2026-12-24",
+    "link": {
+      "ok": true,
+      "checked": "2026-12-24",
+      "fails": 0
+    },
+    "gone": false,
+    "tested": null
+  },
+  {
+    "id": "MotionLonelines-2127766966035476922",
+    "url": "https://x.com/MotionLonelines/status/2127766966035476922",
+    "author": "MotionLonelines",
+    "date": "2026-12-01",
+    "title": "Interactive mascot built in Rive and Blender",
+    "result": "website",
+    "tools": [
+      "rive",
+      "blender"
+    ],
+    "tools_link": "https://x.com/MotionLonelines/status/2127766966035476922",
+    "recipe": null,
+    "demo": "https://anggamotion.com",
+    "likes": 152,
+    "seen_at": "2026-12-24",
+    "link": {
+      "ok": true,
+      "checked": "2026-12-24",
+      "fails": 0
+    },
+    "gone": false,
+    "tested": null
+  },
+  {
+    "id": "brew_th-2134867264876994957",
+    "url": "https://x.com/brew_th/status/2134867264876994957",
+    "author": "brew_th",
+    "date": "2026-12-21",
+    "title": "Japanese train line simulator, 42 stations",
+    "result": "game",
+    "tools": [
+      "gpt-astra",
+      "unity"
+    ],
+    "tools_link": "https://x.com/brew_th/status/2134867264876994957",
+    "recipe": null,
+    "demo": null,
+    "likes": 1346,
+    "seen_at": "2026-12-24",
+    "link": {
+      "ok": true,
+      "checked": "2026-12-24",
+      "fails": 0
+    },
+    "gone": false,
+    "tested": null
+  },
+  {
+    "id": "AmirMushich-2131664180268728370",
+    "url": "https://x.com/AmirMushich/status/2131664180268728370",
+    "author": "AmirMushich",
+    "date": "2026-12-12",
+    "title": "A first try with Astra 6.3 and Unity",
+    "result": "video",
+    "tools": [
+      "gpt-astra",
+      "unity"
+    ],
+    "tools_link": "https://x.com/AmirMushich/status/2131664180268728370",
+    "recipe": null,
+    "demo": null,
+    "likes": 602,
+    "seen_at": "2026-12-24",
+    "link": {
+      "ok": true,
+      "checked": "2026-12-24",
+      "fails": 0
+    },
+    "gone": false,
+    "tested": null
+  },
+  {
+    "id": "apekshik-2135135841387487586",
+    "url": "https://x.com/apekshik/status/2135135841387487586",
+    "author": "apekshik",
+    "date": "2026-12-21",
+    "title": "Hyperrealistic basalt coast terrain",
+    "result": "video",
+    "tools": [
+      "gpt-astra",
+      "houdini",
+      "unreal"
+    ],
+    "tools_link": "https://x.com/apekshik/status/2135135841387487586",
+    "recipe": null,
+    "demo": null,
+    "likes": 175,
+    "seen_at": "2026-12-24",
+    "link": {
+      "ok": true,
+      "checked": "2026-12-24",
+      "fails": 0
+    },
+    "gone": false,
+    "tested": null
+  },
+  {
+    "id": "jyouryuusui-2132081281089638695",
+    "url": "https://x.com/jyouryuusui/status/2132081281089638695",
+    "author": "jyouryuusui",
+    "date": "2026-12-13",
+    "title": "Osaka Castle built with Codex and Houdini",
+    "result": "video",
+    "tools": [
+      "codex",
+      "houdini",
+      "gpt-astra",
+      "python"
+    ],
+    "tools_link": "https://x.com/jyouryuusui/status/2132320646311051466",
+    "recipe": null,
+    "demo": null,
+    "likes": 194,
+    "seen_at": "2026-12-24",
+    "link": {
+      "ok": true,
+      "checked": "2026-12-24",
+      "fails": 0
+    },
+    "gone": false,
+    "tested": null
+  },
+  {
+    "id": "madmadhere-2135468674895258077",
+    "url": "https://x.com/madmadhere/status/2135468674895258077",
+    "author": "madmadhere",
+    "date": "2026-12-22",
+    "title": "Porcelain warriors shatter on a tea table",
+    "result": "video",
+    "tools": [
+      "claude-opus",
+      "higgsfield",
+      "houdini",
+      "blender",
+      "python"
+    ],
+    "tools_link": "https://x.com/madmadhere/status/2135468674895258077",
+    "recipe": null,
+    "demo": null,
+    "likes": 452,
+    "seen_at": "2026-12-24",
+    "link": {
+      "ok": true,
+      "checked": "2026-12-24",
+      "fails": 0
+    },
+    "gone": false,
+    "tested": null
+  },
+  {
+    "id": "_nscr-2134735369375777158",
+    "url": "https://x.com/_nscr/status/2134735369375777158",
+    "author": "_nscr",
+    "date": "2026-12-20",
+    "title": "Live viewport panel added to a Houdini MCP",
+    "result": "video",
+    "tools": [
+      "codex",
+      "houdini"
+    ],
+    "also": [
+      "Houdini MCP"
+    ],
+    "tools_link": "https://x.com/_nscr/status/2134735369375777158",
+    "recipe": {
+      "quote": "https://github.com/nscrdev/nscr-houdini-mcp",
+      "link": "https://x.com/_nscr/status/2134735370646663492"
+    },
+    "demo": null,
+    "likes": 133,
+    "seen_at": "2026-12-24",
+    "link": {
+      "ok": true,
+      "checked": "2026-12-24",
+      "fails": 0
+    },
+    "gone": false,
+    "tested": null
+  },
+  {
+    "id": "Lunifyyy-2135623768651231423",
+    "url": "https://x.com/Lunifyyy/status/2135623768651231423",
+    "author": "Lunifyyy",
+    "date": "2026-12-23",
+    "title": "Roblox work made from two references",
+    "result": "video",
+    "tools": [
+      "claude-opus",
+      "roblox-studio"
+    ],
+    "tools_link": "https://x.com/Lunifyyy/status/2135623768651231423",
+    "recipe": null,
+    "demo": null,
+    "likes": 850,
+    "seen_at": "2026-12-24",
+    "link": {
+      "ok": true,
+      "checked": "2026-12-24",
+      "fails": 0
+    },
+    "gone": false,
+    "tested": null
+  },
+  {
+    "id": "hn72na827ndeya-2134935280901935138",
+    "url": "https://x.com/hn72na827ndeya/status/2134935280901935138",
+    "author": "hn72na827ndeya",
+    "date": "2026-12-21",
+    "title": "A Roblox VFX scene one-shot by Astra",
+    "result": "video",
+    "tools": [
+      "gpt-astra",
+      "roblox-studio"
+    ],
+    "tools_link": "https://x.com/hn72na827ndeya/status/2134935280901935138",
+    "recipe": null,
+    "demo": null,
+    "likes": 390,
+    "seen_at": "2026-12-24",
+    "link": {
+      "ok": true,
+      "checked": "2026-12-24",
+      "fails": 0
+    },
+    "gone": false,
+    "tested": null
+  },
+  {
+    "id": "bndrw88-2134160684900602063",
+    "url": "https://x.com/bndrw88/status/2134160684900602063",
+    "author": "bndrw88",
+    "date": "2026-12-19",
+    "title": "Bob: a 1.35 MB 3D engine for agents",
+    "result": "video",
+    "tools": [
+      "bob",
+      "rattle"
+    ],
+    "tools_link": "https://x.com/bndrw88/status/2134160684900602063",
+    "recipe": {
+      "quote": "https://github.com/Bndrwe/bob",
+      "link": "https://x.com/bndrw88/status/2134160695298244798"
+    },
+    "demo": null,
+    "likes": 8892,
+    "seen_at": "2026-12-24",
+    "link": {
+      "ok": true,
+      "checked": "2026-12-24",
+      "fails": 0
+    },
+    "gone": false,
+    "tested": null
+  },
+  {
+    "id": "29meat_ai-2134310217299226697",
+    "url": "https://x.com/29meat_ai/status/2134310217299226697",
+    "author": "29meat_ai",
+    "date": "2026-12-19",
+    "title": "Sunset sea video from an own renderer written in Rattle",
+    "result": "video",
+    "tools": [
+      "gpt-astra",
+      "rattle"
+    ],
+    "tools_link": "https://x.com/29meat_ai/status/2134310217299226697",
+    "recipe": null,
+    "demo": null,
+    "likes": 588,
+    "seen_at": "2026-12-24",
+    "link": {
+      "ok": true,
+      "checked": "2026-12-24",
+      "fails": 0
+    },
+    "gone": false,
+    "tested": null
+  },
+  {
+    "id": "asynkimo-2127705500456288502",
+    "url": "https://x.com/asynkimo/status/2127705500456288502",
+    "author": "asynkimo",
+    "date": "2026-12-01",
+    "title": "A game town built with Claude and Godot",
+    "result": "game",
+    "tools": [
+      "claude",
+      "godot",
+      "spritecook",
+      "elevenlabs"
+    ],
+    "tools_link": "https://x.com/asynkimo/status/2127705500456288502",
+    "recipe": null,
+    "demo": null,
+    "likes": 1397,
+    "seen_at": "2026-12-24",
+    "link": {
+      "ok": true,
+      "checked": "2026-12-24",
+      "fails": 0
+    },
+    "gone": false,
+    "tested": null
+  },
+  {
+    "id": "itsmetamike-2127034226981904692",
+    "url": "https://x.com/itsmetamike/status/2127034226981904692",
+    "author": "itsmetamike",
+    "date": "2026-11-29",
+    "title": "One video in, an interactive 4D splat out",
+    "result": "video",
+    "tools": [
+      "mono-4dgs",
+      "vast-ai"
+    ],
+    "tools_link": "https://x.com/itsmetamike/status/2127034226981904692",
+    "recipe": {
+      "quote": "just point your agent at AGENTS.MD",
+      "link": "https://x.com/itsmetamike/status/2127034226981904692"
+    },
+    "demo": "https://itsmetamike.github.io/mono-4dgs/",
+    "likes": 145,
+    "seen_at": "2026-12-24",
+    "link": {
+      "ok": true,
+      "checked": "2026-12-24",
+      "fails": 0
+    },
+    "gone": false,
+    "tested": null
+  },
+  {
+    "id": "Arata_Fukoe-2132220663373124089",
+    "url": "https://x.com/Arata_Fukoe/status/2132220663373124089",
+    "author": "Arata_Fukoe",
+    "date": "2026-12-13",
+    "title": "Astra edits a 4D splat from 18 GoPros in Blender",
+    "result": "video",
+    "tools": [
+      "gpt-astra",
+      "blender"
+    ],
+    "tools_link": "https://x.com/Arata_Fukoe/status/2132220663373124089",
+    "recipe": null,
+    "demo": null,
+    "likes": 139,
+    "seen_at": "2026-12-24",
+    "link": {
+      "ok": true,
+      "checked": "2026-12-24",
+      "fails": 0
+    },
+    "gone": false,
+    "tested": null
+  },
+  {
+    "id": "manupareekk-2127244270750838794",
+    "url": "https://x.com/manupareekk/status/2127244270750838794",
+    "author": "manupareekk",
+    "date": "2026-11-30",
+    "title": "Living room to 3D three ways, then a robot sim",
+    "result": "video",
+    "tools": [
+      "world-labs",
+      "gsplat",
+      "mujoco",
+      "colmap"
+    ],
+    "also": [
+      "splatfacto",
+      "hloc"
+    ],
+    "tools_link": "https://x.com/manupareekk/status/2127244270750838794",
+    "recipe": null,
+    "demo": null,
+    "likes": 179,
+    "seen_at": "2026-12-24",
+    "link": {
+      "ok": true,
+      "checked": "2026-12-24",
+      "fails": 0
+    },
+    "gone": false,
+    "tested": null
+  },
+  {
+    "id": "xbh_artist-2125236973342453938",
+    "url": "https://x.com/xbh_artist/status/2125236973342453938",
+    "author": "xbh_artist",
+    "date": "2026-11-24",
+    "title": "A splat world caught with a spell on Vision Pro",
+    "result": "video",
+    "tools": [
+      "world-labs",
+      "tripo",
+      "kimi"
+    ],
+    "tools_link": "https://x.com/xbh_artist/status/2125236973342453938",
+    "recipe": null,
+    "demo": null,
+    "likes": 205,
+    "seen_at": "2026-12-24",
+    "link": {
+      "ok": true,
+      "checked": "2026-12-24",
+      "fails": 0
+    },
+    "gone": false,
+    "tested": null
+  },
+  {
+    "id": "abspawnd-2126482772403630213",
+    "url": "https://x.com/abspawnd/status/2126482772403630213",
+    "author": "abspawnd",
+    "date": "2026-11-28",
+    "title": "World Labs splat room made into separate physics objects",
+    "result": "video",
+    "tools": [
+      "world-labs"
+    ],
+    "also": [
+      "Genesis"
+    ],
+    "tools_link": "https://x.com/abspawnd/status/2126487897914368216",
+    "recipe": null,
+    "demo": null,
+    "likes": 116,
+    "seen_at": "2026-12-24",
+    "link": {
+      "ok": true,
+      "checked": "2026-12-24",
+      "fails": 0
+    },
+    "gone": false,
+    "tested": null
+  },
+  {
+    "id": "bherbruckx-2130692538168136063",
+    "url": "https://x.com/bherbruckx/status/2130692538168136063",
+    "author": "bherbruckx",
+    "date": "2026-12-09",
+    "title": "SolidCraft in 30 seconds, by its maker",
+    "result": "video",
+    "tools": [
+      "solidcraft"
+    ],
+    "tools_link": "https://x.com/bherbruckx/status/2130692538168136063",
+    "recipe": null,
+    "demo": null,
+    "likes": 695,
+    "seen_at": "2026-12-24",
+    "link": {
+      "ok": true,
+      "checked": "2026-12-24",
+      "fails": 0
+    },
+    "gone": false,
+    "tested": null
+  },
+  {
+    "id": "qwertpas3-2126480711217730043",
+    "url": "https://x.com/qwertpas3/status/2126480711217730043",
+    "author": "qwertpas3",
+    "date": "2026-11-28",
+    "title": "Freehand 3D annotation added to SolidCraft",
+    "result": "video",
+    "tools": [
+      "solidcraft"
+    ],
+    "tools_link": "https://x.com/qwertpas3/status/2126480711217730043",
+    "recipe": {
+      "quote": "https://github.com/qwertpas/solidcraft-grease-pencil",
+      "link": "https://x.com/qwertpas3/status/2126481587831447608"
+    },
+    "demo": null,
+    "likes": 524,
+    "seen_at": "2026-12-24",
+    "link": {
+      "ok": true,
+      "checked": "2026-12-24",
+      "fails": 0
+    },
+    "gone": false,
+    "tested": null
+  },
+  {
+    "id": "DamianCatanzaro-2126312799542399264",
+    "url": "https://x.com/DamianCatanzaro/status/2126312799542399264",
+    "author": "DamianCatanzaro",
+    "date": "2026-11-27",
+    "title": "Two prompts to a drawing machine in SolidCraft",
+    "result": "video",
+    "tools": [
+      "solidcraft",
+      "gpt-astra"
+    ],
+    "also": [
+      "an unnamed MCP server"
+    ],
+    "tools_link": "https://x.com/DamianCatanzaro/status/2126312799542399264",
+    "recipe": null,
+    "demo": null,
+    "likes": 371,
+    "seen_at": "2026-12-24",
+    "link": {
+      "ok": true,
+      "checked": "2026-12-24",
+      "fails": 0
+    },
+    "gone": false,
+    "tested": null
+  },
+  {
+    "id": "Nyxera0x-2128490792872292373",
+    "url": "https://x.com/Nyxera0x/status/2128490792872292373",
+    "author": "Nyxera0x",
+    "date": "2026-12-03",
+    "title": "Cat flying a red biplane, playable 3D",
+    "result": "game",
+    "tools": [
+      "minimax-m4"
+    ],
+    "tools_link": "https://x.com/Nyxera0x/status/2128490792872292373",
+    "recipe": null,
+    "demo": "https://cat-over-the-valley.vercel.app",
+    "likes": 2798,
+    "seen_at": "2026-12-24",
+    "link": {
+      "ok": true,
+      "checked": "2026-12-24",
+      "fails": 0
+    },
+    "gone": false,
+    "tested": null
+  },
+  {
+    "id": "0xagentera-2128470231974858762",
+    "url": "https://x.com/0xagentera/status/2128470231974858762",
+    "author": "0xagentera",
+    "date": "2026-12-03",
+    "title": "Walk-in desert world from one HTML file",
+    "result": "game",
+    "tools": [
+      "minimax-m4",
+      "tripo"
+    ],
+    "tools_link": "https://x.com/0xagentera/status/2128470243836297544",
+    "recipe": null,
+    "demo": "https://www.benchclub.ai/p/6202e37d038f",
+    "likes": 173,
+    "seen_at": "2026-12-24",
+    "link": {
+      "ok": true,
+      "checked": "2026-12-24",
+      "fails": 0
+    },
+    "gone": false,
+    "tested": null
+  },
+  {
+    "id": "LexnLin-2127079135919100258",
+    "url": "https://x.com/LexnLin/status/2127079135919100258",
+    "author": "LexnLin",
+    "date": "2026-11-29",
+    "title": "Cinetic 2 launch film made from code, by its maker",
+    "result": "video",
+    "tools": [
+      "cinetic"
+    ],
+    "tools_link": "https://x.com/LexnLin/status/2127079135919100258",
+    "recipe": {
+      "quote": "https://github.com/Leonxlnx/cinetic",
+      "link": "https://x.com/LexnLin/status/2127079138171253147"
+    },
+    "demo": null,
+    "likes": 949,
+    "seen_at": "2026-12-24",
+    "link": {
+      "ok": true,
+      "checked": "2026-12-24",
+      "fails": 0
+    },
+    "gone": false,
+    "tested": null
+  },
+  {
+    "id": "ravdotdev-2133578609159737640",
+    "url": "https://x.com/ravdotdev/status/2133578609159737640",
+    "author": "ravdotdev",
+    "date": "2026-12-17",
+    "title": "A directory launch video made with Cinetic v3",
+    "result": "video",
+    "tools": [
+      "cinetic",
+      "claude-opus"
+    ],
+    "tools_link": "https://x.com/ravdotdev/status/2133624451304665452",
+    "recipe": null,
+    "demo": null,
+    "likes": 220,
+    "seen_at": "2026-12-24",
+    "link": {
+      "ok": true,
+      "checked": "2026-12-24",
+      "fails": 0
+    },
+    "gone": false,
+    "tested": null
+  },
+  {
+    "id": "Stefan_3D_AI-2134961260634730619",
+    "url": "https://x.com/Stefan_3D_AI/status/2134961260634730619",
+    "author": "Stefan_3D_AI",
+    "date": "2026-12-21",
+    "title": "Winged soldier shot rebuilt in Blender from one image",
+    "result": "video",
+    "tools": [
+      "rodin",
+      "claude-fable",
+      "blender"
+    ],
+    "also": [
+      "Hermes Agent"
+    ],
+    "tools_link": "https://x.com/Stefan_3D_AI/status/2134961260634730619",
+    "recipe": {
+      "quote": "The exact prompt I used:",
+      "link": "https://x.com/Stefan_3D_AI/status/2134962231079321897"
+    },
+    "demo": null,
+    "likes": 152,
+    "seen_at": "2026-12-24",
+    "link": {
+      "ok": true,
+      "checked": "2026-12-24",
+      "fails": 0
+    },
+    "gone": false,
+    "tested": null
+  },
+  {
+    "id": "UsionFBX-2135655588118094166",
+    "url": "https://x.com/UsionFBX/status/2135655588118094166",
+    "author": "UsionFBX",
+    "date": "2026-12-23",
+    "title": "A construction site between unfinished towers, in Blender",
+    "result": "video",
+    "tools": [
+      "gpt-astra",
+      "blender"
+    ],
+    "also": [],
+    "tools_link": "https://x.com/UsionFBX/status/2135655588118094166",
+    "recipe": null,
+    "demo": null,
+    "likes": 1518,
+    "seen_at": "2026-12-24",
+    "link": {
+      "ok": true,
+      "checked": "2026-12-24",
+      "fails": 0
+    },
+    "gone": false,
+    "tested": null
+  },
+  {
+    "id": "studio_yebisu-2135191531745382474",
+    "url": "https://x.com/studio_yebisu/status/2135191531745382474",
+    "author": "studio_yebisu",
+    "date": "2026-12-22",
+    "title": "Kyoto through the seasons, in the style of a Game of Thrones opening",
+    "result": "video",
+    "tools": [
+      "claude-opus"
+    ],
+    "also": [
+      "Angelo (built on Blender)",
+      "ACE Music"
+    ],
+    "tools_link": "https://x.com/studio_yebisu/status/2135191531745382474",
+    "recipe": null,
+    "demo": null,
+    "likes": 4699,
+    "seen_at": "2026-12-24",
+    "link": {
+      "ok": true,
+      "checked": "2026-12-24",
+      "fails": 0
+    },
+    "gone": false,
+    "tested": null
+  },
+  {
+    "id": "FredrikGateh-2132859432161939688",
+    "url": "https://x.com/FredrikGateh/status/2132859432161939688",
+    "author": "FredrikGateh",
+    "date": "2026-12-15",
+    "title": "A steampunk world to walk through with a mechanical dog",
+    "result": "game",
+    "tools": [
+      "gpt-astra",
+      "unreal",
+      "blender"
+    ],
+    "also": [],
+    "tools_link": "https://x.com/FredrikGateh/status/2132859432161939688",
+    "recipe": {
+      "quote": "I posted a bit more about how i did it on reddit, especially in the comments.",
+      "link": "https://www.reddit.com/r/TopologyAI/s/fv7YDthGNn"
+    },
+    "demo": null,
+    "likes": 651,
+    "seen_at": "2026-12-24",
+    "link": {
+      "ok": true,
+      "checked": "2026-12-24",
+      "fails": 0
+    },
+    "gone": false,
+    "tested": null
+  },
+  {
+    "id": "echtzeittokyo-2127813220690010219",
+    "url": "https://x.com/echtzeittokyo/status/2127813220690010219",
+    "author": "echtzeittokyo",
+    "date": "2026-12-01",
+    "title": "Breakdown: a Blade Runner street built in Unreal",
+    "result": "video",
+    "tools": [
+      "unreal",
+      "claude-fable",
+      "claude-opus",
+      "tripo"
+    ],
+    "also": [],
+    "tools_link": "https://x.com/echtzeittokyo/status/2127903257179673007",
+    "recipe": null,
+    "demo": null,
+    "likes": 2079,
+    "seen_at": "2026-12-24",
+    "link": {
+      "ok": true,
+      "checked": "2026-12-24",
+      "fails": 0
+    },
+    "gone": false,
+    "tested": null
+  },
+  {
+    "id": "alexyz-2136026353879134719",
+    "url": "https://x.com/alexyz/status/2136026353879134719",
+    "author": "alexyz",
+    "date": "2026-12-24",
+    "title": "A walk through art history, painted live in Godot",
+    "result": "other",
+    "tools": [
+      "claude-opus",
+      "godot"
+    ],
+    "also": [],
+    "tools_link": "https://x.com/alexyz/status/2136082781184967033",
+    "recipe": null,
+    "demo": "https://artists-mind.alexzerntev.chatgpt.site/opus",
+    "likes": 4145,
+    "seen_at": "2026-12-24",
+    "link": {
+      "ok": true,
+      "checked": "2026-12-24",
+      "fails": 0
+    },
+    "gone": false,
+    "tested": null
+  },
+  {
+    "id": "Saccc_c-2135322696422724024",
+    "url": "https://x.com/Saccc_c/status/2135322696422724024",
+    "author": "Saccc_c",
+    "date": "2026-12-22",
+    "title": "A Japanese-style street seen through your own eyes",
+    "result": "video",
+    "tools": [
+      "claude-opus",
+      "blender",
+      "meshy"
+    ],
+    "also": [],
+    "tools_link": "https://x.com/Saccc_c/status/2135322696422724024",
+    "recipe": null,
+    "demo": null,
+    "likes": 1104,
+    "seen_at": "2026-12-24",
+    "link": {
+      "ok": true,
+      "checked": "2026-12-24",
+      "fails": 0
+    },
+    "gone": false,
+    "tested": null
+  },
+  {
+    "id": "akakuma0219-2131561938668945746",
+    "url": "https://x.com/akakuma0219/status/2131561938668945746",
+    "author": "akakuma0219",
+    "date": "2026-12-12",
+    "title": "A pirate ship battle on a rough sea, playable",
+    "result": "game",
+    "tools": [
+      "gpt-astra",
+      "three"
+    ],
+    "also": [],
+    "tools_link": "https://x.com/akakuma0219/status/2131561938668945746",
+    "recipe": {
+      "quote": "映画のようにリアルな海と岩の島を舞台に、海賊船同士が大砲で撃ち合う3Dゲームを作って。",
+      "link": "https://x.com/akakuma0219/status/2131615182627786838"
+    },
+    "demo": "https://blacktide.ododo1981.chatgpt.site",
+    "likes": 3095,
+    "seen_at": "2026-12-24",
+    "link": {
+      "ok": true,
+      "checked": "2026-12-24",
+      "fails": 0
+    },
+    "gone": false,
+    "tested": null
+  },
+  {
+    "id": "Leo_Elory-2135219553596743873",
+    "url": "https://x.com/Leo_Elory/status/2135219553596743873",
+    "author": "Leo_Elory",
+    "date": "2026-12-22",
+    "title": "A dark fantasy boss fight with every model made from code",
+    "result": "game",
+    "tools": [
+      "claude-opus",
+      "three"
+    ],
+    "also": [],
+    "tools_link": "https://x.com/Leo_Elory/status/2135219553596743873",
+    "recipe": null,
+    "demo": null,
+    "likes": 1369,
+    "seen_at": "2026-12-24",
+    "link": {
+      "ok": true,
+      "checked": "2026-12-24",
+      "fails": 0
+    },
+    "gone": false,
+    "tested": null
+  },
+  {
+    "id": "studio_yebisu-2131579293029597259",
+    "url": "https://x.com/studio_yebisu/status/2131579293029597259",
+    "author": "studio_yebisu",
+    "date": "2026-12-12",
+    "title": "19 shots and 32 million polygons from C++ code",
+    "result": "video",
+    "tools": [
+      "gpt-astra",
+      "angelo"
+    ],
+    "also": [
+      "C++"
+    ],
+    "tools_link": "https://x.com/studio_yebisu/status/2131636378396213690",
+    "recipe": {
+      "quote": "私はオープンマインドなので、全然手法を公開します！",
+      "link": "https://x.com/studio_yebisu/status/2131636378396213690"
+    },
+    "demo": null,
+    "likes": 5481,
+    "seen_at": "2026-12-24",
+    "link": {
+      "ok": true,
+      "checked": "2026-12-24",
+      "fails": 0
+    },
+    "gone": false,
+    "tested": null
+  },
+  {
+    "id": "pradeepXkapoor-2132203912140562936",
+    "url": "https://x.com/pradeepXkapoor/status/2132203912140562936",
+    "author": "pradeepXkapoor",
+    "date": "2026-12-13",
+    "title": "Gaussian splats made by a coding agent from pictures",
+    "result": "other",
+    "tools": [
+      "gpt-astra",
+      "three"
+    ],
+    "also": [],
+    "tools_link": "https://x.com/pradeepXkapoor/status/2132214789262983369",
+    "recipe": {
+      "quote": "Added full guide in replies, try it yourself!",
+      "link": "https://x.com/pradeepXkapoor/status/2132203912924889581"
+    },
+    "demo": null,
+    "likes": 1092,
+    "seen_at": "2026-12-24",
+    "link": {
+      "ok": true,
+      "checked": "2026-12-24",
+      "fails": 0
+    },
+    "gone": false,
+    "tested": null
+  },
+  {
+    "id": "hakimieiqbal-2133534695644184996",
+    "url": "https://x.com/hakimieiqbal/status/2133534695644184996",
+    "author": "hakimieiqbal",
+    "date": "2026-12-17",
+    "title": "A playable spider’s view, by someone new to Unreal",
+    "result": "game",
+    "tools": [
+      "gpt-astra",
+      "codex",
+      "unreal"
+    ],
+    "also": [
+      "Poly Haven"
+    ],
+    "tools_link": "https://x.com/hakimieiqbal/status/2133534695644184996",
+    "recipe": null,
+    "demo": null,
+    "likes": 2747,
+    "seen_at": "2026-12-24",
+    "link": {
+      "ok": true,
+      "checked": "2026-12-24",
+      "fails": 0
+    },
+    "gone": false,
+    "tested": null
+  },
+  {
+    "id": "finnardley-2129838905730228280",
+    "url": "https://x.com/finnardley/status/2129838905730228280",
+    "author": "finnardley",
+    "date": "2026-12-07",
+    "title": "A Claude and Blender animation setup to download",
+    "result": "video",
+    "tools": [
+      "claude",
+      "blender"
+    ],
+    "also": [
+      "author’s skill"
+    ],
+    "tools_link": "https://x.com/finnardley/status/2129838905730228280",
+    "recipe": {
+      "quote": "paste this in claude: /finn-x-blender-mcp skill",
+      "link": "https://x.com/finnardley/status/2129838905730228280"
+    },
+    "demo": null,
+    "likes": 7138,
+    "seen_at": "2026-12-24",
+    "link": {
+      "ok": true,
+      "checked": "2026-12-24",
+      "fails": 0
+    },
+    "gone": false,
+    "tested": null
+  },
+  {
+    "id": "calebfahlgren-2131393980290027523",
+    "url": "https://x.com/calebfahlgren/status/2131393980290027523",
+    "author": "calebfahlgren",
+    "date": "2026-12-11",
+    "title": "123 drone photos you can fly through in a browser",
+    "result": "website",
+    "tools": [
+      "brush"
+    ],
+    "also": [
+      "Hugging Face"
+    ],
+    "tools_link": "https://x.com/calebfahlgren/status/2131393980290027523",
+    "recipe": {
+      "quote": "Train a Gaussian splat with Brush, 50 min on a MacBook",
+      "link": "https://x.com/calebfahlgren/status/2131393980290027523"
+    },
+    "demo": "https://huggingface.co/spaces/cfahlgren1/plymouth-3d",
+    "likes": 682,
+    "seen_at": "2026-12-24",
+    "link": {
+      "ok": true,
+      "checked": "2026-12-24",
+      "fails": 0
+    },
+    "gone": false,
+    "tested": null
+  },
+  {
+    "id": "xikhar-2130402094209499223",
+    "url": "https://x.com/xikhar/status/2130402094209499223",
+    "author": "xikhar",
+    "date": "2026-12-08",
+    "title": "One picture as a 3D scene you can light again",
+    "result": "website",
+    "tools": [
+      "nano-banana"
+    ],
+    "also": [],
+    "tools_link": "https://x.com/xikhar/status/2130402094209499223",
+    "recipe": {
+      "quote": "Here's the code and link to the playground:",
+      "link": "https://x.com/xikhar/status/2130403928982589842"
+    },
+    "demo": "https://xikhar.github.io/playbanana3",
+    "likes": 5193,
+    "seen_at": "2026-12-24",
+    "link": {
+      "ok": true,
+      "checked": "2026-12-24",
+      "fails": 0
+    },
+    "gone": false,
+    "tested": null
+  },
+  {
+    "id": "victormustar-2134961438733005021",
+    "url": "https://x.com/victormustar/status/2134961438733005021",
+    "author": "victormustar",
+    "date": "2026-12-21",
+    "title": "A video turned into a moving 3D model for Blender",
+    "result": "video",
+    "tools": [
+      "actionmesh",
+      "blender"
+    ],
+    "also": [],
+    "tools_link": "https://x.com/victormustar/status/2134961438733005021",
+    "recipe": null,
+    "demo": "https://huggingface.co/spaces/facebook/ActionMeshV2",
+    "likes": 5137,
+    "seen_at": "2026-12-24",
+    "link": {
+      "ok": true,
+      "checked": "2026-12-24",
+      "fails": 0
+    },
+    "gone": false,
+    "tested": null
+  },
+  {
+    "id": "3merillon-2134350463088853272",
+    "url": "https://x.com/3merillon/status/2134350463088853272",
+    "author": "3merillon",
+    "date": "2026-12-19",
+    "title": "A whole planet made of Gaussian splats",
+    "result": "website",
+    "tools": [
+      "mote"
+    ],
+    "also": [],
+    "tools_link": "https://x.com/3merillon/status/2134350463088853272",
+    "recipe": {
+      "quote": "Source (MIT): https://github.com/3merillon/mote",
+      "link": "https://x.com/3merillon/status/2134350466536669375"
+    },
+    "demo": "https://mote.gs",
+    "likes": 1161,
+    "seen_at": "2026-12-24",
+    "link": {
+      "ok": true,
+      "checked": "2026-12-24",
+      "fails": 0
+    },
+    "gone": false,
+    "tested": null
+  }
+]

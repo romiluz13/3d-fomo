@@ -1,0 +1,12 @@
+{
+  "name": "A paper boat with a lantern, sailing on a paper sea at night",
+  "steps": [
+    "npx create-video@latest --yes --blank my-video",
+    "cd my-video && npx remotion skills add"
+  ],
+  "made_by": "Claude Sonnet 5.6",
+  "date": "2026-12-24",
+  "minutes": 4,
+  "lines": 361,
+  "took": "17:57:46 to 18:01:16, with two rounds of its own fixes"
+}

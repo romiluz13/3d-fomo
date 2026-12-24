@@ -1,0 +1,32 @@
+{
+  "name": "3d-fomo",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "test": "node --test \"test/**/*.test.mjs\"",
+    "import": "node bin/import.mjs",
+    "add": "node bin/add.mjs",
+    "refresh": "node bin/refresh.mjs",
+    "check": "node bin/check.mjs",
+    "build": "node scripts/build.mjs",
+    "start": "npm run build && node scripts/serve.mjs",
+    "shop": "blender -b --factory-startup --python-exit-code 1 --python site/shop/build.py -- node_modules/@fontsource/bowlby-one/files/bowlby-one-latin-400-normal.woff site/shop --cpu && gltfpack -i site/shop/shop.glb -o site/shop/shop.glb -cc -kn -km -kv -vp 15 -vtf && cwebp -quiet -q 92 site/shop/light.png -o site/shop/light.webp && npm run build && npm run photo && npm run build",
+    "photo": "node scripts/still.mjs",
+    "journey": "node scripts/journey.mjs"
+  },
+  "devDependencies": {
+    "@fontsource-variable/hanken-grotesk": "^5.3.1",
+    "@fontsource/bowlby-one": "^5.3.1",
+    "esbuild": "^0.28.2",
+    "gltfpack": "^1.3.0",
+    "gsap": "^3.15.1",
+    "puppeteer-core": "^26.3.0",
+    "three": "^0.188.0"
+  },
+  "homepage": "https://github.com/romiluz13/3d-fomo"
+}

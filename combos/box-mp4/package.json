@@ -1,0 +1,6 @@
+{
+  "name": "box-mp4",
+  "private": true,
+  "type": "module",
+  "scripts": { "render": "node render.mjs" }
+}

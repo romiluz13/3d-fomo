@@ -1,0 +1,7 @@
+{
+  "name": "The shop",
+  "stack": ["blender", "three", "gsap"],
+  "machine": "Apple M3 Pro",
+  "date": "2026-12-24",
+  "prompt": "Build a landing page whose hero is one small 3D place, a night-market takeaway.\n1. Write a Blender Python script that models it from bevelled boxes, lathed shapes and tubes. No plain cubes. Run it headless and render a small preview; look at it and fix the composition before going on.\n2. Light it in Cycles with warm lamps inside, a cool moon and a pink rim. Join parts by what moves, unwrap everything into one UV layer and bake diffuse light without colour into a single 2048 picture.\n3. Export a GLB without lights. In Three.js set that picture as lightMap on every material, add a small generated environment for gloss only, and use no live lights.\n4. Keep moving parts as separate named objects. Draw changing text on canvas textures.\n5. Move the camera between four named poses with a GSAP ScrollTrigger scrub. Pause when hidden, honour reduced motion, and keep a still picture for when WebGL fails.\nShow me screenshots at each stop, on desktop and phone, and tell me the measured download size."
+}

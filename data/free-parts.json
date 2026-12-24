@@ -1,0 +1,79 @@
+[
+  {
+    "name": "Quaternius",
+    "job": "models",
+    "said": "Low-poly kits, no credit needed. You may not resell the files themselves",
+    "quote": "You can use any of them without the need for attribution in commercial, educational, and personal projects.",
+    "link": "https://quaternius.com/faq.html"
+  },
+  {
+    "name": "Kenney",
+    "job": "models, sounds",
+    "said": "Kits and sounds for games, no credit needed (CC0)",
+    "quote": "all game assets on the asset pages are public domain licensed (CC0). You’re free to use them, even in commercial projects.",
+    "link": "https://kenney.nl/support"
+  },
+  {
+    "name": "MakeHuman",
+    "job": "people",
+    "said": "Human figures you can pose. The core parts are CC0, no credit needed",
+    "quote": "All core assets are shared under Creative Commons, CC0.",
+    "link": "https://static.makehumancommunity.org/about/license.html"
+  },
+  {
+    "name": "Poly Haven",
+    "job": "textures, skies",
+    "said": "Photo textures, skies and some models, no credit needed (CC0)",
+    "quote": "You can use our assets for any purpose, including commercial work.",
+    "link": "https://polyhaven.com/license"
+  },
+  {
+    "name": "ambientCG",
+    "job": "textures, skies",
+    "said": "Surfaces, skies and some models, no credit needed (CC0)",
+    "quote": "You can copy, modify, distribute and perform the assets, even for commercial purposes, all without asking permission.",
+    "link": "https://docs.ambientcg.com/license/"
+  },
+  {
+    "name": "Sonniss",
+    "job": "sounds",
+    "said": "Large packs of sound effects, no credit needed. Not for training AI",
+    "quote": "Licensee may use and modify the licensed sound effects for personal and commercial projects without attribution to the original creator.",
+    "link": "https://sonniss.com/gdc-bundle-license/"
+  },
+  {
+    "name": "Mixkit",
+    "job": "sounds",
+    "said": "Single sound effects, games included. Its music has other rules and is barred from video games",
+    "quote": "Items under the Mixkit Sound Effects Free License can be used in your commercial and non-commercial projects for free.",
+    "link": "https://mixkit.co/license/"
+  },
+  {
+    "name": "Incompetech",
+    "job": "music",
+    "said": "Finished tracks by Kevin MacLeod, if you credit him",
+    "quote": "for YouTube videos? Yes, AND you can monetize the videos. Be sure to credit me.",
+    "link": "https://incompetech.com/music/royalty-free/faq.html"
+  },
+  {
+    "name": "ACE-Step 1.5",
+    "job": "music",
+    "said": "An open model you run yourself. Its makers allow commercial use of the music",
+    "quote": "You can strictly use the generated music for commercial purposes.",
+    "link": "https://huggingface.co/ACE-Step/Ace-Step1.5"
+  },
+  {
+    "name": "Kokoro",
+    "job": "voice",
+    "said": "A small open voice model you run yourself (Apache 2.0)",
+    "quote": "With Apache-licensed weights, Kokoro can be deployed anywhere from production environments to personal projects.",
+    "link": "https://huggingface.co/hexgrad/Kokoro-82M"
+  },
+  {
+    "name": "Stable Fast 3D",
+    "job": "models from a picture",
+    "said": "One picture becomes a model, and the result is yours. Register for paid work; free under $1 million a year",
+    "quote": "You own any outputs generated from the Models or Derivative Works to the extent permitted by applicable law.",
+    "link": "https://github.com/Stability-AI/stable-fast-3d/blob/main/LICENSE.md"
+  }
+]

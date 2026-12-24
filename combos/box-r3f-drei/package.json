@@ -1,0 +1,8 @@
+{
+  "name": "box-r3f-drei",
+  "private": true,
+  "type": "module",
+  "scripts": { "build": "node build.mjs" },
+  "dependencies": { "@react-three/drei": "10.7.9", "@react-three/fiber": "9.8.2", "react": "^19.2.0", "react-dom": "^19.2.0", "three": "0.188.0" },
+  "devDependencies": { "esbuild": "0.28.2" }
+}

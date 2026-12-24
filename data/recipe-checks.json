@@ -1,0 +1,557 @@
+{
+  "DanielZambrini-2135352552531108343": {
+    "link": "https://github.com/Zambrini/squirrel-view-opus-5-6",
+    "opened": "2026-12-24",
+    "note": "The repo has the steps to rebuild it."
+  },
+  "shneural-2125658847323017291": {
+    "link": "https://x.com/shneural/status/2125658847323017291",
+    "opened": "2026-12-24",
+    "note": "The full prompt and method are in the author’s replies."
+  },
+  "krishnerkar-2131877531280347304": {
+    "link": "https://github.com/krishnerkar/sagrada-familia",
+    "opened": "2026-12-24",
+    "note": "The repo has the Blender files, the scene scripts and the film. We did not find the exact prompt."
+  },
+  "echtzeittokyo-2132880266549174458": {
+    "link": "https://x.com/echtzeittokyo/status/2132880266549174458",
+    "opened": "2026-12-24",
+    "note": "A short method, no prompt."
+  },
+  "TokenGremlin-2131539183445446770": {
+    "link": "https://x.com/TokenGremlin/status/2131539183445446770",
+    "opened": "2026-12-24",
+    "note": "The short prompt is in the author’s reply under this post."
+  },
+  "Alex_Vainshtein-2134643403908432040": {
+    "link": "https://github.com/Freesoul1982/deep-orbit-ghost-fleet-prompt",
+    "opened": "2026-12-24",
+    "note": "The repo has the exact prompt and the reference images."
+  },
+  "chazm_ball-2134099668636160373": {
+    "link": "https://x.com/chazm_ball/status/2134099668636160373",
+    "opened": "2026-12-24",
+    "note": "A thread that goes through it step by step."
+  },
+  "PJaccetturo-2131033699370360918": {
+    "link": "https://docs.google.com/document/d/1Ey25jQSbkIKgLNbWKArH7tbBdpoVOMxXvrxOrH_O-gk/edit",
+    "opened": "2026-12-24",
+    "note": "A document with prompts to paste, and a thread of five lessons."
+  },
+  "w1379_-2133134972399784318": {
+    "link": "https://github.com/w1379/Edinburgh-Through-the-Lens",
+    "opened": "2026-12-24",
+    "note": "The repo has the build code and the full prompt."
+  },
+  "semichenkko-2134801075806830611": {
+    "link": "https://x.com/semichenkko/status/2134801503160345040",
+    "opened": "2026-12-24",
+    "note": "A long, complete prompt."
+  },
+  "0xKense1-2129946540277928051": {
+    "link": "https://x.com/0xKense1/status/2129946590374719727",
+    "opened": "2026-12-24",
+    "note": "The full prompt is in this reply. The post above it lists six steps."
+  },
+  "teddyaisi-2134634286557044773": {
+    "link": "https://x.com/teddyaisi/article/2134802778522538169",
+    "opened": "2026-12-24",
+    "note": "A long article on directing 3D worlds, with a starter prompt. We read about half."
+  },
+  "yukangchen_-2135055694537884013": {
+    "link": "https://github.com/NVlabs/nanolize/tree/code2video-relay-station",
+    "opened": "2026-12-24",
+    "note": "The repo has the code for this film and a quick start."
+  },
+  "chingswy-2129598778407551175": {
+    "link": "https://github.com/chingswy/unrender",
+    "opened": "2026-12-24",
+    "note": "A skill for agents, with example results."
+  },
+  "AmirMushich-2132582651802628355": {
+    "link": "https://github.com/amirmushichge/blender-cinematic-loops",
+    "opened": "2026-12-24",
+    "note": "A skill for Codex, with a setup prompt and scripts. It does not name the model."
+  },
+  "LexnLin-2133244776971698626": {
+    "link": "https://github.com/Leonxlnx/cinetic",
+    "opened": "2026-12-24",
+    "note": "A plugin with install steps."
+  },
+  "gofelixpy-2132500262023799267": {
+    "link": "https://github.com/felixpy/tailfin",
+    "opened": "2026-12-24",
+    "note": "The repo has the whole flight simulator. We found no build prompt."
+  },
+  "eminimnim-2132952592451829777": {
+    "link": "https://github.com/nim442/cdmx-eagle",
+    "opened": "2026-12-24",
+    "note": "The repo has the design prompts, word for word."
+  },
+  "norio-2132064425373016086": {
+    "link": "https://x.com/norio/status/2132064425373016086",
+    "opened": "2026-12-24",
+    "note": "The full prompt is in the post."
+  },
+  "xikhar-2129317488941048166": {
+    "link": "https://github.com/xikhar/papercraft",
+    "opened": "2026-12-24",
+    "note": "A skill for agents, with an install command."
+  },
+  "chetanankola-2133864895154393451": {
+    "link": "https://x.com/chetanankola/status/2133864895154393451",
+    "opened": "2026-12-24",
+    "note": "A short prompt for the controls only, not for the scene."
+  },
+  "LexnLin-2135779173344194869": {
+    "link": "https://github.com/Leonxlnx/komorebi",
+    "opened": "2026-12-24",
+    "note": "The repo has the full source and credits. We found no prompt."
+  },
+  "MengTo-2134258391199690925": {
+    "link": "https://github.com/MengTo/Skills#alderford-game-skills",
+    "opened": "2026-12-24",
+    "note": "Three skill files for spells, characters and visual checks. Not the whole game or its prompts."
+  },
+  "JackWoth98-2130355135712743776": {
+    "link": "https://github.com/google-gemini/demolab/blob/main/skills/nano-banana-parallax/",
+    "opened": "2026-12-24",
+    "note": "A skill with prompt recipes and scripts for scroll parallax layers."
+  },
+  "RezAIT00-2129648692613234759": {
+    "link": "https://github.com/RezAIT00/agent-demos/tree/main/prompts/music-box-city",
+    "opened": "2026-12-24",
+    "note": "A full, long prompt plus the generated source and film."
+  },
+  "baran__robin-2131546810984603878": {
+    "link": "https://x.com/baran__robin/status/2131546810984603878",
+    "opened": "2026-12-24",
+    "note": "The whole prompt is one line, in the post itself."
+  },
+  "diegocabezas01-2129638501801144751": {
+    "link": "https://x.com/diegocabezas01/status/2129638501801144751",
+    "opened": "2026-12-24",
+    "note": "The whole prompt is one paragraph, in the post itself."
+  },
+  "BlendiByl-2134358303241384348": {
+    "link": "https://patch.gg/blendi/motion-lab",
+    "opened": "2026-12-24",
+    "note": "Source for the rigs and the viewer, with run steps."
+  },
+  "viktoroddy-2134987332877185124": {
+    "link": "https://github.com/Motionsites-AI/walk-in-skill",
+    "opened": "2026-12-24",
+    "note": "A skill with six open-source walk-in sites, their full build prompts and their pictures and films."
+  },
+  "scottstts-2130085353239261390": {
+    "link": "https://github.com/scottstts/NeDO-Web-Sim",
+    "opened": "2026-12-24",
+    "note": "An npm library with source and docs for soft-body simulation; no prompt for the demo."
+  },
+  "MengTo-2131281987843608832": {
+    "link": "https://github.com/MengTo/Skills/tree/main/agent-skills/3d/scroll-3d-scene-tour",
+    "opened": "2026-12-24",
+    "note": "The scroll-tour skill. The floor-plan skill sits next to it. Not the tea-loft scene itself."
+  },
+  "MengTo-2133204050242113982": {
+    "link": "https://youtu.be/WUA8Kp6Wcuc",
+    "opened": "2026-12-24",
+    "note": "A 40-minute video with five prompts in the description and a linked room-building skill."
+  },
+  "gofelixpy-2130513566826660059": {
+    "link": "https://github.com/felixpy/vitrine/blob/main/src/scenes/three-impossible-portals/meta.ts",
+    "opened": "2026-12-24",
+    "note": "The repo has the scene, its full build prompt, and agent skills. MIT licence."
+  },
+  "montakaoh-2134484055328747913": {
+    "link": "https://x.com/montakaoh/status/2134484067114758362",
+    "opened": "2026-12-24",
+    "note": "The whole prompt is one paragraph, in the author’s reply."
+  },
+  "BlendiByl-2134011732544634880": {
+    "link": "https://patch.gg/blendi/stormcourt",
+    "opened": "2026-12-24",
+    "note": "Open source for all eight spells and the arena, with run steps and no API key; the Kling studies are reference only."
+  },
+  "diegocabezas01-2134635931940401166": {
+    "link": "https://github.com/diegocp01/experiments_and_benchmarks/tree/main/flight-gpt-6.3-astra-persistent",
+    "opened": "2026-12-24",
+    "note": "The full game source with run steps; the build prompt is not in the folder."
+  },
+  "genevieve__h-2130739030157615348": {
+    "link": "https://github.com/google-gemini/demolab/tree/main/skills/nano-banana-parallax",
+    "opened": "2026-12-24",
+    "note": "The parallax skill the author used, not the sushi site or its request."
+  },
+  "ailker-2128287911657247095": {
+    "link": "https://github.com/ilkerzg/noise-blender",
+    "opened": "2026-12-24",
+    "note": "All scripts and data for the Blender film; no agent prompt was found, and new motion clips came from fal."
+  },
+  "aaronlemke-2134305046322151457": {
+    "link": "https://github.com/kajukabla/three-cinematic-dof",
+    "opened": "2026-12-24",
+    "note": "The add-on’s source, demos and a code example to use it; no prompts."
+  },
+  "jgrebski-2127524438006530380": {
+    "link": "https://github.com/directed-games/directed-ocean",
+    "opened": "2026-12-24",
+    "note": "The ocean’s full source and run steps, in the author’s own repo."
+  },
+  "RezAIT00-2130313635712901216": {
+    "link": "https://github.com/RezAIT00/agent-demos/tree/main/prompts/every-hour-at-once",
+    "opened": "2026-12-24",
+    "note": "A full, long prompt plus the generated source and film."
+  },
+  "maxliebscher-2134047844617138404": {
+    "link": "https://github.com/maxliebscher/WateryJS",
+    "opened": "2026-12-24",
+    "note": "The water library’s source, demo lab and quick start; no prompts."
+  },
+  "Avenoxai-2135303038168686971": {
+    "link": "https://github.com/avenoxai/tebesir",
+    "opened": "2026-12-24",
+    "note": "The full source of the film and its browser version, with build steps. MIT licence. No prompt."
+  },
+  "alexalbert__-2135115179168072052": {
+    "link": "https://x.com/alexalbert__/status/2135115181240066430",
+    "opened": "2026-12-24",
+    "note": "The one-sentence prompt is in the author’s reply. The tool setup is only described."
+  },
+  "GaryAIytb-2135698097284194445": {
+    "link": "https://github.com/garycaogan/gary-hometown-3d",
+    "opened": "2026-12-24",
+    "note": "The whole project: scene code, camera, light, sound and render steps, in Chinese and English."
+  },
+  "RezAIT00-2135379666839933154": {
+    "link": "https://github.com/RezAIT00/agent-demos/tree/main/prompts/backyard-pov",
+    "opened": "2026-12-24",
+    "note": "The prompt, a brief for each of the 20 agents, the scripts and the Blender scene."
+  },
+  "RezAIT00-2125766502985224495": {
+    "link": "https://github.com/RezAIT00/agent-demos/tree/main/prompts/creates-everything",
+    "opened": "2026-12-24",
+    "note": "The author’s staged instructions as one prompt, the film and its source. It names an earlier model version."
+  },
+  "MengTo-2125995984400654658": {
+    "link": "https://github.com/MengTo/Skills/tree/main/agent-skills/3d",
+    "opened": "2026-12-24",
+    "note": "Three open skills: fisheye, parallax, and particles with sky. Not the whole ride or its prompt."
+  },
+  "Avenoxai-2135226062032498837": {
+    "link": "https://github.com/avenoxai/kayip-adam",
+    "opened": "2026-12-24",
+    "note": "One frozen scene of the film as a 558 MB Blender file. No prompt, motion or sound."
+  },
+  "seeconvm-2135858026498428935": {
+    "link": "https://github.com/seeconever/motion-studio",
+    "opened": "2026-12-24",
+    "note": "A repo with the skill and three example prompts. Fifteen more are free, but you unlock them with a post on X."
+  },
+  "dkundel-2131537806073684464": {
+    "link": "https://x.com/dkundel/status/2131537806073684464",
+    "opened": "2026-12-24",
+    "note": "The full prompt is in the post."
+  },
+  "madmadhere-2135849802583990396": {
+    "link": "https://x.com/madmadhere/status/2135849802583990396",
+    "opened": "2026-12-24",
+    "note": "The full prompt is in the post. The anime clip it starts from is not supplied."
+  },
+  "kabumaru555-2131043980486004759": {
+    "link": "https://x.com/kabumaru555/status/2131191604862161269",
+    "opened": "2026-12-24",
+    "note": "A four-step prompt in Japanese, in this reply. The AI wrote it afterwards; the post itself used one line."
+  },
+  "maxt3chno-2132245939792605261": {
+    "link": "https://x.com/maxt3chno/status/2132245939792605261",
+    "opened": "2026-12-24",
+    "note": "Five detailed workflow tips in the post. No prompt or source."
+  },
+  "benwerner-2133045441348440513": {
+    "link": "https://x.com/benwerner/status/2133045441348440513",
+    "opened": "2026-12-24",
+    "note": "An outline of the method with links to two tools, one of them only for Unreal. No prompt or project file."
+  },
+  "dogukanbuilds-2133698606393671840": {
+    "link": "https://x.com/dogukanbuilds/status/2133698606393671840",
+    "opened": "2026-12-24",
+    "note": "Five steps with pieces of the prompt, timings and costs. The full prompt is not in the post."
+  },
+  "0xMovez-2134384199268229243": {
+    "link": "https://x.com/0xMovez/status/2134384199268229243",
+    "opened": "2026-12-24",
+    "note": "The full, long prompt is in the post. The two reference images are not."
+  },
+  "abxxai-2135725332917567539": {
+    "link": "https://x.com/abxxai/status/2135725368632123861",
+    "opened": "2026-12-24",
+    "note": "The voice, character and set prompts and both video prompts, over several replies. The style pictures are missing."
+  },
+  "vladkrutenyuk-2126703284819751200": {
+    "link": "https://x.com/vladkrutenyuk/status/2126703284819751200",
+    "opened": "2026-12-24",
+    "note": "A tutorial and the source, which opens in the Kvyverse editor. The prompts for the assets are missing."
+  },
+  "venturetwins-2131605814012154240": {
+    "link": "https://x.com/venturetwins/status/2131638049901822442",
+    "opened": "2026-12-24",
+    "note": "The three prompts, in order. The house listing it starts from is missing."
+  },
+  "DaLucasGonzalez-2135110849840972190": {
+    "link": "https://x.com/DaLucasGonzalez/status/2135119729278734461",
+    "opened": "2026-12-24",
+    "note": "The model setting and one “keep improving it” prompt. The prompt for each film is not there."
+  },
+  "socialwithaayan-2132460956869705833": {
+    "link": "https://x.com/socialwithaayan/status/2132460985290235989",
+    "opened": "2026-12-24",
+    "note": "Four picture prompts and both video prompts, in several replies. A fifth picture is missing. The sign-up is a referral."
+  },
+  "NawafAi_-2131899404621922799": {
+    "link": "https://github.com/n201n/bustan-al-naseem",
+    "opened": "2026-12-24",
+    "note": "The source of the single-player version and some of the prompts, MIT licence. The live page is a newer version."
+  },
+  "azakhary-2133222828396724334": {
+    "link": "https://github.com/azakhary/humanoit",
+    "opened": "2026-12-24",
+    "note": "The editor’s full source with steps to run it, MIT licence. Not the prompts that built it."
+  },
+  "simonsvnt-2133695543100772649": {
+    "link": "https://github.com/Simon8425/Bacuch-1565",
+    "opened": "2026-12-24",
+    "note": "The engine, game data and build steps. The code is MIT; parts by others keep their own licences. No prompts."
+  },
+  "semichenkko-2135450436022817118": {
+    "link": "https://x.com/semichenkko/status/2135451390851846419",
+    "opened": "2026-12-24",
+    "note": "The full prompt is in this reply. The author says it is the final one, with the changes in it."
+  },
+  "KimiProduct-2135710765047001270": {
+    "link": "https://x.com/KimiProduct/status/2135716794996588939",
+    "opened": "2026-12-24",
+    "note": "The full, long prompt is in this reply. No code."
+  },
+  "redStapler_twit-2132100531640533377": {
+    "link": "https://x.com/redStapler_twit/status/2132116686191096115",
+    "opened": "2026-12-24",
+    "note": "The full first prompt is in this reply. The author says you will need more prompts to get this result."
+  },
+  "diegocabezas01-2130286018352050285": {
+    "link": "https://github.com/diegocp01/experiments_and_benchmarks/tree/main/airport-gpt-6.2-astra-ultra",
+    "opened": "2026-12-24",
+    "note": "The source is here. The full prompt is in the author’s reply on X."
+  },
+  "exploraX_-2125210946209558620": {
+    "link": "https://x.com/exploraX_/status/2125211517519872430",
+    "opened": "2026-12-24",
+    "note": "The full prompt is in this reply. No code."
+  },
+  "just_nikhil01-2132100460861628887": {
+    "link": "https://x.com/just_nikhil01/status/2132185382108442897",
+    "opened": "2026-12-24",
+    "note": "The full prompt is in this reply. The video it copies the style of is not attached."
+  },
+  "gabrielchua-2131510090822029437": {
+    "link": "https://x.com/gabrielchua/status/2131510093833531459",
+    "opened": "2026-12-24",
+    "note": "The full, short prompt is in this reply."
+  },
+  "TokenGremlin-2132062028676112460": {
+    "link": "https://x.com/TokenGremlin/status/2132063169350615307",
+    "opened": "2026-12-24",
+    "note": "Both prompts are in this reply. No code."
+  },
+  "rms80-2128534751686619166": {
+    "link": "https://x.com/rms80/status/2128637385227358630",
+    "opened": "2026-12-24",
+    "note": "The full prompt, with links to the video and the Blender file. We did not open those two files."
+  },
+  "matthewabides-2135357554809004311": {
+    "link": "https://github.com/matthewthedude/rallybench",
+    "opened": "2026-12-24",
+    "note": "The full source of the game, MIT licence. The prompts are not there."
+  },
+  "ZicoreNeo-2133893869582352856": {
+    "link": "https://github.com/Zicore/swash",
+    "opened": "2026-12-24",
+    "note": "The full source, MIT licence. No prompts."
+  },
+  "brainstormity-2128157518731862126": {
+    "link": "https://x.com/brainstormity/status/2128157518731862126",
+    "opened": "2026-12-24",
+    "note": "The one-line prompt is in the post. No model file, and no licence stated."
+  },
+  "jgrebski-2132579816498925906": {
+    "link": "https://github.com/directed-games/charbaby",
+    "opened": "2026-12-24",
+    "note": "The repo has the code and a skill, MIT for most of it. Needs Blender; slower without an NVIDIA card."
+  },
+  "BigdreamVFX-2129911301187203352": {
+    "link": "https://x.com/BigdreamVFX/status/2129913154704732360",
+    "opened": "2026-12-24",
+    "note": "Ten numbered steps in the author’s reply. No files and no prompts."
+  },
+  "marcelkargul-2133505329216344335": {
+    "link": "https://x.com/marcelkargul/status/2133505329216344335",
+    "opened": "2026-12-24",
+    "note": "Four short steps in the post. No files and no prompts."
+  },
+  "earthtojake-2131102146309632145": {
+    "link": "https://github.com/earthtojake/text-to-cad",
+    "opened": "2026-12-24",
+    "note": "The repo has the skill and the sandworm file. MIT licence."
+  },
+  "heistruthX-2128738574250156463": {
+    "link": "https://x.com/heistruthX/status/2128738575076425994",
+    "opened": "2026-12-24",
+    "note": "The full prompt is in the author’s reply. No code, and no licence stated."
+  },
+  "memorealm-2135016486326657338": {
+    "link": "https://x.com/memorealm/status/2135016486326657338",
+    "opened": "2026-12-24",
+    "note": "An article on X with a work log, one prompt and the limits they hit. No files."
+  },
+  "marcelkargul-2119406341206724799": {
+    "link": "https://x.com/marcelkargul/status/2119406341206724799",
+    "opened": "2026-12-24",
+    "note": "Eight numbered steps in the post, from storyboard to render. No code and no prompts."
+  },
+  "caesarscales-2127072330312823166": {
+    "link": "https://x.com/caesarscales/status/2127072330312823166",
+    "opened": "2026-12-24",
+    "note": "The full prompt is in the post. It uses stock photos. No licence stated."
+  },
+  "niramayo2096-2124741484125544880": {
+    "link": "https://x.com/niramayo2096/status/2124741484125544880",
+    "opened": "2026-12-24",
+    "note": "Four short steps in the post. One of them uses a video model. No code."
+  },
+  "ai_Tyler_no_bu-2121134450167914744": {
+    "link": "https://x.com/ai_Tyler_no_bu/status/2121134450167914744",
+    "opened": "2026-12-24",
+    "note": "The whole prompt is the post: three short lines. No code."
+  },
+  "KeWai386772-2130236848417161673": {
+    "link": "https://github.com/flowith-ai/product-launch-film",
+    "opened": "2026-12-24",
+    "note": "The repo has the kit, skills and examples. MIT licence; third-party material has its own."
+  },
+  "caesarscales-2125632809008250970": {
+    "link": "https://x.com/caesarscales/status/2125632809008250970",
+    "opened": "2026-12-24",
+    "note": "Eleven numbered steps in the post. We have not opened the kit in their X article."
+  },
+  "chetaslua-2125226204764733481": {
+    "link": "https://github.com/ChetasLua/the-last-page",
+    "opened": "2026-12-24",
+    "note": "The repo has the prompt, the code, the audio and the build steps. No licence stated."
+  },
+  "bobaaa_ai-2115486834755035178": {
+    "link": "https://x.com/bobaaa_ai/status/2115486838110429297",
+    "opened": "2026-12-24",
+    "note": "The full prompt is in the author’s reply. It needs their island picture. No code."
+  },
+  "prasenx-2127035541594296533": {
+    "link": "https://github.com/StarKnightt/golden-line",
+    "opened": "2026-12-24",
+    "note": "The repo has the full code, the prompt and build notes. MIT licence."
+  },
+  "RezAIT00-2126726641929843051": {
+    "link": "https://github.com/RezAIT00/agent-demos",
+    "opened": "2026-12-24",
+    "note": "The repo has the prompt and the code of the generated film. No licence stated."
+  },
+  "RezAIT00-2127630382912733412": {
+    "link": "https://github.com/RezAIT00/agent-demos",
+    "opened": "2026-12-24",
+    "note": "The repo has the prompt. No licence stated."
+  },
+  "Jimosax-2127275816841310270": {
+    "link": "https://github.com/JamesDimachkie/make-the-film",
+    "opened": "2026-12-24",
+    "note": "The repo has the skill and examples. Apache 2.0 licence."
+  },
+  "gokayfem-2131840435026821544": {
+    "link": "https://github.com/gokayfem/reverse-engineering-life",
+    "opened": "2026-12-24",
+    "note": "The repo has the renderer, the music and the encoding scripts. MIT licence. No prompt."
+  },
+  "Pixel369-2135591660533002438": {
+    "link": "https://github.com/spawnite/arcade/tree/main/too-close",
+    "opened": "2026-12-24",
+    "note": "The repo has the full game code. MIT-0 licence. Publishing it needs the Spawnite platform."
+  },
+  "norio-2135423715362140325": {
+    "link": "https://x.com/norio/status/2135423715362140325",
+    "opened": "2026-12-24",
+    "note": "The full prompt is in the post, in Japanese. No code, and no licence stated."
+  },
+  "wobsobby-2135856472932368562": {
+    "link": "https://github.com/dxu/water-shader-lab",
+    "opened": "2026-12-24",
+    "note": "The repo has the full pond: plain JavaScript and shaders, no build step. No licence stated."
+  },
+  "luccacerf-2128151578058047730": {
+    "link": "https://x.com/luccacerf/status/2128151578058047730",
+    "opened": "2026-12-24",
+    "note": "Four numbered steps in the post. No files and no prompts."
+  },
+  "guidorosso-2133612583173423566": {
+    "link": "https://x.com/guidorosso/status/2133612606950949062",
+    "opened": "2026-12-24",
+    "note": "One prompt in the author’s reply. It needs the Rive CLI. No project files."
+  },
+  "_nscr-2134735369375777158": {
+    "link": "https://github.com/nscrdev/nscr-houdini-mcp",
+    "opened": "2026-12-24",
+    "note": "The repo has the MCP server and agent skills for Houdini 22. MIT licence."
+  },
+  "bndrw88-2134160684900602063": {
+    "link": "https://github.com/Bndrwe/bob",
+    "opened": "2026-12-24",
+    "note": "The repo has the engine source, docs and examples. MIT licence."
+  },
+  "itsmetamike-2127034226981904692": {
+    "link": "https://github.com/itsmetamike/mono-4dgs",
+    "opened": "2026-12-24",
+    "note": "The repo has the whole pipeline and the viewer. MIT licence. It rents a 24 GB graphics card."
+  },
+  "qwertpas3-2126480711217730043": {
+    "link": "https://github.com/qwertpas/solidcraft-grease-pencil",
+    "opened": "2026-12-24",
+    "note": "The repo has the patch and its source, for one version of SolidCraft. MIT licence for the code."
+  },
+  "LexnLin-2127079135919100258": {
+    "link": "https://github.com/Leonxlnx/cinetic",
+    "opened": "2026-12-24",
+    "note": "The repo has the skill and three examples, now at version 3. MIT licence."
+  },
+  "Stefan_3D_AI-2134961260634730619": {
+    "link": "https://x.com/Stefan_3D_AI/status/2134962231079321897",
+    "opened": "2026-12-24",
+    "note": "The full prompt is in the author’s reply. No .blend file, and no licence stated."
+  },
+  "akakuma0219-2131561938668945746": {
+    "link": "https://x.com/akakuma0219/status/2131615182627786838",
+    "opened": "2026-12-24",
+    "note": "The full prompt is in the author’s reply, in Japanese. The author’s own skills helped too."
+  },
+  "calebfahlgren-2131393980290027523": {
+    "link": "https://x.com/calebfahlgren/status/2131393980290027523",
+    "opened": "2026-12-24",
+    "note": "The three steps are in the post itself. No settings for the training."
+  },
+  "xikhar-2130402094209499223": {
+    "link": "https://github.com/xikhar/playbanana3",
+    "opened": "2026-12-24",
+    "note": "All the code and twelve sample scenes, MIT. A paid service made their maps; other depth maps work too."
+  },
+  "3merillon-2134350463088853272": {
+    "link": "https://github.com/3merillon/mote",
+    "opened": "2026-12-24",
+    "note": "The repo has all the code, MIT. No prompts."
+  }
+}

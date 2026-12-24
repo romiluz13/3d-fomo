@@ -1,0 +1,41 @@
+{
+  "name": "React Three Fiber and Drei, all code",
+  "stack": [
+    "react-three-fiber",
+    "drei",
+    "three",
+    "esbuild"
+  ],
+  "prompt": "Build a takeaway noodle box toy with React Three Fiber 9.8 and Drei 10.7, no model files: every shape from code geometry. A round stall counter of hexagonal teal tiles, a paper lantern that lights the scene, a drawing painted on a canvas texture. Flaps, handle, chopsticks and box squash run on springs; lifted noodles sag and follow the chopsticks. Drag or arrow keys spin the counter with momentum, and the flaps feel the jolt. Environment light from Lightformers, contact shadows, soft real shadows, no downloads. Click or Enter opens and closes; honour reduced motion, pause when hidden, show a still if WebGL fails. Bundle with esbuild, relative URLs. Night-market colours: tomato red, cream, teal, mustard, plum. Screenshot closed, mid-opening and open, and fix what looks dull or clips.",
+  "machine": "Apple M3 Pro",
+  "commands": [
+    "npm install",
+    "npm run build",
+    "node still.mjs box-r3f-drei",
+    "node check.mjs box-r3f-drei"
+  ],
+  "date": "2026-12-24",
+  "good_at": "No 3D program at all: every shape is code, so a new colour or size is one line. You can spin the counter.",
+  "bad_at": "Code shapes are simpler than modelled ones, and the lifted noodles move a little stiffly.",
+  "sizes": {
+    "total_gzip": 353136,
+    "files": {
+      "dist/app.js": {
+        "bytes": 1252827,
+        "gzip": 351056
+      },
+      "dist/index.html": {
+        "bytes": 1198,
+        "gzip": 711
+      },
+      "dist/licenses.txt": {
+        "bytes": 16690,
+        "gzip": 1369
+      },
+      "dist/still.webp": {
+        "bytes": 72594,
+        "gzip": 72594
+      }
+    }
+  }
+}

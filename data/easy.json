@@ -1,0 +1,46 @@
+{
+  "Avenoxai-2135303038168686971": {
+    "how": "Download index-en.html (27 MB) and open it in Chrome.",
+    "link": "https://github.com/avenoxai/tebesir/blob/main/README.md"
+  },
+  "prasenx-2127035541594296533": {
+    "how": "Download the repo and open index.html in Chrome or Edge. It needs WebGPU and a real graphics card.",
+    "link": "https://github.com/StarKnightt/golden-line/blob/master/README.md"
+  },
+  "gokayfem-2131840435026821544": {
+    "how": "Download the repo and open film/studio.html for seven live studies. Rendering the full film needs an Apple silicon Mac.",
+    "link": "https://github.com/gokayfem/reverse-engineering-life/blob/main/README.md"
+  },
+  "Jimosax-2127275816841310270": {
+    "how": "With Node.js, give your agent the skill: npx skills add JamesDimachkie/make-the-film. It also needs FFmpeg.",
+    "link": "https://github.com/JamesDimachkie/make-the-film/blob/main/README.md"
+  },
+  "LexnLin-2127079135919100258": {
+    "how": "With Node.js, run npx skills add Leonxlnx/cinetic --skill cinetic-studio. It also needs Python and FFmpeg.",
+    "link": "https://github.com/Leonxlnx/cinetic/blob/main/README.md"
+  },
+  "LexnLin-2135779173344194869": {
+    "how": "Download KOMOREBI.html from the latest release and double-click it.",
+    "link": "https://github.com/Leonxlnx/komorebi/blob/main/README.md"
+  },
+  "NawafAi_-2131899404621922799": {
+    "how": "Download Grand-Conservatory.html and open it in your browser.",
+    "link": "https://github.com/n201n/bustan-al-naseem/blob/main/README.md"
+  },
+  "jgrebski-2127524438006530380": {
+    "how": "Get the repo, run python3 -m http.server 8000 in it and open 127.0.0.1:8000.",
+    "link": "https://github.com/directed-games/directed-ocean/blob/main/README.md"
+  },
+  "eminimnim-2132952592451829777": {
+    "how": "Play it in a recent desktop Chrome with WebGPU. The first visit downloads about 305 MB.",
+    "link": "https://github.com/nim442/cdmx-eagle/blob/main/README.md"
+  },
+  "xikhar-2129317488941048166": {
+    "how": "With Node.js, give your agent the skill: npx skills add xikhar/papercraft. Its test pictures need Python.",
+    "link": "https://github.com/xikhar/papercraft/blob/main/README.md"
+  },
+  "xikhar-2130402094209499223": {
+    "how": "Open the live page, look around a sample scene and move the light. Nothing to install.",
+    "link": "https://github.com/xikhar/playbanana3/blob/main/README.md"
+  }
+}

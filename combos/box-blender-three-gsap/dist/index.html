@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Takeaway noodle box</title>
+<link rel="icon" href="data:,">
+<style>
+  html, body { margin: 0; height: 100%; overflow: hidden; background: #3A1440; }
+  #stage { position: fixed; inset: 0; width: 100%; height: 100%; padding: 0; border: 0; background: none; cursor: pointer; touch-action: manipulation; font: 700 16px/1 ui-rounded, "SF Pro Rounded", system-ui, sans-serif; -webkit-tap-highlight-color: transparent; }
+  canvas, #still { display: block; width: 100%; height: 100%; }
+  #still { position: fixed; inset: 0; object-fit: contain; }
+  [hidden] { display: none !important; }
+  #hint { position: absolute; left: 50%; bottom: 2.5%; translate: -50% 0; padding: 12px 20px; border-radius: 99px; background: #FFF6E0; color: #2B1230; box-shadow: 0 5px 0 #B9862B; white-space: nowrap; transition: translate .12s, box-shadow .12s; }
+  #stage:active #hint { translate: -50% 4px; box-shadow: 0 1px 0 #B9862B; }
+  #stage:focus { outline: none; }
+  #stage:focus-visible #hint { outline: 4px solid #FFC22E; outline-offset: 4px; }
+</style>
+<button id="stage" type="button" aria-pressed="false" aria-label="Open the noodle box"><canvas></canvas><span id="hint" aria-hidden="true">Open the box</span></button>
+<img id="still" src="./still.webp" alt="An open takeaway noodle box with chopsticks lifting noodles" hidden>
+<script type="module" src="./app.js"></script>

@@ -1,0 +1,7 @@
+node_modules/
+*.tmp
+site/dist/
+site/shop/light.png
+site/shop/look-*.png
+data/inbox.json
+data/recipe-rejects.json

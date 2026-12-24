@@ -1,0 +1,13 @@
+{
+  "name": "Paper boat diorama",
+  "reference": "site/shop/shop.webp",
+  "made_by": "Claude Sonnet 5.6",
+  "date": "2026-12-24",
+  "minutes": 167,
+  "render_minutes": 47.2,
+  "lines": 1031,
+  "rounds": 5,
+  "score": 6,
+  "scores": [6, 4, 6, 6, 6],
+  "took": "21:21 on 2026-12-24 to 00:08 EET on 2026-12-25; round five came after a break; the heavy-job lock was shared; each score came from a fresh agent given only the reference, one still and the one question."
+}

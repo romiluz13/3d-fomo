@@ -1,0 +1,26 @@
+{
+ "nbHits": 3,
+ "hits": [
+  {
+   "objectID": "51022771",
+   "title": "Walkable Library of Alexandria (48 BC) in 154 KB of Procedural Three.js",
+   "url": "https://sunfield.dev/alexandria",
+   "points": 59,
+   "created_at": "2026-12-23T13:25:58Z"
+  },
+  {
+   "objectID": "50868786",
+   "title": "Show HN: Lightweight glTF Exports of Microsoft's Rocketbox Avatars for Three.js",
+   "url": "https://github.com/ch-bas/rocketbox-threejs",
+   "points": 53,
+   "created_at": "2026-12-12T19:38:48Z"
+  },
+  {
+   "objectID": "50867949",
+   "title": "Three.js demo made with GPT 6.3 featuring Global Illumination in WebGL",
+   "url": "https://afterlight-piscine-des-ormes.openai.chatgpt.site/",
+   "points": 11,
+   "created_at": "2026-12-12T18:19:01Z"
+  }
+ ]
+}

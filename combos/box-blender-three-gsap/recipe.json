@@ -1,0 +1,51 @@
+{
+  "name": "Blender model, Three.js, GSAP",
+  "stack": [
+    "blender",
+    "three",
+    "gsap",
+    "esbuild"
+  ],
+  "prompt": "Model a takeaway noodle box on a tiled counter with a headless Blender Python script: trapezoid box with four hinged flaps as separate nodes, wire handle, noodle strands, chopsticks. Bake the counter's diffuse light with Cycles into a lightmap and ambient occlusion into vertex colours, export GLB and pack it with gltfpack. Show it with Three.js 0.188: warm environment from emissive panels, lightmap on the counter. A paused GSAP timeline opens the handle, then flaps, raises steam, and the chopsticks dip and lift noodles; reverse it to close. Click or Enter toggles; honour reduced motion, pause when hidden, show a still if WebGL fails, no network. Night-market toy look: tomato red, cream, teal tile, plum. Screenshot closed, mid-opening and open, and fix what looks dull or clips.",
+  "commands": [
+    "npm install",
+    "npm run model",
+    "npm run build",
+    "node still.mjs box-blender-three-gsap",
+    "node check.mjs box-blender-three-gsap"
+  ],
+  "date": "2026-12-24",
+  "machine": "Apple M3 Pro",
+  "minutes": 18,
+  "good_at": "Exact shapes and toppings with soft baked counter light, and the timeline plays the same way every time.",
+  "bad_at": "You need Blender, every new shape means building the model again, and only the counter has baked light, so the box is lit more flatly than the counter.",
+  "sizes": {
+    "total_gzip": 733844,
+    "files": {
+      "dist/app.js": {
+        "bytes": 753000,
+        "gzip": 201876
+      },
+      "dist/box.glb": {
+        "bytes": 493648,
+        "gzip": 493648
+      },
+      "dist/index.html": {
+        "bytes": 1486,
+        "gzip": 801
+      },
+      "dist/licenses.txt": {
+        "bytes": 1228,
+        "gzip": 759
+      },
+      "dist/light.webp": {
+        "bytes": 36760,
+        "gzip": 36760
+      },
+      "dist/still.webp": {
+        "bytes": 74320,
+        "gzip": 74320
+      }
+    }
+  }
+}
