@@ -54,7 +54,9 @@ await visit(4313, async (browser, home) => {
   await page.goto(home);
   await page.waitForSelector('html.ready .street.lit', { timeout: 60000 });
   await page.addStyleTag({ content: '.hold { display: none !important } html { scroll-behavior: auto !important; scrollbar-width: none }' });
-  await new Promise((ok) => setTimeout(ok, 1200));
+  // The page's own opening goes from paint to clay and back. A press on clay before its end changes nothing.
+  for (const look of ['clay', 'paint']) await page.waitForSelector(`[name=wear][value=${look}]:checked`, { timeout: 20000 });
+  await new Promise((ok) => setTimeout(ok, 1500));
 
   await page.evaluate(() => document.querySelector('[name=wear][value=clay]').click());
   await new Promise((ok) => setTimeout(ok, 1500));
@@ -80,6 +82,7 @@ await visit(4313, async (browser, home) => {
   const wanted = sample ? new Set(Array.from({ length: 24 }, (_, i) => Math.round(((i + 0.5) * count) / 24))) : null;
   if (sample) mkdirSync(out, { recursive: true });
 
+  if (!(await page.$('[name=wear][value=clay]:checked'))) throw new Error('The film would not open on clay');
   await page.evaluate(() => window.__take());
   // It opens on bare clay and the paint pours on. At the donut only the wires are left, for a moment.
   const donut = plan.slice(0, 6).reduce((s, [d]) => s + d, 0);
