@@ -1,4 +1,6 @@
-const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]);
+import { homeOf } from '../lib/guide.mjs';
+
+export const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]);
 const web = (u) => (/^https?:\/\//.test(u || '') ? esc(u) : '');
 const link = (u, text) => (web(u) ? `<a href="${web(u)}" rel="noopener">${esc(text)}</a>` : esc(text));
 export const size = (bytes) => (bytes >= 1e6 ? `${(bytes / 1e6).toFixed(1)} MB` : `${Math.round(bytes / 1e3)} kB`);
@@ -121,10 +123,17 @@ export function boards(wall) {
   return { top: topTools(wall), labels: [['Recipe shared', count('shared')], ['Says it is', count('claimed')], ['Tools only', count('tools')], ...(mystery ? [['Mystery', mystery]] : []), ['Total', wall.length]].map(([a, b]) => [a, String(b)]) };
 }
 
-export function page({ wall, tools, combos, shop, brief, skill, repo, site, film, freeParts, news }) {
+export const example = `<div class="slip"><p>You ask</p>
+<h3>A landing page for my coffee shop, with a 3D cup.</h3>
+<p>Your agent offers</p>
+<dl><div><dt>Blender, baked light, Three.js</dt><dd>Looks the richest. Needs Blender installed.</dd></div>
+<div><dt>React Three Fiber</dt><dd>Only code, and the easiest to change later.</dd></div>
+<div><dt>A short looping film</dt><dd>Works on any phone, but can’t be turned.</dd></div></dl>
+<p><b>Which one should I build?</b></p></div>`;
+
+export function page({ wall, tools, combos, shop, brief, ask, repo, site, film, freeParts, news }) {
   const issue = web(repo) ? `<a href="${web(repo)}/issues">Open an issue</a>` : 'Open an issue';
-  if (site && !web(site)) throw new Error(`SITE_URL must start with https://, not ${site}`);
-  const home = site ? new URL(site).href.replace(/\/?$/, '/') : '';
+  const home = site ? homeOf(site) : '';
   const count = (l) => wall.filter((e) => e.label === l).length;
   const orders = [...wall].sort((a, b) => !!b.ran - !!a.ran || RANK[a.label] - RANK[b.label] || !!b.recipe?.opened - !!a.recipe?.opened || b.likes - a.likes);
   const ran = wall.filter((e) => e.ran).length;
@@ -155,6 +164,7 @@ export function page({ wall, tools, combos, shop, brief, skill, repo, site, film
 </head>
 <body>
 <a class="skip" href="#wall">Skip to the wall of orders</a>
+<nav class="sides" aria-label="Who this is for"><a href="./" aria-current="page">People</a><a href="agents/">Agents</a></nav>
 <main>
 <section class="street" aria-label="The shop">
 <div class="stage"><picture><source media="(max-width: 860px) and (min-height: 501px), (max-width: 860px) and (orientation: portrait)" srcset="shop-tall.webp"><img src="shop.webp" alt="A small night-market takeaway with a striped awning, a giant pink donut on the roof and a waving lucky cat on the counter" fetchpriority="high"></picture><canvas role="img" aria-label="The shop in 3D: a small night-market takeaway with a striped awning, a giant pink donut on the roof and a waving lucky cat"></canvas><div class="knobs" hidden><div class="kinds" role="radiogroup" aria-labelledby="wear"><b id="wear">Not a video. See it in</b>${[['paint', 'Paint'], ['clay', 'Clay'], ['wires', 'Wires']].map(([k, name], i) => `<label><input type="radio" name="wear" value="${k}"${i ? '' : ' checked'}><span>${name}</span></label>`).join('')}</div><button class="hold" aria-pressed="false">Pause motion</button></div><p class="enter" aria-hidden="true">Scroll to walk in</p></div>
@@ -215,15 +225,9 @@ ${orders.map((e) => ticket(e, freeParts)).join('\n')}
 
 <section class="agent">
 <div><h2>Let your agent take the order</h2>
-<p class="lead">The 3D-FOMO skill teaches your coding agent to offer two or three really different combos for what you want, say what each needs, and wait for your yes before it cooks.</p>
-<div class="row"><button class="button" data-copy="${esc(skill)}">Copy the skill</button><span>Save it as <code>skills/3d-fomo/SKILL.md</code></span></div></div>
-<div class="slip"><p>You ask</p>
-<h3>A landing page for my coffee shop, with a 3D cup.</h3>
-<p>Your agent offers</p>
-<dl><div><dt>Blender, baked light, Three.js</dt><dd>Looks the richest. Needs Blender installed.</dd></div>
-<div><dt>React Three Fiber</dt><dd>Only code, and the easiest to change later.</dd></div>
-<div><dt>A short looping film</dt><dd>Works on any phone, but can’t be turned.</dd></div></dl>
-<p><b>Which one should I build?</b></p></div>
+<p class="lead">Everything in this shop is also one guide for coding agents. It offers two or three really different ways to make what you want, says what each needs and costs, waits for your yes, then builds and checks it.</p>
+<div class="row"><button class="button" data-copy="${esc(ask)}">Copy the line for your agent</button><a href="agents/">See the page for agents</a></div></div>
+${example}
 </section>
 
 <section class="pantry">

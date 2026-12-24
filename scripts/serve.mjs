@@ -4,7 +4,7 @@ import { createServer } from 'node:http';
 import path from 'node:path';
 
 const root = path.resolve(import.meta.dirname, '../site/dist');
-const TYPES = { html: 'text/html; charset=utf-8', js: 'text/javascript', css: 'text/css', svg: 'image/svg+xml', webp: 'image/webp', woff2: 'font/woff2', glb: 'model/gltf-binary', mp4: 'video/mp4', json: 'application/json', png: 'image/png', txt: 'text/plain; charset=utf-8' };
+const TYPES = { html: 'text/html; charset=utf-8', js: 'text/javascript', css: 'text/css', svg: 'image/svg+xml', webp: 'image/webp', woff2: 'font/woff2', glb: 'model/gltf-binary', mp4: 'video/mp4', json: 'application/json', png: 'image/png', txt: 'text/plain; charset=utf-8', md: 'text/markdown; charset=utf-8' };
 const port = Number(process.env.PORT) || 4310;
 
 createServer((req, res) => {
@@ -19,7 +19,7 @@ createServer((req, res) => {
   const { size } = statSync(file);
   const type = TYPES[file.split('.').pop()] || 'application/octet-stream';
   // Like the host we publish on: it answers a request for a piece of a file with the whole file.
-  if (/\.(html|js|css|svg|json|txt)$/.test(file) && /\bgzip\b/.test(req.headers['accept-encoding'] || '')) {
+  if (/\.(html|js|css|svg|json|txt|md)$/.test(file) && /\bgzip\b/.test(req.headers['accept-encoding'] || '')) {
     const body = gzipSync(readFileSync(file));
     return res.writeHead(200, { 'content-type': type, 'content-encoding': 'gzip', 'content-length': body.length }).end(body);
   }

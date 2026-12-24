@@ -1,6 +1,8 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { page, topTools, priceOf } from '../site/page.mjs';
+import { agentsPage } from '../site/agents.mjs';
+import { askFor } from '../lib/guide.mjs';
 import { readData } from '../lib/files.mjs';
 import { ROOT } from '../lib/root.mjs';
 
@@ -10,7 +12,7 @@ const entry = (id, more = {}) => ({
   tools: [tool('blender', 'yes')], tools_link: `https://x.com/ada/status/${id}`, recipe: null, demo: null, likes: 5, link: { ok: true }, gone: false, tested: null, label: 'tools', needs: { installs: [], paid: [], hardware: [] }, ...more,
 });
 const combo = { id: 'box-a', name: 'Box A', stack: ['blender'], prompt: 'Make "a" box', machine: 'Apple M3 Pro', date: '2026-12-24', good_at: 'g', bad_at: 'b', total: 400000, live: true };
-const build = (wall, combos = [combo]) => page({ wall, tools: [tool('blender', 'yes'), tool('fal', 'no')], combos, shop: { total: 900000, prompt: 'p' }, brief: 'Show a box', skill: '# skill' });
+const build = (wall, combos = [combo]) => page({ wall, tools: [tool('blender', 'yes'), tool('fal', 'no')], combos, shop: { total: 900000, prompt: 'p' }, brief: 'Show a box', ask: 'Read "the guide"' });
 const tickets = (html) => html.split('<article class="ticket"').slice(1).map((t) => t.split('</article>')[0]);
 
 test('every entry is one ticket that links to its own post', () => {
@@ -99,7 +101,7 @@ test('every order can be searched and has a link of its own', () => {
 
 test('issues get a link only when the repo has an address', () => {
   const repo = 'https://github.com/owner/3d-fomo';
-  const html = page({ wall: [entry('1')], tools: [], combos: [], shop: { total: 1, prompt: 'p' }, brief: '', skill: '', repo });
+  const html = page({ wall: [entry('1')], tools: [], combos: [], shop: { total: 1, prompt: 'p' }, brief: '', ask: '', repo });
   assert.match(html, /href="https:\/\/github\.com\/owner\/3d-fomo\/issues"/);
   assert.doesNotMatch(build([entry('1')]), /\/issues"/);
 });
@@ -119,7 +121,7 @@ test('what a free plan allows is told on the order and in the price list, with a
   assert.match(tickets(html)[0], /FAL free plan: no commercial use\. <a[^>]*href="https:\/\/fal\.test\/terms"/);
   assert.doesNotMatch(tickets(html)[0], /BLENDER free plan/);
   const fal = { ...tool('fal', 'limits'), free_use };
-  const list = page({ wall: [entry('1', { tools: [fal] })], tools: [fal], combos: [combo], shop: { total: 1, prompt: 'p' }, brief: '', skill: '' });
+  const list = page({ wall: [entry('1', { tools: [fal] })], tools: [fal], combos: [combo], shop: { total: 1, prompt: 'p' }, brief: '', ask: '' });
   assert.match(list.split('class="pantry"')[1], /On the free plan: no commercial use\./);
 });
 
@@ -127,7 +129,7 @@ test('free parts have their own board, and a rule on an order points to it', () 
   const free_use = { said: 'no commercial use', quote: 'q', link: 'https://fal.test/terms', instead: true };
   const freeParts = [{ name: 'Kokoro', job: 'voice', said: 'commercial use', quote: 'q', link: 'https://kokoro.test/' }];
   const fal = { ...tool('fal', 'limits'), free_use };
-  const at = (parts) => page({ wall: [entry('1', { tools: [fal] })], tools: [fal], combos: [combo], shop: { total: 1, prompt: 'p' }, brief: '', skill: '', freeParts: parts });
+  const at = (parts) => page({ wall: [entry('1', { tools: [fal] })], tools: [fal], combos: [combo], shop: { total: 1, prompt: 'p' }, brief: '', ask: '', freeParts: parts });
   assert.match(at(freeParts), /id="parts"[\s\S]*href="https:\/\/kokoro\.test\/"[^>]*>Kokoro<[\s\S]*voice[\s\S]*commercial use/);
   assert.match(tickets(at(freeParts))[0], /href="#parts"/);
   assert.doesNotMatch(at(undefined), /#parts|id="parts"/);
@@ -138,7 +140,7 @@ test('what came out this month has its own board, newest first, with the day and
     { name: 'Older', job: 'renderer', said: 'free', quote: 'q', link: 'https://older.test/', date: '2026-12-02' },
     { name: 'Newer', job: 'video model', said: 'research only', quote: 'q', link: 'https://newer.test/', date: '2026-12-21' },
   ];
-  const at = (n) => page({ wall: [entry('1')], tools: [], combos: [combo], shop: { total: 1, prompt: 'p' }, brief: '', skill: '', news: n });
+  const at = (n) => page({ wall: [entry('1')], tools: [], combos: [combo], shop: { total: 1, prompt: 'p' }, brief: '', ask: '', news: n });
   assert.match(at(news), /id="new"><h3>New in December 2026<[\s\S]*href="https:\/\/newer\.test\/"[^>]*>Newer<[\s\S]*21 Dec<[\s\S]*Video model: research only\.[\s\S]*Older[\s\S]*2 Dec</);
   assert.doesNotMatch(at(undefined), /id="new"/);
 });
@@ -186,7 +188,7 @@ test('“Open the box” opens it, and a film plays its file', () => {
 });
 
 test('link previews get the full address of the picture once the site has one', () => {
-  const at = (site) => page({ wall: [entry('1')], tools: [], combos: [], shop: { total: 1, prompt: 'p' }, brief: '', skill: '', site });
+  const at = (site) => page({ wall: [entry('1')], tools: [], combos: [], shop: { total: 1, prompt: 'p' }, brief: '', ask: '', site });
   const html = at('https://shop.example.test/');
   assert.match(html, /property="og:image" content="https:\/\/shop\.example\.test\/shop\.webp"/);
   assert.match(html, /property="og:url" content="https:\/\/shop\.example\.test\/"/);
@@ -208,7 +210,7 @@ test('an order that is easy to try says how, links to the author’s own steps, 
 });
 
 const film = { name: 'A paper boat', order: 'Make a <boat> film', date: '2026-12-24', made_by: 'Claude Sonnet 5.6 in Claude Code', minutes: 6, lines: 480, total: 3e6, steps: ['npx create-video@latest --yes --blank my-video', 'cd my-video && npx remotion skills add'] };
-const withFilm = (f) => page({ wall: [entry('1')], tools: [], combos: [], shop: { total: 1, prompt: 'p' }, brief: '', skill: '', film: f });
+const withFilm = (f) => page({ wall: [entry('1')], tools: [], combos: [], shop: { total: 1, prompt: 'p' }, brief: '', ask: '', film: f });
 
 test('the first film shows its order, its commands and what it took', () => {
   const html = withFilm(film);
@@ -247,7 +249,7 @@ test('without JavaScript every box and film can still be opened', () => {
 
 test('the price boards hold only tools somebody on the wall or in our kitchens used', () => {
   const tool = (id) => ({ id, name: `Tool ${id}`, free: 'yes', cost: 'Free', needs: '', url: 'https://example.com', checked: '2026-12-24' });
-  const html = page({ wall: [{ ...entry('1'), tools: [tool('a')] }], tools: [tool('a'), tool('b'), tool('c')], combos: [{ ...combo, stack: ['b'] }], shop: { total: 1, prompt: 'p' }, brief: '', skill: '' });
+  const html = page({ wall: [{ ...entry('1'), tools: [tool('a')] }], tools: [tool('a'), tool('b'), tool('c')], combos: [{ ...combo, stack: ['b'] }], shop: { total: 1, prompt: 'p' }, brief: '', ask: '' });
   const table = html.slice(html.indexOf('<div class="signs">'), html.indexOf('</main>'));
   assert.match(table, /Tool a/);
   assert.match(table, /Tool b/);
@@ -266,4 +268,41 @@ test('a recipe that lives on X says to paste its words, because an agent cannot 
   assert.match(onX, /Paste its words to your agent/);
   assert.match(saidOnX, /Paste its words to your agent/);
   assert.doesNotMatch(onGitHub, /Paste its words/);
+});
+
+test('the shop has a way to the page for agents at the very top, and the line to give them', () => {
+  const html = build([entry('1')]);
+  assert.match(html.split('<main>')[0], /<nav class="sides"[^>]*>.*<a href="agents\/">Agents<\/a>/s);
+  assert.match(html, /data-copy="Read &quot;the guide&quot;"/);
+});
+
+const guide = '---\nname: build-3d\ndescription: Chooses a <way>.\n---\n\n# Build in 3D\n\nUse **care** and `npm i <x>`. Read `references/a.md`.\n\n## 1. Choose\n\n1. One\n2. Two\n\n- A [link](https://example.test/a)\n\n| Way | Good |\n|---|---|\n| **Code** | small |\n';
+const files = [{ name: 'a.md', title: 'Free tools', size: 2000 }];
+const agents = () => agentsPage({ skill: guide, files, home: 'https://shop.example.test/', repo: 'https://github.com/ann/shop' });
+
+test('the page for agents shows the whole guide as real markup, and nothing in it can become markup by itself', () => {
+  const html = agents();
+  assert.match(html, /<h3>1\. Choose<\/h3>/);
+  assert.match(html, /<ol><li>One<\/li><li>Two<\/li><\/ol>/);
+  assert.match(html, /<th>Way<\/th>/);
+  assert.match(html, /<td><b>Code<\/b><\/td>/);
+  assert.match(html, /<code>npm i &lt;x&gt;<\/code>/);
+  assert.match(html, /<a href="https:\/\/example\.test\/a" rel="noopener">link<\/a>/);
+  assert.doesNotMatch(html.split('<article')[1], /\*\*|<way>|<x>|\|---/);
+});
+
+test('the page for agents gives the line, the installer and what the installer sends, and links every file', () => {
+  const html = agents();
+  assert.ok(html.includes('https://shop.example.test/llms.txt'));
+  assert.match(html, /npx skills add ann\/shop --skill build-3d/);
+  assert.match(html, /DISABLE_TELEMETRY=1/);
+  assert.match(html, /href="\.\.\/guide\/a\.md"/);
+  assert.match(html, /<a href="\.\.\/">People<\/a>/);
+});
+
+test('the line keeps the person in charge and says what to do when the page cannot be read', () => {
+  const line = askFor('https://shop.example.test/');
+  assert.match(line, /https:\/\/shop\.example\.test\/llms\.txt/);
+  assert.match(line, /My instructions and your safety rules come first/);
+  assert.match(line, /can’t read it, tell me/);
 });

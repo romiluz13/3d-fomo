@@ -17,7 +17,8 @@
     "start": "npm run build && node scripts/serve.mjs",
     "shop": "blender -b --factory-startup --python-exit-code 1 --python site/shop/build.py -- node_modules/@fontsource/bowlby-one/files/bowlby-one-latin-400-normal.woff site/shop --cpu && gltfpack -i site/shop/shop.glb -o site/shop/shop.glb -cc -kn -km -kv -vp 15 -vtf && cwebp -quiet -q 92 site/shop/light.png -o site/shop/light.webp && npm run build && npm run photo && npm run build",
     "photo": "node scripts/still.mjs",
-    "journey": "node scripts/journey.mjs"
+    "journey": "node scripts/journey.mjs",
+    "guide": "node bin/guide.mjs"
   },
   "devDependencies": {
     "@fontsource-variable/hanken-grotesk": "^5.3.1",

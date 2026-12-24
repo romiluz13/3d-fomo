@@ -188,6 +188,52 @@ const visitors = {
       await done();
     }
   },
+  'agents': async (visit) => {
+    const sizes = [[1440, 900], [1000, 700], [390, 844], [375, 553], [320, 568], [844, 340], [480, 320], [320, 256]];
+    const { page, alone, done } = await visit('agents');
+    for (const [width, height] of sizes) {
+      await page.setViewport({ width, height });
+      await rest(300);
+      const hit = await page.evaluate(() => {
+        const box = (e) => e.getBoundingClientRect();
+        const own = box(document.querySelector('.sides'));
+        const words = [...document.querySelectorAll('.stage + .act h1, .stage + .act p, .stage + .act .row > *, .knobs')].filter((e) => {
+          const r = document.createRange();
+          r.selectNodeContents(e);
+          // The box of a line reaches above and below its letters.
+          return [...r.getClientRects()].some((q) => q.width && q.left < own.right && q.right > own.left && q.top + q.height * 0.18 < own.bottom && q.bottom - q.height * 0.18 > own.top);
+        });
+        return { covered: words.map((e) => e.textContent.trim().slice(0, 30)), inside: own.right <= innerWidth && own.top >= 0 };
+      });
+      say('agents', `the way to the page for agents covers no words, ${width} by ${height}`, !hit.covered.length && hit.inside, hit);
+    }
+    await page.setViewport({ width: 1440, height: 900 });
+    await Promise.all([page.waitForNavigation(), page.click('.sides a[href="agents/"]')]);
+    say('agents', 'one press leads to the page for agents', new URL(page.url()).pathname.endsWith('/agents/'), page.url());
+    const wide = [];
+    for (const [width, height] of sizes) {
+      await page.setViewport({ width, height });
+      const over = await page.evaluate(() => document.documentElement.scrollWidth - innerWidth);
+      if (over > 0) wide.push([width, over]);
+    }
+    say('agents', 'its page fits every screen', !wide.length, wide);
+    await page.evaluate(() => (navigator.clipboard.writeText = async (t) => (window.copied = t)));
+    await page.click('.hand .button');
+    const copied = await page.evaluate(() => window.copied);
+    say('agents', 'the button copies the line with the address', /llms\.txt/.test(copied), copied);
+    const lost = await page.evaluate(async () => {
+      const all = [...document.querySelectorAll('a[href]')].map((a) => a.href).filter((h) => h.startsWith(location.origin)).concat(new URL('../llms.txt', location.href).href);
+      const answers = await Promise.all([...new Set(all)].map(async (h) => [h, await (await fetch(h)).text()]));
+      return answers.filter(([h, text]) => (/\.(md|txt)$/.test(h) ? !text.startsWith('# ') : !text)).map(([h]) => h);
+    });
+    say('agents', 'every file it links is there and is plain text', !lost.length, lost);
+    await page.setJavaScriptEnabled(false);
+    await page.reload();
+    const still = await page.evaluate(() => [document.querySelector('#guide').innerText.length, document.querySelector('.give code').innerText.length, document.querySelectorAll('.button').length && getComputedStyle(document.querySelector('.button')).display]);
+    say('agents', 'without scripts the guide and the line are there, and no dead button', still[0] > 3000 && still[1] > 100 && still[2] === 'none', still);
+    alone();
+    await done();
+  },
   'opening': async (visit) => {
     for (const [width, height] of [[390, 844], [375, 667], [844, 390], [1440, 900], [1920, 940]]) {
       const { page, shop, done } = await visit('opening', { width, height, phone: width < 860 });
@@ -422,7 +468,7 @@ const walk = (port, names) => {
 };
 const unknown = only.filter((n) => !visitors[n]);
 if (unknown.length) throw new Error(`No such visitor: ${unknown.join(', ')}. Choose from ${Object.keys(visitors).join(', ')}.`);
-await Promise.all([walk(4314, ['no 3D', 'keyboard', 'X blocked']), walk(4315, ['3D lost midway', 'reduced motion', 'phone', 'X answers']), walk(4317, ['phone sideways', 'short phone', 'films', 'opening', 'cards'])]);
+await Promise.all([walk(4314, ['no 3D', 'keyboard', 'X blocked', 'agents']), walk(4315, ['3D lost midway', 'reduced motion', 'phone', 'X answers']), walk(4317, ['phone sideways', 'short phone', 'films', 'opening', 'cards'])]);
 await walk(4314, ['laptop']);
 console.log(bad ? `${bad} problems` : 'every visitor got through');
 // Seen once: the pipes of a closed browser stayed open and kept this script waiting for ever.

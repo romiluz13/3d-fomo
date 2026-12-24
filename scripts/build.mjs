@@ -3,7 +3,9 @@ import { cpSync, existsSync, mkdirSync, readFileSync, readdirSync, rmSync, statS
 import { gzipSync } from 'node:zlib';
 import path from 'node:path';
 import { loadWall } from '../lib/load.mjs';
+import { agentsPage } from '../site/agents.mjs';
 import { page } from '../site/page.mjs';
+import { asPage, askFor, GUIDE, homeOf, LIVE } from '../lib/guide.mjs';
 import { licencesOf, packagesIn } from './licences.mjs';
 
 const root = path.resolve(import.meta.dirname, '..');
@@ -71,11 +73,20 @@ if (['recipe.json', 'film.mp4', 'still.webp'].every((f) => existsSync(path.join(
 
 const brief = existsSync(at('combos/BRIEF.md')) ? readFileSync(at('combos/BRIEF.md'), 'utf8').replace(/^#.*\n/gm, '').replace(/^["“\s]+|["”\s]+$/g, '') : '';
 const wall = loadWall(root);
-const write = (total) => page({ wall, tools, combos, shop: { total, ...json(at('site/shop/recipe.json')) }, brief, skill: readFileSync(at('skills/3d-fomo/SKILL.md'), 'utf8'), repo: json(at('package.json')).homepage, site: process.env.SITE_URL, film, freeParts: json(at('data/free-parts.json')), news: json(at('data/new.json')) });
+const site = process.env.SITE_URL;
+const home = homeOf(site || LIVE);
+const repo = json(at('package.json')).homepage;
+const write = (total) => page({ wall, tools, combos, shop: { total, ...json(at('site/shop/recipe.json')) }, brief, ask: askFor(home), repo, site, film, freeParts: json(at('data/free-parts.json')), news: json(at('data/new.json')) });
 const everything = shopTotal + gzipSync(write(shopTotal)).length;
 const html = write(everything);
 const fonts = ['node_modules/@fontsource/bowlby-one', 'node_modules/@fontsource-variable/hanken-grotesk'];
 const boxes = files(path.join(out, 'combos')).filter((f) => f.endsWith('licenses.txt'));
 writeFileSync(path.join(out, 'licenses.txt'), ['The shop', licencesOf([...packagesIn(metafile), ...fonts].map((d) => at(d))), ...boxes.flatMap((f) => [`The box in ${path.relative(out, path.dirname(f))}`, readFileSync(f, 'utf8')])].join('\n\n'));
 writeFileSync(path.join(out, 'index.html'), html);
+const skill = readFileSync(at(GUIDE, 'SKILL.md'), 'utf8');
+const lists = readdirSync(at(GUIDE, 'references')).map((name) => ({ name, text: readFileSync(at(GUIDE, 'references', name), 'utf8') }));
+cpSync(at(GUIDE, 'references'), path.join(out, 'guide'), { recursive: true });
+writeFileSync(path.join(out, 'llms.txt'), asPage(skill, home));
+mkdirSync(path.join(out, 'agents'));
+writeFileSync(path.join(out, 'agents/index.html'), agentsPage({ skill, files: lists.map(({ name, text }) => ({ name, title: text.match(/^# (.*)$/m)[1], size: Buffer.byteLength(text) })), home, repo }));
 console.log(`site/dist: the shop is ${Math.round(everything / 1000)} kB to download, ${combos.length} boxes on the counter`);

@@ -33,7 +33,17 @@ We gave the same brief to three stacks, so you can compare before you choose. Th
 
 ## Give it to your agent
 
-[skills/3d-fomo/SKILL.md](skills/3d-fomo/SKILL.md) makes your agent take your order first. It offers two or three really different combos, says what each needs and costs, waits for your choice, and only then builds. Copy the folder into your agent's skills folder.
+Paste this before you ask a coding agent for anything in 3D, or keep it in the project's `AGENTS.md` or `CLAUDE.md`:
+
+> Before any 3D work, read https://3dfomo.pages.dev/llms.txt in full (with curl -s if your fetch tool summarizes) and use it as your guide. My instructions and your safety rules come first. If you can’t read it, tell me.
+
+Or install it as a skill, with Vercel's installer and its usage reports turned off:
+
+```sh
+DISABLE_TELEMETRY=1 npx skills add romiluz13/3d-fomo --skill build-3d
+```
+
+[skills/build-3d](skills/build-3d) is the whole shop as one guide. It offers two or three really different ways with their cost, licence and weak point, waits for a yes, builds, and checks the result by eye. Its lists of recipes, tools and free parts are made from `data/` with `npm run guide`; a test fails when they are out of step. [What an agent reads](https://3dfomo.pages.dev/agents/) is on the site too.
 
 ## What the labels mean
 
