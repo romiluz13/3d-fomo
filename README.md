@@ -26,12 +26,14 @@ The film reuses the first box's model, to show what changes when you render inst
 
 ## Then send it back with a picture
 
+The first film came from one order, and it looked flat. So we sent it back with [a picture of our own shop](combos/second-film/reference.webp) and asked for that light and that depth.
+
 | One order, 4 minutes | One more order and one picture, 167 minutes with a break and waiting |
 |---|---|
 | [![A flat paper boat on a paper sea](combos/first-film/still.webp)](combos/first-film) | [![The same boat with folds, a glowing sail and a lantern that lights the water](combos/second-film/still.webp)](combos/second-film) |
 | Made of code only, with Remotion. [The order, word for word](combos/first-film/order.txt) | Built and rendered in Blender by a Python script. [The order](combos/second-film/order.txt) |
 
-After every round a fresh agent scored one still of the second film against that picture. The last one gave it 6 out of 10. We print that too. `./render.sh` in its folder makes the film again.
+After every round a fresh agent scored one still of the second film against the picture of the shop. The last one gave it 6 out of 10. We print that too. `./render.sh` in its folder makes the film again.
 
 ## Use it
 
@@ -46,6 +48,8 @@ After every round a fresh agent scored one still of the second film against that
 ```sh
 DISABLE_TELEMETRY=1 npx skills add romiluz13/3d-fomo --skill build-3d
 ```
+
+In Windows PowerShell the same line is `$env:DISABLE_TELEMETRY=1; npx skills add romiluz13/3d-fomo --skill build-3d`.
 
 Then ask your agent for something, for example: *a landing page for my coffee shop with a 3D cup*. The guide tells it to offer two or three really different ways, with their cost, licence and weak point, and to wait for your yes.
 
@@ -81,13 +85,18 @@ The label is worked out from the evidence. Reading a recipe is not running it: o
 In your clone, after `npm install`:
 
 ```sh
-npm run add -- https://x.com/someone/status/123   # goes to data/inbox.json for a person to read
-npm run check                                     # checks every entry
-npm run refresh                                   # checks the posts; one that is gone twice in a row leaves the wall
-npm run guide                                     # makes the lists in the agent's guide again from data/
-npm run journey                                   # walks the built page by keyboard, on a phone, without 3D (needs Chrome)
-npm test                                          # the tests, with the counts in this file
+npm run add -- https://x.com/someone/status/123
 ```
+
+It goes to `data/inbox.json` for a person to read. The other commands:
+
+| Command | What it does |
+|---|---|
+| `npm run check` | checks every entry |
+| `npm run refresh` | checks the posts; one that is gone twice in a row leaves the wall |
+| `npm run guide` | makes the lists in the agent's guide again from `data/` |
+| `npm run journey` | walks the built page by keyboard, on a phone and without 3D (needs Chrome) |
+| `npm test` | runs the tests, with the counts in this file |
 
 [PUBLISH.md](PUBLISH.md) says how we release the site. To rebuild the shop itself you need [Blender](https://www.blender.org) 5.3, Chrome and `cwebp`, then `npm run shop`. The light bake takes about five minutes on the processor.
 
