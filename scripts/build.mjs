@@ -26,10 +26,11 @@ for (const f of ['shop.glb', 'light.webp']) {
 }
 if (existsSync(at('site/shop/shop.webp'))) cpSync(at('site/shop/shop.webp'), path.join(out, 'shop.webp'));
 else console.warn('site/shop/shop.webp is missing. Run: node scripts/still.mjs, then build again');
-if (existsSync(at('site/shop/share.jpg'))) cpSync(at('site/shop/share.jpg'), path.join(out, 'share.jpg'));
 cpSync(at('site/icon.svg'), path.join(out, 'icon.svg'));
 const { metafile } = await build({ metafile: true, absWorkingDir: root, entryPoints: [at('site/src/main.js'), at('site/src/style.css')], outdir: out, bundle: true, splitting: true, format: 'esm', minify: true, external: ['fonts/*'], legalComments: 'none', logLevel: 'warning' });
 const shopTotal = files(out).reduce((n, f) => n + sent(f), 0);
+// Copied after the total: no visitor downloads it.
+if (existsSync(at('site/shop/share.jpg'))) cpSync(at('site/shop/share.jpg'), path.join(out, 'share.jpg'));
 if (existsSync(at('site/shop/shop-tall.webp'))) cpSync(at('site/shop/shop-tall.webp'), path.join(out, 'shop-tall.webp'));
 if (existsSync(at('site/ran'))) cpSync(at('site/ran'), path.join(out, 'ran'), { recursive: true });
 
