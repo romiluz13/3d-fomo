@@ -11,6 +11,8 @@
     "npm install",
     "npm run model",
     "npm run build",
+    "cd ..",
+    "npm install",
     "node still.mjs box-blender-three-gsap",
     "node check.mjs box-blender-three-gsap"
   ],

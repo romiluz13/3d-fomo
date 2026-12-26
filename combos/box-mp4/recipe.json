@@ -7,6 +7,8 @@
   "machine": "Apple M3 Pro",
   "commands": [
     "node render.mjs",
+    "cd ..",
+    "npm install",
     "node check.mjs box-mp4"
   ],
   "date": "2026-12-24",

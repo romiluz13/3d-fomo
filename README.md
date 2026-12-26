@@ -22,7 +22,7 @@ A list of tools doesn't tell you which one to pick. So we gave one brief, a take
 | [Blender, Three.js, GSAP](combos/box-blender-three-gsap) | [React Three Fiber, Drei](combos/box-r3f-drei) | [Blender to MP4](combos/box-mp4) |
 | Exact shapes, soft light baked on the counter. Needs Blender. | A new colour or size is one line. Shapes stay simpler. | Any phone plays it. Nobody can turn it or touch it. |
 
-The film reuses the first box's model, to show what changes when you render instead. Each folder has the prompt, the source and the commands.
+The film reuses the first box's model, to show what changes when you render instead. Each folder has the source, and a `recipe.json` with the prompt and the commands.
 
 ## Then send it back with a picture
 
@@ -78,7 +78,7 @@ Partly. With a person there to answer, agents with the guide offered a choice an
 | Tools only | the author named the tools, not how they used them |
 | Mystery | the author said neither, and we don't guess (none today) |
 
-The label is worked out from the evidence. Reading a recipe is not running it: only "Tested by us" means we ran it. Posts are linked, never copied.
+The label is worked out from the evidence. Reading a recipe is not running it: only "Tested by us" means we ran it. Posts are linked, not copied: the wall quotes an author for fewer than 25 words at a time.
 
 ## Add a post
 
@@ -93,9 +93,9 @@ It goes to `data/inbox.json` for a person to read. The other commands:
 | Command | What it does |
 |---|---|
 | `npm run check` | checks every entry |
-| `npm run refresh` | checks the posts; one that is gone twice in a row leaves the wall |
+| `npm run refresh` | checks the posts (one gone twice in a row leaves the wall), reads tool versions and stars again, and puts new Hacker News stories in the inbox |
 | `npm run guide` | makes the lists in the agent's guide again from `data/` |
-| `npm run journey` | walks the built page by keyboard, on a phone and without 3D (needs Chrome) |
+| `npm run journey` | walks the built page by keyboard, on a phone and without 3D (run `npm run build` first; needs Chrome) |
 | `npm test` | runs the tests, with the counts in this file |
 
 [PUBLISH.md](PUBLISH.md) says how we release the site. To rebuild the shop itself you need [Blender](https://www.blender.org) 5.3, Chrome and `cwebp`, then `npm run shop`. The light bake takes about five minutes on the processor.

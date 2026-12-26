@@ -11,6 +11,8 @@
   "commands": [
     "npm install",
     "npm run build",
+    "cd ..",
+    "npm install",
     "node still.mjs box-r3f-drei",
     "node check.mjs box-r3f-drei"
   ],
