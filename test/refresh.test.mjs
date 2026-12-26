@@ -1,9 +1,9 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { mkdtempSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
-import { tmpdir } from 'node:os';
+import { mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import path from 'node:path';
 import { refresh } from '../lib/refresh.mjs';
+import { tempDir } from './tmp.mjs';
 
 const fixture = (name) => readFileSync(path.join(import.meta.dirname, 'fixtures', name), 'utf8');
 const day1 = new Date('2026-12-24T12:00:00Z');
@@ -13,7 +13,7 @@ const entry = (n, change = {}) => ({
   link: { ok: null, checked: null, fails: 0 }, gone: false, tested: null, ...change,
 });
 const site = (entries, tools = [], inbox) => {
-  const root = mkdtempSync(path.join(tmpdir(), 'fomo-'));
+  const root = tempDir();
   mkdirSync(path.join(root, 'data'));
   writeFileSync(path.join(root, 'data/entries.json'), JSON.stringify(entries));
   writeFileSync(path.join(root, 'data/tools.json'), JSON.stringify(tools));

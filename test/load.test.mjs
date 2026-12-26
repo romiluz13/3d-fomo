@@ -1,11 +1,11 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { mkdtempSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
-import { tmpdir } from 'node:os';
+import { mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import path from 'node:path';
 import { loadWall } from '../lib/load.mjs';
 import { boards } from '../site/page.mjs';
 import { ROOT } from '../lib/root.mjs';
+import { tempDir } from './tmp.mjs';
 
 const tools = [
   { id: 'blender', name: 'Blender', kind: 'engine', free: 'yes', cost: 'Free.', install: null, needs: 'macOS 13 or later' },
@@ -17,7 +17,7 @@ const entry = {
   likes: 1, seen_at: '2026-12-24', link: { ok: null, checked: null, fails: 0 }, gone: false, tested: null,
 };
 const wall = (entries) => {
-  const root = mkdtempSync(path.join(tmpdir(), 'fomo-'));
+  const root = tempDir();
   mkdirSync(path.join(root, 'data'));
   writeFileSync(path.join(root, 'data/entries.json'), JSON.stringify(entries));
   writeFileSync(path.join(root, 'data/tools.json'), JSON.stringify(tools));

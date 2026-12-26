@@ -1,9 +1,9 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { mkdtempSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
-import { tmpdir } from 'node:os';
+import { mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import path from 'node:path';
 import { convert, importFile } from '../lib/import.mjs';
+import { tempDir } from './tmp.mjs';
 
 const tools = ['gpt-astra', 'blender', 'mcp-for-blender', 'three'].map((id) => ({ id, name: id, kind: 'library', free: 'yes' }));
 const row = {
@@ -74,7 +74,7 @@ test('the same post twice is one entry', () => {
 });
 
 test('importFile writes the wall data and keeps the hand rejections', () => {
-  const root = mkdtempSync(path.join(tmpdir(), 'fomo-'));
+  const root = tempDir();
   mkdirSync(path.join(root, 'data'));
   writeFileSync(path.join(root, 'data/tools.json'), JSON.stringify(tools));
   writeFileSync(path.join(root, 'data/recipe-rejects.json'), JSON.stringify({ 'ann-11': 'only names tools' }));

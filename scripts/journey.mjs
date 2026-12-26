@@ -468,7 +468,10 @@ const walk = (port, names) => {
 };
 const unknown = only.filter((n) => !visitors[n]);
 if (unknown.length) throw new Error(`No such visitor: ${unknown.join(', ')}. Choose from ${Object.keys(visitors).join(', ')}.`);
-await Promise.all([walk(4314, ['no 3D', 'keyboard', 'X blocked', 'agents']), walk(4315, ['3D lost midway', 'reduced motion', 'phone', 'X answers']), walk(4317, ['phone sideways', 'short phone', 'films', 'opening', 'cards'])]);
+// All three are waited for: stopping at the first failure would leave the other browsers running.
+const walks = await Promise.allSettled([walk(4314, ['no 3D', 'keyboard', 'X blocked', 'agents']), walk(4315, ['3D lost midway', 'reduced motion', 'phone', 'X answers']), walk(4317, ['phone sideways', 'short phone', 'films', 'opening', 'cards'])]);
+const failed = walks.find((w) => w.status === 'rejected');
+if (failed) throw failed.reason;
 await walk(4314, ['laptop']);
 console.log(bad ? `${bad} problems` : 'every visitor got through');
 // Seen once: the pipes of a closed browser stayed open and kept this script waiting for ever.

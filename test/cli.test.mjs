@@ -1,9 +1,9 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { spawnSync } from 'node:child_process';
-import { mkdtempSync, mkdirSync, writeFileSync } from 'node:fs';
-import { tmpdir } from 'node:os';
+import { mkdirSync, writeFileSync } from 'node:fs';
 import path from 'node:path';
+import { tempDir } from './tmp.mjs';
 
 const entry = {
   id: 'ann-1', url: 'https://x.com/ann/status/1', author: 'ann', date: '2026-12-01', title: 'A scene',
@@ -11,7 +11,7 @@ const entry = {
   likes: 1, seen_at: '2026-12-24', link: { ok: null, checked: null, fails: 0 }, gone: false, tested: null,
 };
 const site = (entries) => {
-  const root = mkdtempSync(path.join(tmpdir(), 'fomo-'));
+  const root = tempDir();
   mkdirSync(path.join(root, 'data'));
   writeFileSync(path.join(root, 'data/entries.json'), JSON.stringify(entries));
   writeFileSync(path.join(root, 'data/tools.json'), '[]');

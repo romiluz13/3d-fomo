@@ -1,15 +1,15 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { mkdtempSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
-import { tmpdir } from 'node:os';
+import { mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import path from 'node:path';
 import { addPost } from '../lib/add.mjs';
+import { tempDir } from './tmp.mjs';
 
 const oembed = readFileSync(path.join(import.meta.dirname, 'fixtures/oembed.json'), 'utf8');
 const url = 'https://x.com/sharifshameem/status/2131470229683548483';
 const now = new Date('2026-12-24T12:00:00Z');
 const site = (entries = []) => {
-  const root = mkdtempSync(path.join(tmpdir(), 'fomo-'));
+  const root = tempDir();
   mkdirSync(path.join(root, 'data'));
   writeFileSync(path.join(root, 'data/entries.json'), JSON.stringify(entries));
   return root;

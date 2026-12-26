@@ -1,11 +1,11 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { mkdtempSync, mkdirSync } from 'node:fs';
-import { tmpdir } from 'node:os';
+import { mkdirSync } from 'node:fs';
 import path from 'node:path';
 import { validate } from '../lib/validate.mjs';
+import { tempDir } from './tmp.mjs';
 
-const root = mkdtempSync(path.join(tmpdir(), 'fomo-'));
+const root = tempDir();
 mkdirSync(path.join(root, 'combos', 'real'), { recursive: true });
 
 const tools = [{ id: 'blender', name: 'Blender', kind: 'engine', free: 'yes' }];
