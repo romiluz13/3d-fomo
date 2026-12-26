@@ -19,5 +19,15 @@ await visit(4311, async (browser, home) => {
     writeFileSync('site/shop/photo.json', `${JSON.stringify(boards)}\n`);
     await page.close();
   }
-  console.log('site/shop/shop.webp and shop-tall.webp are photos of the live shop');
+  // Link previews, LinkedIn's among them, want a JPEG of this shape.
+  const card = await browser.newPage();
+  await card.setViewport({ width: 1200, height: 630 });
+  await card.emulateMediaFeatures([{ name: 'prefers-reduced-motion', value: 'reduce' }]);
+  await card.goto(home);
+  await card.waitForSelector('.street.lit', { timeout: 30000 });
+  await card.addStyleTag({ content: '.act.card, .row, .note, .sides, .knobs, .skip, .enter { visibility: hidden !important }' });
+  await new Promise((ok) => setTimeout(ok, 1000));
+  await card.screenshot({ path: 'site/shop/share.jpg', type: 'jpeg', quality: 88 });
+  await card.close();
+  console.log('site/shop/shop.webp, shop-tall.webp and share.jpg are photos of the live shop');
 }).finally(() => rmSync('site/shop/still.png', { force: true }));

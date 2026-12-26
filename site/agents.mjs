@@ -68,7 +68,9 @@ export function agentsPage({ tested, skill, files, home, repo }) {
 <meta name="description" content="A guide for coding agents that build 3D websites, games and films: two or three ways with cost and licence, a yes before building, known traps, and a check at the end.">
 <meta property="og:title" content="3D-FOMO for agents">
 <meta property="og:description" content="One line for your agent before it builds anything in 3D.">
-<meta property="og:image" content="${home}shop.webp">
+<meta property="og:image" content="${home}share.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
 <meta property="og:url" content="${home}agents/">
 <link rel="canonical" href="${home}agents/">
 <link rel="alternate" type="text/plain" href="../llms.txt" title="The guide as plain text">

@@ -192,11 +192,12 @@ test('“Open the box” opens it, and a film plays its file', () => {
 test('link previews get the full address of the picture once the site has one', () => {
   const at = (site) => page({ wall: [entry('1')], tools: [], combos: [], shop: { total: 1, prompt: 'p' }, brief: '', ask: '', site });
   const html = at('https://shop.example.test/');
-  assert.match(html, /property="og:image" content="https:\/\/shop\.example\.test\/shop\.webp"/);
+  assert.match(html, /property="og:image" content="https:\/\/shop\.example\.test\/share\.jpg"/);
+  assert.match(html, /property="og:image:width" content="1200">\s*<meta property="og:image:height" content="630"/);
   assert.match(html, /property="og:url" content="https:\/\/shop\.example\.test\/"/);
   assert.match(html, /rel="canonical" href="https:\/\/shop\.example\.test\/"/);
   assert.doesNotMatch(at(undefined), /og:url|canonical/);
-  assert.match(at('https://ann.example.test/3d-fomo'), /property="og:image" content="https:\/\/ann\.example\.test\/3d-fomo\/shop\.webp"/);
+  assert.match(at('https://ann.example.test/3d-fomo'), /property="og:image" content="https:\/\/ann\.example\.test\/3d-fomo\/share\.jpg"/);
   assert.throws(() => at('name.pages.dev'), /SITE_URL/);
 });
 

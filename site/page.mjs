@@ -154,7 +154,9 @@ export function page({ wall, tools, combos, shop, brief, ask, repo, site, film, 
 <meta name="description" content="${wall.length} posts of 3D and films made with code, with the tools each author named, what we found those tools cost, and the recipe when they shared one.">
 <meta property="og:title" content="3D-FOMO">
 <meta property="og:description" content="See the 3D thing. Get the combo behind it.">
-<meta property="og:image" content="${home}shop.webp">${home ? `\n<meta property="og:url" content="${home}">\n<link rel="canonical" href="${home}">` : ''}
+<meta property="og:image" content="${home}share.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">${home ? `\n<meta property="og:url" content="${home}">\n<link rel="canonical" href="${home}">` : ''}
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#230b2b">
 <link rel="icon" href="icon.svg">
