@@ -64,6 +64,17 @@ test('the page at /llms.txt is the same guide, with full addresses and without t
   assert.equal(words(text), words(skill));
 });
 
+test('for a live page with no recipe, the guide and llms.txt offer to measure it, and ask first', () => {
+  for (const [where, text] of Object.entries({ 'SKILL.md': skill, 'llms.txt': asPage(skill, LIVE) })) {
+    const line = text.split('\n').find((l) => l.includes('`npx unshade look ADDRESS`'));
+    assert.ok(line, where);
+    assert.match(line, /shared no recipe/, where);
+    assert.match(line, /live page that draws with WebGL or WebGPU/, where);
+    assert.match(line, /[Aa]sk before the download/, where);
+    assert.match(line, /measurements, not the author’s recipe/, where);
+  }
+});
+
 test('the README gives the same line as the site', () => {
   assert.ok(readFileSync(path.join(root, 'README.md'), 'utf8').includes(askFor(LIVE)));
 });

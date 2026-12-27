@@ -201,6 +201,12 @@ a.stamp:hover { background: #0d625c; color: #fff; }
 .stamp.tools { color: #7c4a00; }
 .stamp.mystery { color: #b01d2e; }
 .ticket .row { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0 1.1rem; margin-top: 0.55rem; font-size: 0.97rem; }
+/* a stub to tear off: nobody shared a recipe, so here is how to measure the page */
+.measure { margin-top: 0.9rem; padding-top: 0.9rem; border-top: 2px dashed #23092b55; font-size: 0.97rem; }
+.command { margin-top: 0.55rem; padding: 0.65rem 0.8rem 0.45rem; border-radius: 10px; background: var(--night); color: var(--cream); --focus: var(--mustard); }
+.command code { display: block; overflow-wrap: anywhere; }
+.command .plain { margin-top: 0.45rem; } /* room for its focus ring under the last line */
+.command + p { margin-top: 0.55rem; font-size: 0.92rem; }
 .more { text-align: center; margin-top: 1.2rem; }
 .more .button { background: var(--night); color: var(--mustard); box-shadow: 0 4px 0 #8a5c00; }
 

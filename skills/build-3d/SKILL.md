@@ -20,7 +20,7 @@ Files to open when a step names them:
 ## 1. Decide whether there is a choice
 
 - The person already chose the tools, or you are changing 3D work that exists: go to step 3, and keep their tools and their look.
-- They show a post or a site and ask how it was made: say what the author named, and link to where. You usually can't open X, so ask the person to paste the post and the author's replies. If the author shared no recipe, say so, and call the ways you offer your own.
+- They show a post or a site and ask how it was made: say what the author named, and link to where. You usually can't open X, so ask the person to paste the post and the author's replies. If the author shared no recipe, say so, and call the ways you offer your own. If they shared no recipe and there is a live page that draws with WebGL or WebGPU, also offer to measure it with `npx unshade look ADDRESS`, the address in single quotes (it needs Node 22.12+ and Google Chrome). Ask before the download, and call what it reports measurements, not the author’s recipe.
 - Otherwise settle four things from the request and the project: the result (page, game, film, single object), where it must run, what it has to connect to, and the one thing people should remember. If there is a picture whose light they love, ask for it. Ask only what you can't settle, in the same message as step 2.
 
 ## 2. Offer two or three ways

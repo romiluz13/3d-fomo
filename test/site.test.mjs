@@ -1,12 +1,15 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
+import { execFileSync } from 'node:child_process';
 import { page, topTools, priceOf } from '../site/page.mjs';
 import { agentsPage } from '../site/agents.mjs';
 import { askFor } from '../lib/guide.mjs';
-import { existsSync, readFileSync } from 'node:fs';
+import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import path from 'node:path';
 import { readData } from '../lib/files.mjs';
+import { loadWall } from '../lib/load.mjs';
 import { ROOT } from '../lib/root.mjs';
+import { tempDir } from './tmp.mjs';
 
 const tool = (id, free, more = {}) => ({ id, name: id.toUpperCase(), url: `https://example.test/${id}`, kind: 'library', free, cost: 'x', needs: null, npm: null, version: null, stars: null, checked: '2026-12-24', ...more });
 const entry = (id, more = {}) => ({
@@ -347,4 +350,65 @@ test('the page for agents and the shop share only the styles they mean to share'
   for (const [words] of scripts.matchAll(/classList\.\w+\([^)]*\)|className = [^;]*/g)) for (const w of words.match(/(?<=')[\w-]+(?=')/g) ?? []) shop.add(w);
   for (const name of [...labels, 'took', 'shut', 'lit', 'post']) assert.ok(shop.has(name), name);
   assert.deepEqual([...used(agents())].filter((c) => shop.has(c)).sort(), ['bill', 'button', 'lead', 'sides', 'skip', 'slip']);
+});
+
+// From the data files to the cards, as the build does it.
+function measuredWall(entries, measured) {
+  const root = tempDir();
+  mkdirSync(path.join(root, 'data'));
+  writeFileSync(path.join(root, 'data/entries.json'), JSON.stringify(entries));
+  writeFileSync(path.join(root, 'data/tools.json'), JSON.stringify([tool('blender', 'yes')]));
+  if (measured) writeFileSync(path.join(root, 'data/measured.json'), JSON.stringify(measured));
+  return loadWall(root);
+}
+const stored = (id, more = {}) => ({
+  id: `ada-${id}`, url: `https://x.com/ada/status/${id}`, author: 'ada', date: '2026-12-01', title: `Thing ${id}`, result: 'website',
+  tools: ['blender'], tools_link: `https://x.com/ada/status/${id}`, recipe: null, demo: `https://demo.example.test/${id}`, likes: 5, link: { ok: true }, gone: false, tested: null, ...more,
+});
+const ticketOf = (html, id) => tickets(html).find((t) => t.includes(`data-id="${id}"`));
+const measure = { date: '2026-12-27', facts: 12 };
+
+test('a measured order with a live page and no recipe offers to measure that page, and no other card changes', () => {
+  const entries = [stored('1'), stored('2'), stored('3', { recipe: { quote: 'use blender', link: 'https://example.test/r' } }), stored('4', { tools: [], tools_link: null })];
+  const before = build(measuredWall(entries));
+  const after = build(measuredWall(entries, { 'ada-1': measure, 'ada-3': measure, 'ada-4': measure }));
+  const card = ticketOf(after, '1');
+  assert.match(card, /No recipe shared\. Measure the page yourself:/);
+  assert.match(card, /data-copy="npx unshade look [^"]*https:\/\/demo\.example\.test\/1[^"]*"/);
+  assert.match(card, /Needs Node 22\.12\+ and Google Chrome\. It shows what the page tells the graphics card, not the author’s recipe\./);
+  assert.match(card, /href="https:\/\/github\.com\/romiluz13\/unshade"/);
+  for (const id of ['2', '3', '4']) assert.equal(ticketOf(after, id), ticketOf(before, id), id);
+  assert.doesNotMatch(before, /unshade/i);
+});
+
+test('a measured order without a live page offers nothing', () => {
+  const [t] = tickets(build([entry('1', { measured: measure, demo: null })]));
+  assert.doesNotMatch(t, /unshade/i);
+});
+
+const unesc = (s) => s.replace(/&(amp|quot|#39|lt|gt);/g, (_, c) => ({ amp: '&', quot: '"', '#39': "'", lt: '<', gt: '>' })[c]);
+const commandOn = (demo) => {
+  const [t] = tickets(build([entry('1', { measured: measure, demo })]));
+  return { copied: unesc(t.match(/data-copy="(npx [^"]*)"/)[1]), shown: unesc(t.match(/<code>([^<]*)<\/code>/)[1]) };
+};
+
+test('the command on the card reaches Unshade whole when pasted into zsh, bash or PowerShell', () => {
+  const addresses = [
+    ['https://demo.example.test/scene?seed=4&mode=night', 'https://demo.example.test/scene?seed=4&mode=night'],
+    ['https://demo.example.test/ann\'s?q=$HOME&x=`id`;echo!’#a|b', 'https://demo.example.test/ann%27s?q=$HOME&x=`id`;echo!%E2%80%99#a|b'],
+  ];
+  for (const [demo, address] of addresses) {
+    const { copied, shown } = commandOn(demo);
+    assert.equal(shown, copied, 'what a person reads is what the button copies');
+    for (const [shell, plain] of [['zsh', '-f'], ['bash', '--norc']]) {
+      const got = execFileSync(shell, [plain, '-c', `npx() { printf '%s\\n' "$@"; }\n${copied}`], { encoding: 'utf8' });
+      assert.deepEqual(got.split('\n'), ['unshade', 'look', address, ''], `${shell}: ${copied}`);
+    }
+    // PowerShell takes everything between straight single quotes as it stands, and treats curly ones as quotes too.
+    assert.match(copied, /^npx unshade look '[^'‘’‚‛]*'$/);
+  }
+});
+
+test('a bad line in measured.json stops the wall', () => {
+  assert.throws(() => measuredWall([stored('1')], { 'ada-9': measure }), /measured\.json: ada-9 is not on the wall/);
 });

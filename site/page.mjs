@@ -23,6 +23,14 @@ const said = (name, s) => (s ? `<div class="took"><p><b>${name}</b> ${esc(s.said
 
 const freeUse = (t, name) => (t.free_use ? `${name} ${esc(t.free_use.said)}. ${link(t.free_use.link, 'The maker’s rule')}.` : '');
 
+// For a live page whose author named tools and shared no recipe, once we have seen Unshade measure it.
+function measureIt(e) {
+  if (!(e.measured && e.demo && e.label === 'tools')) return '';
+  // Single quotes keep ? & $ and ` as they are in zsh, bash and PowerShell. PowerShell reads curly quotes as quotes too, so the address holds none.
+  const command = `npx unshade look '${new URL(e.demo).href.replaceAll("'", '%27')}'`;
+  return `<div class="measure"><p><b>No recipe shared. Measure the page yourself:</b></p><p class="command"><code>${esc(command)}</code><button class="plain" data-copy="${esc(command)}">Copy the command</button></p><p>Needs Node 22.12+ and Google Chrome. It shows what the page tells the graphics card, not the author’s recipe. ${link('https://github.com/romiluz13/unshade', 'Unshade on GitHub')}</p></div>`;
+}
+
 function ticket(e, freeParts) {
   const free = e.tools.length > 0 && !e.also?.length && e.tools.every((t) => t.free === 'yes');
   const id = e.url.match(/status\/(\d+)/)?.[1];
@@ -43,7 +51,7 @@ ${e.recipe?.opened ? `<p class="seen">We opened it on ${day(e.recipe.opened)}. $
 ${e.easy ? `<div class="took"><p><b>To try it</b> ${esc(e.easy.how)}</p><p>${link(e.easy.link, 'The author’s own steps')}</p></div>` : ''}
 ${e.label === 'shared' && web(e.recipe?.link) ? `<a class="stamp shared" href="${web(e.recipe.link)}" rel="noopener">Open the author’s recipe</a>` : `<p class="stamp ${e.label}">${STAMPS[e.label]}</p>`}${/^https:\/\/(x|twitter)\.com\//.test(e.recipe?.link) ? '<p class="seen">Paste its words to your agent. It probably can’t open a link to X.</p>' : ''}
 <div class="row">${id && e.ran ? `<button class="plain" data-post="${id}">Watch here</button>` : ''}${e.recipe && e.label !== 'shared' ? link(e.recipe.link, 'Open the recipe') : ''}${e.demo ? link(e.demo, 'Try it live') : ''}${id ? `<button class="plain" data-share="${id}">Copy link</button>` : ''}</div>
-</article>`;
+${measureIt(e)}</article>`;
 }
 
 const dish = (c, tools) => `<li class="dish">

@@ -2,7 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { mkdirSync } from 'node:fs';
 import path from 'node:path';
-import { validate } from '../lib/validate.mjs';
+import { validate, validateMeasured } from '../lib/validate.mjs';
 import { tempDir } from './tmp.mjs';
 
 const root = tempDir();
@@ -79,4 +79,19 @@ test('a tool link that is not http, or an unknown kind or free value, is a probl
 test('hidden, when present, is a short plain reason', () => {
   assert.deepEqual(problems({ hidden: 'authorship disputed' }), []);
   for (const hidden of [true, '', '  ', 'x'.repeat(121), 'two\nlines', '<b>no</b>']) one({ hidden }, /hidden/);
+});
+
+test('a measurement counts only for an order on the wall with a live page, with a day and a number of facts', () => {
+  const entries = [{ ...good, demo: 'https://demo.example.test/' }, { ...good, id: 'bob-2' }];
+  const measure = { date: '2026-12-27', facts: 12 };
+  const refused = (measured, pattern) => {
+    const found = validateMeasured(measured, entries);
+    assert.equal(found.length, 1, `${JSON.stringify(measured)}: ${found.join('; ')}`);
+    assert.match(found[0], pattern);
+  };
+  assert.deepEqual(validateMeasured({ 'ann-1': measure }, entries), []);
+  refused({ 'cat-3': measure }, /^measured\.json: cat-3 is not on the wall$/);
+  refused({ 'bob-2': measure }, /^measured\.json: bob-2 has no live page$/);
+  for (const date of ['2026-02-30', 'today', undefined]) refused({ 'ann-1': { ...measure, date } }, /^measured\.json: ann-1 date is not a date$/);
+  for (const facts of [0, 1.5, '12', undefined]) refused({ 'ann-1': { ...measure, facts } }, /^measured\.json: ann-1 facts must be a whole number above 0$/);
 });
