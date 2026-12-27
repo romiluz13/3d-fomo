@@ -373,10 +373,9 @@ test('a measured order with a live page and no recipe offers to measure that pag
   const before = build(measuredWall(entries));
   const after = build(measuredWall(entries, { 'ada-1': measure, 'ada-3': measure, 'ada-4': measure }));
   const card = ticketOf(after, '1');
-  assert.match(card, /No recipe shared\. Measure the page yourself:/);
+  assert.match(card, /Measure the page yourself:/);
   assert.match(card, /data-copy="npx unshade look [^"]*https:\/\/demo\.example\.test\/1[^"]*"/);
-  assert.match(card, /Needs Node 22\.12\+ and Google Chrome\. It shows what the page tells the graphics card, not the author’s recipe\./);
-  assert.match(card, /href="https:\/\/github\.com\/romiluz13\/unshade"/);
+  assert.match(card, /<a href="https:\/\/github\.com\/romiluz13\/unshade"[^>]*>Unshade<\/a> shows what the page tells the graphics card, not the author’s recipe\. It needs Node 22\.12\+ and Google Chrome\./);
   for (const id of ['2', '3', '4']) assert.equal(ticketOf(after, id), ticketOf(before, id), id);
   assert.doesNotMatch(before, /unshade/i);
 });
@@ -389,7 +388,7 @@ test('a measured order without a live page offers nothing', () => {
 const unesc = (s) => s.replace(/&(amp|quot|#39|lt|gt);/g, (_, c) => ({ amp: '&', quot: '"', '#39': "'", lt: '<', gt: '>' })[c]);
 const commandOn = (demo) => {
   const [t] = tickets(build([entry('1', { measured: measure, demo })]));
-  return { copied: unesc(t.match(/data-copy="(npx [^"]*)"/)[1]), shown: unesc(t.match(/<code>([^<]*)<\/code>/)[1]) };
+  return { copied: unesc(t.match(/data-copy="(npx [^"]*)"/)[1]), shown: unesc(t.match(/<code>(.*?)<\/code>/)[1].replace(/<[^>]*>/g, '')) };
 };
 
 test('the command on the card reaches Unshade whole when pasted into zsh, bash or PowerShell', () => {

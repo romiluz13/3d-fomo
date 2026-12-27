@@ -68,8 +68,8 @@ test('for a live page with no recipe, the guide and llms.txt offer to measure it
   for (const [where, text] of Object.entries({ 'SKILL.md': skill, 'llms.txt': asPage(skill, LIVE) })) {
     const line = text.split('\n').find((l) => l.includes('`npx unshade look ADDRESS`'));
     assert.ok(line, where);
-    assert.match(line, /shared no recipe/, where);
-    assert.match(line, /live page that draws with WebGL or WebGPU/, where);
+    assert.match(line, /shared no recipe[^.]*live page that draws with WebGL or WebGPU/, where);
+    assert.match(line, /in single quotes, with any `'` in it written as `%27`/, where);
     assert.match(line, /[Aa]sk before the download/, where);
     assert.match(line, /measurements, not the author’s recipe/, where);
   }

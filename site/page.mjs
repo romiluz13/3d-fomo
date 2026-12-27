@@ -23,12 +23,13 @@ const said = (name, s) => (s ? `<div class="took"><p><b>${name}</b> ${esc(s.said
 
 const freeUse = (t, name) => (t.free_use ? `${name} ${esc(t.free_use.said)}. ${link(t.free_use.link, 'The maker’s rule')}.` : '');
 
-// For a live page whose author named tools and shared no recipe, once we have seen Unshade measure it.
+// Only where we have seen Unshade measure the page, so nobody is sent to a run that finds nothing.
 function measureIt(e) {
   if (!(e.measured && e.demo && e.label === 'tools')) return '';
   // Single quotes keep ? & $ and ` as they are in zsh, bash and PowerShell. PowerShell reads curly quotes as quotes too, so the address holds none.
-  const command = `npx unshade look '${new URL(e.demo).href.replaceAll("'", '%27')}'`;
-  return `<div class="measure"><p><b>No recipe shared. Measure the page yourself:</b></p><p class="command"><code>${esc(command)}</code><button class="plain" data-copy="${esc(command)}">Copy the command</button></p><p>Needs Node 22.12+ and Google Chrome. It shows what the page tells the graphics card, not the author’s recipe. ${link('https://github.com/romiluz13/unshade', 'Unshade on GitHub')}</p></div>`;
+  const address = `'${new URL(e.demo).href.replaceAll("'", '%27')}'`;
+  const command = `npx unshade look ${address}`;
+  return `<div class="measure"><p><b>Measure the page yourself:</b></p><p class="command"><code>npx unshade look <span>${esc(address)}</span></code><button class="plain" data-copy="${esc(command)}">Copy the command</button></p><p>${link('https://github.com/romiluz13/unshade', 'Unshade')} shows what the page tells the graphics card, not the author’s recipe. It needs Node 22.12+ and Google Chrome.</p></div>`;
 }
 
 function ticket(e, freeParts) {
