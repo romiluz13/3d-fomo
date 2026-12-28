@@ -128,7 +128,10 @@ const visitors = {
     await done();
   },
   'keyboard': async (visit) => {
-    const { page, alone, done } = await visit('keyboard');
+    // A stand-in for X's post, with links of its own, so the walk does not depend on how fast X answers.
+    const post = `<a href="#">one</a><a href="#">two</a><script>for (const m of [{ method: 'twttr.private.initialized' }, { method: 'twttr.private.resize', params: [{ height: 400 }] }]) parent.postMessage({ 'twttr.embed': m }, '*')</script>`;
+    const { page, alone, done } = await visit('keyboard', { block: 'https://platform.twitter.com/', answer: () => post });
+    alone();
     const path = [];
     for (let i = 0; i < 70; i++) {
       await page.keyboard.press('Tab');
@@ -144,7 +147,7 @@ const visitors = {
         }),
       );
     }
-    alone();
+    say('keyboard', 'Tab passes a post on the wall without going into it', !path.some((p) => p.what.startsWith('iframe')), path.filter((p) => p.what.startsWith('iframe')).length);
     say('keyboard', '70 presses of Tab never get stuck', path.every((p, i) => i < 2 || p.what !== path[i - 1].what || p.what !== path[i - 2].what), path.map((p) => p.what));
     for (const [what, test] of [['focus is on screen', (p) => p.seen], ['focus has a visible ring', (p) => p.ring], ['nothing covers the focus', (p) => !p.covered]]) say('keyboard', what, path.every(test), path.filter((p) => !test(p)).slice(0, 5));
     await page.evaluate(() => document.querySelector('.dish a').focus());

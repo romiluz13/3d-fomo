@@ -76,6 +76,8 @@ const near = new IntersectionObserver((seen) => seen.forEach(({ target, isInters
   if (!isIntersecting) return target.replaceChildren();
   const frame = document.createElement('iframe');
   frame.title = 'The post on X';
+  // Tab would otherwise make a dozen stops inside every post. The card already links to it on X.
+  frame.tabIndex = -1;
   target.replaceChildren(frame);
   ask(frame, target.dataset.of, () => {
     near.unobserve(target);
