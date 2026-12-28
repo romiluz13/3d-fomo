@@ -80,8 +80,3 @@ test('an X post says how tall it is, and nobody else can', () => {
   assert.equal(tall(message('https://platform.twitter.com', 'twttr.private.results')), 0);
   assert.equal(tall({ origin: 'https://platform.twitter.com', data: 'hello' }), 0);
 });
-
-test('no address can load posts from X before the visitor asks', () => {
-  assert.ok(!fromSearch('?posts=1').posts);
-  assert.equal(toSearch({ ...fromSearch(''), posts: true }), '');
-});

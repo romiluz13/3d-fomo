@@ -160,16 +160,17 @@ const visitors = {
     await done();
   },
   'phone': async (visit) => {
-    const { page, shop, alone, done } = await visit('phone', { width: 390, height: 844, scale: 3, phone: true, at: '?posts=1#wall' });
+    const { page, shop, alone, done } = await visit('phone', { width: 390, height: 844, scale: 3, phone: true });
     say('phone', 'the shop is live', (await shop()).lit);
     const wide = (await page.evaluate(() => document.documentElement.scrollWidth)) - 390;
     say('phone', 'nothing sticks out sideways', wide <= 0, wide);
     alone();
-    await page.evaluate(() => (document.querySelector('.orders').scrollIntoView({ behavior: 'instant' }), document.querySelector('[name=posts]').click()));
+    await page.evaluate(() => document.querySelector('.orders').scrollIntoView({ behavior: 'instant' }));
     await page.waitForSelector('.post iframe', { timeout: 5000 }).catch(() => {});
     await rest(200);
     const shown = await page.evaluate(() => ({ boxes: document.querySelectorAll('.post').length, frames: document.querySelectorAll('.post iframe').length }));
-    say('phone', 'posts load only near the screen once asked for', shown.frames > 0 && shown.frames < 6 && shown.boxes === 12, shown);
+    say('phone', 'the wall has no switch for the posts', !(await page.$('[name=posts], [data-post]')));
+    say('phone', 'posts load by themselves, and only near the screen', shown.frames > 0 && shown.frames < 6 && shown.boxes === 12, shown);
     await page.waitForFunction(() => [...document.querySelectorAll('.post iframe')].some((f) => /px/.test(f.parentNode.style.height)), { timeout: 20000 }).catch(() => {});
     await rest(6000);
     const kept = await page.evaluate(() => ({ drawn: [...document.querySelectorAll('.post iframe')].filter((f) => /px/.test(f.parentNode.style.height)).length, links: document.querySelectorAll('.post a').length }));
@@ -275,15 +276,10 @@ const visitors = {
   },
   'X blocked': async (visit) => {
     const { page, done } = await visit('X blocked', { at: '#wall', block: 'https://platform.twitter.com/' });
-    await page.evaluate(() => document.querySelector('[name=posts]').click());
     const note = await page.waitForSelector('.post a', { timeout: 15000 }).then((a) => a.evaluate((e) => [e.textContent, e.href]), (e) => e.message);
     await rest(500);
     const left = await page.$$eval('.post iframe', (all) => all.filter((f) => f.getBoundingClientRect().top < innerHeight).length);
     say('X blocked', 'a post that cannot load becomes a link to it', /^https:\/\/x\.com\/i\/status\/\d+$/.test(note[1]) && left === 0, { note, left });
-    await page.evaluate(() => document.querySelector('[data-post]').click());
-    await page.waitForFunction(() => document.querySelector('dialog .lost').textContent, { timeout: 15000 }).catch(() => {});
-    const popup = await page.evaluate(() => ({ says: document.querySelector('dialog[open] .lost')?.innerText, frame: document.querySelector('dialog iframe').getClientRects().length, tall: document.querySelector('dialog').offsetHeight }));
-    say('X blocked', 'the pop-up says so too', /did not show/.test(popup.says) && !popup.frame && popup.tall < 300, popup);
     await done();
   },
   'X answers': async (visit) => {
@@ -300,8 +296,8 @@ const visitors = {
     await rest(300);
     await page.evaluate(() => document.querySelector('[data-show]').click());
     await rest(8000);
-    const land = await page.evaluate(() => ({ off: Math.round(document.querySelector('.dealt .ticket').getBoundingClientRect().top), posts: [...document.querySelectorAll('.post iframe')].filter((f) => f.getBoundingClientRect().top < innerHeight * 0.6).length, ticked: document.querySelector('[name=posts]').checked }));
-    say('X answers', '“See the posts” lands on the first orders, with their posts on screen', land.off > 0 && land.off < 120 && land.posts > 1 && land.ticked, land);
+    const land = await page.evaluate(() => ({ off: Math.round(document.querySelector('.dealt .ticket').getBoundingClientRect().top), posts: [...document.querySelectorAll('.post iframe')].filter((f) => f.getBoundingClientRect().top < innerHeight * 0.6).length }));
+    say('X answers', '“See the posts” lands on the first orders, with their posts on screen', land.off > 0 && land.off < 120 && land.posts > 1, land);
     const seen = await page.$$eval('.post', (all) => all.filter((p) => p.firstChild).map((p) => [p.dataset.of, p.firstChild.tagName, p.offsetHeight]));
     const [first, second] = new Set(asked);
     const gone = seen.find(([id]) => id === first);

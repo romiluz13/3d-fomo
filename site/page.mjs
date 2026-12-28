@@ -38,7 +38,6 @@ function ticket(e, freeParts) {
   const find = [e.title, e.author, ...e.tools.map((t) => t.name), ...(e.also || [])].join(' ').toLowerCase();
   return `<article class="ticket" data-id="${esc(id || '')}" data-find="${esc(find)}" data-kind="${esc(e.result)}"${e.byCode ? ' data-code="1"' : ''} data-label="${e.label}"${free ? ' data-free="1"' : ''}${e.easy ? ' data-easy="1"' : ''} data-tools="${esc(e.tools.map((t) => t.id).join(' '))}"${e.label === 'mystery' ? ' hidden' : ''}>
 ${e.ran ? `<figure><img src="ran/${esc(id)}.webp" alt="${esc(e.title)}, running on our computer" loading="lazy" width="960" height="720"><figcaption>We ran the author’s code on ${day(e.ran.date)} and took this picture. ${link(e.ran.code, e.ran.credit)}</figcaption></figure>` : ''}
-${id && !e.ran ? `<button class="look" data-post="${id}" aria-label="Watch here: ${esc(e.title)}">Watch here</button>` : ''}
 <header><span>${e.byCode ? 'Video made with code' : KINDS[e.result] || 'Other'}</span><time datetime="${esc(e.date)}">${day(e.date)}</time></header>
 <h3>${esc(e.title).replace(/(\d) (s|h|min|MB|GB)\b/g, '$1&nbsp;$2')}</h3>
 <p class="by">${link(e.url, `@${e.author} on X`)}</p>
@@ -51,7 +50,7 @@ ${said('Where the parts came from', e.parts)}
 ${e.recipe?.opened ? `<p class="seen">We opened it on ${day(e.recipe.opened)}. ${esc(e.recipe.note)}</p>` : e.recipe ? `<blockquote>${esc(e.recipe.quote)}</blockquote><p class="seen">We have not opened it yet.</p>` : ''}
 ${e.easy ? `<div class="took"><p><b>To try it</b> ${esc(e.easy.how)}</p><p>${link(e.easy.link, 'The author’s own steps')}</p></div>` : ''}
 ${e.label === 'shared' && web(e.recipe?.link) ? `<a class="stamp shared" href="${web(e.recipe.link)}" rel="noopener">Open the author’s recipe</a>` : `<p class="stamp ${e.label}">${STAMPS[e.label]}</p>`}${/^https:\/\/(x|twitter)\.com\//.test(e.recipe?.link) ? '<p class="seen">Paste its words to your agent. It probably can’t open a link to X.</p>' : ''}
-<div class="row">${id && e.ran ? `<button class="plain" data-post="${id}">Watch here</button>` : ''}${e.recipe && e.label !== 'shared' ? link(e.recipe.link, 'Open the recipe') : ''}${e.demo ? link(e.demo, 'Try it live') : ''}${id ? `<button class="plain" data-share="${id}">Copy link</button>` : ''}</div>
+<div class="row">${e.recipe && e.label !== 'shared' ? link(e.recipe.link, 'Open the recipe') : ''}${e.demo ? link(e.demo, 'Try it live') : ''}${id ? `<button class="plain" data-share="${id}">Copy link</button>` : ''}</div>
 ${measureIt(e)}</article>`;
 }
 
@@ -171,7 +170,7 @@ export function page({ wall, tools, combos, shop, brief, ask, repo, site, film, 
 <link rel="icon" href="icon.svg">
 <link rel="preload" as="font" type="font/woff2" href="fonts/bowlby-one.woff2" crossorigin>
 <link rel="stylesheet" href="style.css">
-<noscript><style>.filters, .more, .count, .knobs, [data-copy], [data-share], [data-post], .note { display: none !important; }</style></noscript>
+<noscript><style>.filters, .more, .count, .knobs, [data-copy], [data-share], .note { display: none !important; }</style></noscript>
 </head>
 <body>
 <a class="skip" href="#wall">Skip to the wall of orders</a>
@@ -214,7 +213,6 @@ ${film ? cook(film, films, easy) : ''}<section class="wall" id="wall">
 <p class="lead">Tools, “What it took” and “Where the parts came from” are what the author said, in the post or on their own page. If they shared no recipe, we say so.</p>
 <details class="how"><summary>What we checked ourselves</summary><p>We don’t guess what an author used. Where a card offers to measure a page, we ran that on it once, and it is not the author’s list. We opened the first ${count('shared')} recipes and wrote down what is there. ${ran ? `We ran the code of ${ran} of them ourselves, and those have our own picture.` : 'We have not run them.'} ${count('claimed')} more authors say they shared one, and we have not opened those yet. The free-plan rules come from the tool makers’ own pages, read on 24 December 2026.</p></details>
 <form class="filters" aria-label="Filter the orders">
-<p class="show"><label class="button"><input type="checkbox" name="posts" autocomplete="off">Show the posts on the wall</label> <span>They load from X as you scroll, so X can see that visit.</span></p>
 <label class="find"><span>Find the post you saw</span><input type="search" name="q" placeholder="Paste its X link, or type a word" autocomplete="off"></label>
 <fieldset class="kinds"><legend class="skip">What was made</legend>
 <label><input type="radio" name="kind" value="" checked><span>Everything</span></label>
@@ -252,10 +250,9 @@ ${freeParts ? `<div class="sign yes parts" id="parts"><h3>Free parts, also for p
 </section>
 </main>
 <footer>
-<p>3D-FOMO is not affiliated with X, with any author on the wall, or with any tool. Posts stay on X: “Watch here”, “Show the posts” and “See the ${wall.length} posts” load them from X inside this page, and X can see that visit.</p>
+<p>3D-FOMO is not affiliated with X, with any author on the wall, or with any tool. Posts stay on X: they load from X inside this page as you scroll to them, and X can see that visit.</p>
 <p>Something wrong, or yours and you want it off the wall? ${issue} and it goes. The code is MIT licensed, and here are the <a href="licenses.txt">licences of the fonts and code we used</a>.</p>
 </footer>
-<dialog aria-label="Post on X"><div class="bar"><a rel="noopener">Open on X</a><button class="plain">Close</button></div><p class="lost" role="status"></p><iframe title="Post on X"></iframe></dialog>
 <script type="application/json" id="facts">${JSON.stringify(facts).replace(/</g, '\\u003c')}</script>
 <script type="module" src="main.js"></script>
 </body>

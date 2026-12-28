@@ -15,7 +15,7 @@ const orders = tickets.map((el) => ({ el, id: el.dataset.id, kind: el.dataset.ki
 
 function chosen() {
   const f = new FormData(form);
-  return { q: f.get('q'), kind: f.get('kind'), tool: f.get('tool'), shared: !!f.get('shared'), free: !!f.get('free'), easy: !!f.get('easy'), mystery: !!f.get('mystery'), posts: !!f.get('posts') };
+  return { q: f.get('q'), kind: f.get('kind'), tool: f.get('tool'), shared: !!f.get('shared'), free: !!f.get('free'), easy: !!f.get('easy'), mystery: !!f.get('mystery') };
 }
 const wall = $('.orders');
 const X = 'https://platform.twitter.com';
@@ -71,7 +71,7 @@ function lay() {
 }
 addEventListener('resize', lay);
 
-// Posts load from X only once the visitor asks, and only near the screen.
+// Posts load from X only near the screen, so a visitor who stays in the shop asks X for nothing.
 const near = new IntersectionObserver((seen) => seen.forEach(({ target, isIntersecting }) => {
   if (!isIntersecting) return target.replaceChildren();
   const frame = document.createElement('iframe');
@@ -87,12 +87,10 @@ const near = new IntersectionObserver((seen) => seen.forEach(({ target, isInters
     target.style.height = 'auto';
   });
 }), { rootMargin: '60% 0px' });
-function posts(on) {
-  wall.classList.toggle('showing', on);
-  if (!on) near.disconnect();
+function posts() {
   for (const t of tickets) {
     const has = $('.post', t);
-    if (!on || !open.includes(t)) {
+    if (!open.includes(t)) {
       if (has) near.unobserve(has);
       has?.remove();
     } else if (!has && t.dataset.id) {
@@ -105,13 +103,12 @@ function posts(on) {
   }
 }
 addEventListener('message', (e) => {
-  const frame = e.origin === X && $$('.post iframe, dialog iframe').find((f) => f.contentWindow === e.source);
+  const frame = e.origin === X && $$('.post iframe').find((f) => f.contentWindow === e.source);
   if (!frame) return;
   heard(frame, e.data?.['twttr.embed']?.method);
   const height = tall(e);
   if (!height) return;
-  if (frame.closest('dialog')) frame.closest('dialog').style.height = `min(${height + 64}px, calc(100vh - 2rem))`;
-  else frame.parentNode.style.height = `${height}px`;
+  frame.parentNode.style.height = `${height}px`;
 });
 
 function sift() {
@@ -119,7 +116,7 @@ function sift() {
   const match = pick(orders, f);
   open = match.slice(0, shown).map((o) => o.el);
   open.forEach((t) => (t.hidden = false));
-  posts(f.posts);
+  posts();
   lay();
   more.hidden = match.length <= shown;
   const lost = !match.length && !!postIn(f.q);
@@ -142,8 +139,6 @@ $('button', none).addEventListener('click', () => {
 const asked = fromSearch(location.search);
 for (const k of ['q', 'kind', 'tool']) form[k].value = asked[k];
 for (const k of ['shared', 'free', 'easy', 'mystery']) if (form[k]) form[k].checked = asked[k];
-// A browser may restore the tick after a reload, and X must not see a visit nobody asked for.
-form.posts.checked = false;
 $$('[data-share]').forEach((b) => (b.dataset.copy = `${location.origin}${location.pathname}?q=${b.dataset.share}#wall`));
 $('button', more).addEventListener('click', () => {
   const first = open.length;
@@ -153,7 +148,6 @@ $('button', more).addEventListener('click', () => {
 });
 sift();
 
-const post = $('dialog');
 document.addEventListener('click', async (e) => {
   const box = e.target.closest('[data-serve]');
   if (box && !e.metaKey && !e.ctrlKey && !e.shiftKey) {
@@ -162,7 +156,6 @@ document.addEventListener('click', async (e) => {
   }
   if (e.target.closest('[data-show]') && !e.metaKey && !e.ctrlKey && !e.shiftKey) {
     form.reset();
-    form.posts.checked = true;
     changed();
     // Gliding there would rush past everything on the way.
     document.documentElement.style.scrollBehavior = 'auto';
@@ -181,23 +174,7 @@ document.addEventListener('click', async (e) => {
     clearTimeout(b.back);
     b.back = setTimeout(() => (b.textContent = was), 1800);
   }
-  if (b.dataset.post) {
-    post.style.height = '';
-    $('.lost', post).textContent = '';
-    $('iframe', post).hidden = false;
-    $('a', post).href = `https://x.com/i/status/${b.dataset.post}`;
-    post.showModal();
-    ask($('iframe', post), b.dataset.post, () => {
-      $('.lost', post).textContent = 'X did not show this post here. Your browser may block X, or the post may be gone.';
-      $('iframe', post).hidden = true;
-      $('iframe', post).removeAttribute('src');
-      post.style.height = 'fit-content';
-    });
-  }
-  if (post.contains(b)) post.close();
 });
-post.addEventListener('close', () => $('iframe', post).removeAttribute('src'));
-post.addEventListener('click', (e) => e.target === post && post.close());
 
 function serve(b) {
   const plate = b.closest('.plate');

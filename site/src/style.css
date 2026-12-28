@@ -153,33 +153,17 @@ button, select, input { font: inherit; color: inherit; }
 .orders { scroll-margin-top: 4.2rem; columns: 4 17rem; column-gap: 1.5rem; margin-top: 1.6rem; }
 .orders.dealt { columns: auto; display: flex; gap: 1.5rem; align-items: flex-start; }
 .dealt > div { flex: 1 1 0; min-width: 0; }
-.show { flex: 1 0 100%; display: flex; flex-wrap: wrap; align-items: center; gap: 0.9rem 1.5rem; margin-bottom: 1rem; padding: 1.2rem 1.4rem 1.4rem; border-radius: 14px; background: var(--night); color: var(--cream); }
-.show .button { display: inline-flex; align-items: center; gap: 0.7rem; font-size: 1.2rem; }
-.show > span { flex: 1 1 16rem; max-width: 46ch; }
-.show input { width: 1.25rem; height: 1.25rem; margin: 0; accent-color: var(--night); }
-.show .button:focus-within { outline: 3px solid var(--cream); outline-offset: 3px; }
 .post { height: 26rem; margin: 0.8rem -0.55rem 0; }
 .post iframe { position: relative; width: 100%; height: 100%; border: 0; }
 /* until X says how tall the post is */
 .post:not([style]) { position: relative; border-radius: 12px; background: radial-gradient(75% 90% at 50% 105%, #a03a6e, #4a1650 60%, var(--night)); color: var(--cream); }
 .post:not([style])::before { content: "Fetching the post from X"; position: absolute; inset: 45% 0 auto; text-align: center; font-weight: 700; }
 .post a { display: block; margin: 0 0.55rem; padding: 0.7rem 0; }
-.showing [data-post] { display: none; }
 .by { margin-top: 0.25rem; font-size: 0.97rem; }
 .ticket { break-inside: avoid; margin: 0 0 1.7rem; padding: 1.2rem 1.15rem 1.9rem; background: var(--paper); }
 .ticket, .slip { --z: 9px;
   -webkit-mask: conic-gradient(from -45deg at bottom, #0000, #000 1deg 89deg, #0000 90deg) 50% 100% / calc(var(--z) * 2) 51% repeat-x, linear-gradient(#000 0 0) top / 100% calc(100% - var(--z)) no-repeat;
   mask: conic-gradient(from -45deg at bottom, #0000, #000 1deg 89deg, #0000 90deg) 50% 100% / calc(var(--z) * 2) 51% repeat-x, linear-gradient(#000 0 0) top / 100% calc(100% - var(--z)) no-repeat; }
-/* a serving hatch: open it and the post is behind it. The awning has one colour for each kind of order. */
-.look { --awning: var(--tomato); position: relative; display: flex; align-items: center; justify-content: center; gap: 0.6rem; width: calc(100% + 2.3rem); margin: -1.2rem -1.15rem 1rem; aspect-ratio: 2; padding: 13% 0 0; border: 0; border-bottom: 0.6rem solid #d98a1f; cursor: pointer; color: var(--cream); font-weight: 750; background: radial-gradient(75% 90% at 50% 105%, #a03a6e, #4a1650 60%, var(--night)); outline-offset: -5px; --focus: #fff; isolation: isolate; }
-.look::before { content: ""; position: absolute; z-index: -1; inset: 0 0 auto; height: 38%; background: linear-gradient(90deg, var(--awning) 50%, var(--cream) 0) 0 0 / 25% 100%; transform-origin: top; transition: transform 160ms;
-  -webkit-mask: linear-gradient(#000 0 0) top / 100% calc(100% - 0.8rem) no-repeat, radial-gradient(50% 100% at 50% 0, #000 97%, #0000) bottom / 12.5% 0.85rem repeat-x;
-  mask: linear-gradient(#000 0 0) top / 100% calc(100% - 0.8rem) no-repeat, radial-gradient(50% 100% at 50% 0, #000 97%, #0000) bottom / 12.5% 0.85rem repeat-x; }
-.look:hover::before { transform: scaleY(0.8); }
-.look::after { content: ""; order: -1; border: solid transparent; border-width: 0.5rem 0 0.5rem 0.85rem; border-left-color: var(--mustard); }
-[data-kind="website"] .look { --awning: #14857d; }
-[data-kind="game"] .look { --awning: #7b3f8c; }
-[data-kind="product"] .look, [data-kind="image"] .look, [data-kind="other"] .look { --awning: #2f4f9e; }
 .ticket figure { margin: -1.2rem -1.15rem 1rem; }
 .ticket figure img { display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; }
 .ticket figcaption { padding: 0.6rem 1.15rem 0; font-size: 0.92rem; }
@@ -256,14 +240,6 @@ code { font: 500 0.92em/1.5 ui-monospace, "SF Mono", Menlo, monospace; }
 footer { background: var(--night); padding: 3.5rem var(--edge) 5rem; }
 footer p { max-width: 70ch; }
 footer p + p { margin-top: 0.9rem; }
-
-dialog { border: 0; border-radius: 18px; padding: 0; width: min(36rem, calc(100vw - 2rem)); height: min(46rem, calc(100vh - 2rem)); background: var(--paper); color: var(--night); --focus: var(--night); }
-dialog::backdrop { background: #230b2bd9; }
-dialog .bar { display: flex; justify-content: space-between; align-items: center; gap: 1rem; padding: 0.7rem 1.1rem; }
-dialog iframe { display: block; width: min(550px, 100%); height: calc(100% - 3.6rem); margin: 0 auto; border: 0; }
-dialog iframe[hidden] { display: none; }
-dialog .lost:not(:empty) { padding: 0.6rem 1.1rem 1.6rem; }
-dialog[open] { display: block; }
 
 @media (max-width: 1340px) {
   .knobs b { position: absolute; clip-path: inset(50%); }
