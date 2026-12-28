@@ -95,7 +95,7 @@ const cook = (f, films, easy) => `<section class="cook" id="cook">
 <h2>Now cook one yourself</h2>
 <p class="lead">This film is only code. We gave a coding agent the order below, word for word, and ${f.minutes} minutes later it handed back an MP4. You need a coding agent: ours was Claude Code, which comes with Claude Pro at $20 a month.</p>
 <ol class="steps">
-<li><h3>Start a film project</h3><p>This command is Remotion’s, not ours. Remotion is a free-to-start tool that turns code into video, and this makes an empty project folder, my-video. Run it in your terminal, with Node.js 22.20 or newer.</p><p class="type"><code>${words(f.steps[0])}</code><button class="plain" data-copy="${esc(f.steps[0])}">Copy</button></p></li>
+<li><h3>Start a film project</h3><p>This command is Remotion’s, not ours. Remotion is a tool that turns code into video, and this makes an empty project folder, my-video. Run it in your terminal, with Node.js 22.20 or newer.</p><p class="type"><code>${words(f.steps[0])}</code><button class="plain" data-copy="${esc(f.steps[0])}">Copy</button></p></li>
 <li><h3>Teach your agent to make films</h3><p>These skills come from the makers of Remotion.</p><p class="type"><code>${words(f.steps[1])}</code><button class="plain" data-copy="${esc(f.steps[1])}">Copy</button></p></li>
 <li><h3>Open your agent in that folder and paste the order</h3><p class="order">${esc(f.order)}</p><p><button class="button" data-copy="${esc(f.order)}">Copy the order</button></p></li>
 </ol>
