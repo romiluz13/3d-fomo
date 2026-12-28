@@ -95,7 +95,7 @@ const cook = (f, films, easy) => `<section class="cook" id="cook">
 <h2>Now cook one yourself</h2>
 <p class="lead">This film is only code. We gave a coding agent the order below, word for word, and ${f.minutes} minutes later it handed back an MP4. You need a coding agent: ours was Claude Code, which comes with Claude Pro at $20 a month.</p>
 <ol class="steps">
-<li><h3>Start a film project</h3><p>In your terminal, with Node.js 22.20 or newer.</p><p class="type"><code>${words(f.steps[0])}</code><button class="plain" data-copy="${esc(f.steps[0])}">Copy</button></p></li>
+<li><h3>Start a film project</h3><p>This command is Remotion’s, not ours. Remotion is a free-to-start tool that turns code into video, and this makes an empty project folder, my-video. Run it in your terminal, with Node.js 22.20 or newer.</p><p class="type"><code>${words(f.steps[0])}</code><button class="plain" data-copy="${esc(f.steps[0])}">Copy</button></p></li>
 <li><h3>Teach your agent to make films</h3><p>These skills come from the makers of Remotion.</p><p class="type"><code>${words(f.steps[1])}</code><button class="plain" data-copy="${esc(f.steps[1])}">Copy</button></p></li>
 <li><h3>Open your agent in that folder and paste the order</h3><p class="order">${esc(f.order)}</p><p><button class="button" data-copy="${esc(f.order)}">Copy the order</button></p></li>
 </ol>
@@ -180,7 +180,7 @@ export function page({ wall, tools, combos, shop, brief, ask, repo, site, film, 
 <div class="stage"><picture><source media="(max-width: 860px) and (min-height: 501px), (max-width: 860px) and (orientation: portrait)" srcset="shop-tall.webp"><img src="shop.webp" alt="A small night-market takeaway with a striped awning, a giant pink donut on the roof and a waving lucky cat on the counter" fetchpriority="high"></picture><canvas role="img" aria-label="The shop in 3D: a small night-market takeaway with a striped awning, a giant pink donut on the roof and a waving lucky cat"></canvas><div class="knobs" hidden><div class="kinds" role="radiogroup" aria-labelledby="wear"><b id="wear">Not a video. See it in</b>${[['paint', 'Paint'], ['clay', 'Clay'], ['wires', 'Wires']].map(([k, name], i) => `<label><input type="radio" name="wear" value="${k}"${i ? '' : ' checked'}><span>${name}</span></label>`).join('')}</div><button class="hold" aria-pressed="false">Pause motion</button></div><p class="enter" aria-hidden="true">Scroll to walk in</p></div>
 <div class="act"><div class="spot"><div class="say">
 <h1>See the 3D thing. Get the combo behind it.</h1>
-<p>You saw it on X and have no idea how they made it. Here are ${wall.length} of those posts, with the tools their authors named, the prices we found, and ${count('shared')} recipes we opened.</p>
+<p>You saw it on X and have no idea how they made it. Here are ${wall.length} of those posts, with the tools their authors named, the prices we found, and ${count('shared')} recipes we opened. Plus builds we tested and a guide for your coding agent.</p>
 <div class="row"><a class="button" href="#orders" data-show>See the ${wall.length} posts</a>${film ? '<a href="#cook">Make your own film from code</a>' : films ? `<a href="?kind=code#wall">See ${films} videos made with code</a>` : '<a href="#kitchens">Taste our combos</a>'}</div>
 <p class="note">Posts load from X, which can see that visit.</p>
 </div></div></div>
