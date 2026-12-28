@@ -147,7 +147,8 @@ const visitors = {
         }),
       );
     }
-    say('keyboard', 'Tab passes a post on the wall without going into it', !path.some((p) => p.what.startsWith('iframe')), path.filter((p) => p.what.startsWith('iframe')).length);
+    const walked = { drawn: await page.$$eval('.post iframe', (all) => all.length), cards: path.filter((p) => p.what.startsWith('a @')).length, inside: path.filter((p) => p.what.startsWith('iframe')).length };
+    say('keyboard', 'Tab passes a post on the wall without going into it', walked.drawn > 0 && walked.cards > 1 && !walked.inside, walked);
     say('keyboard', '70 presses of Tab never get stuck', path.every((p, i) => i < 2 || p.what !== path[i - 1].what || p.what !== path[i - 2].what), path.map((p) => p.what));
     for (const [what, test] of [['focus is on screen', (p) => p.seen], ['focus has a visible ring', (p) => p.ring], ['nothing covers the focus', (p) => !p.covered]]) say('keyboard', what, path.every(test), path.filter((p) => !test(p)).slice(0, 5));
     await page.evaluate(() => document.querySelector('.dish a').focus());

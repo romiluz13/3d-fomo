@@ -24,7 +24,7 @@ const EMBED = (id) => `${X}/embed/Tweet.html?id=${id}&dnt=true&conversation=none
 const waits = new WeakMap();
 function ask(frame, id, failed, again = true) {
   const giveUp = () => {
-    if (!frame.isConnected || frame.getAttribute('src') !== EMBED(id)) return;
+    if (!frame.isConnected) return;
     if (again) ask(frame, id, failed, false);
     else failed();
   };
