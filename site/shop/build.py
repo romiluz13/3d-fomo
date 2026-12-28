@@ -131,13 +131,19 @@ def tube(name, pts, r, material, live=None, n=8, closed=False):
     return put(name, me, material, live=live)
 
 
-def words(name, text, size, depth, loc, material, bevel=0.015, live=None):
+def words(name, text, size, depth, loc, material, bevel=0.015, live=None, space=1.0, sides=None):
     c = bpy.data.curves.new(name, "FONT")
     c.body, c.size, c.extrude, c.bevel_depth, c.bevel_resolution = text, size, depth, bevel, 2
     c.font = bpy.data.fonts.load(FONT, check_existing=True)
+    c.space_character = space
+    c.offset = -bevel if sides else 0
     c.align_x, c.align_y, c.resolution_u = "CENTER", "CENTER", 6
     me = bpy.data.meshes.new_from_object(bpy.data.objects.new(name, c))
     o = put(name, me, material, loc, (math.pi / 2, 0, 0), live=live)
+    if sides:
+        me.materials.append(M[sides])
+        for p in me.polygons:
+            p.material_index = 0 if p.normal.z > 0.6 else 1
     m = o.modifiers.new("e", "EDGE_SPLIT")
     m.split_angle = math.radians(35)
     return o
@@ -178,7 +184,7 @@ for x in (-2.7, -0.9, 0.9, 2.7):
 # awning
 n = 14
 sw = (W + 0.5) / n
-top, low = Vector((0, FRONT - 0.02, 3.02)), Vector((0, FRONT - 1.25, 2.62))
+top, low = Vector((0, FRONT - 0.02, 3.1)), Vector((0, FRONT - 1.25, 2.78))
 slope = math.atan2(top.z - low.z, top.y - low.y)
 mid = (top + low) / 2
 for i in range(n):
@@ -187,7 +193,7 @@ for i in range(n):
     box("awn", (sw - 0.004, (top - low).length, 0.05), (x, mid.y, mid.z), c, 0.012, rot=(slope, 0, 0))
     r = sw / 2 - 0.002
     bm = bmesh.new()
-    ring = [(-r, 0.0)] + [(r * math.cos(a), -0.12 - r * 0.75 * math.sin(-a)) for a in (math.pi + math.pi * k / 12 for k in range(13))] + [(r, 0.0)]
+    ring = [(-r, 0.0)] + [(r * math.cos(a), -0.06 - r * 0.6 * math.sin(-a)) for a in (math.pi + math.pi * k / 12 for k in range(13))] + [(r, 0.0)]
     f = [bm.verts.new((u, -0.018, v)) for u, v in ring]
     g = [bm.verts.new((u, 0.018, v)) for u, v in ring]
     bm.faces.new(f), bm.faces.new(g[::-1])
@@ -203,7 +209,7 @@ for s in (-1, 1):
 sign_y = FRONT - 0.18
 box("sign_back", (4.75, 0.3, 1.06), (-0.55, sign_y, 3.86), "tomato", 0.12, seg=5)
 box("sign_face", (4.5, 0.1, 0.82), (-0.55, sign_y - 0.13, 3.86), "night", 0.06, seg=4)
-words("sign_text", "3D-FOMO", 0.78, 0.07, (-0.55, sign_y - 0.27, 3.87), "mustard", 0.02)
+words("sign_text", "3D-FOMO", 0.74, 0.06, (-0.55, sign_y - 0.27, 3.87), "mustard", 0.011, space=1.16, sides="tomato")
 for s in (-1.9, 1.0):
     box("sign_leg", (0.14, 0.14, 0.3), (s - 0.1, sign_y + 0.05, 3.27), "steel", 0.02)
 bx, bz = 2.275, 0.43
@@ -271,10 +277,10 @@ for i, x in enumerate([1.0, 1.24, 1.48]):
     cyl("jar_lid", 0.105, 0.05, (x, BACK - 0.3, 1.92), "night")
 lathe("wok", [(0.1, 0), (0.24, 0.05), (0.36, 0.17), (0.38, 0.2), (0.34, 0.18), (0.2, 0.07)], (-1.2, BACK - 0.5, 1.26), "iron", 32)
 lathe("pot", [(0.25, 0), (0.27, 0.03), (0.27, 0.3), (0.29, 0.32)], (0.3, BACK - 0.45, 1.23), "iron", 28)
-for x in (-1.75, 0.0, 1.75):
-    tube("cord", [(x, -0.35, 3.05), (x, -0.35, 2.95), (x, -0.35, 2.85), (x, -0.35, 2.72)], 0.012, "night")
-    lathe("shade", [(0.22, 0), (0.225, 0.02), (0.07, 0.2), (0.04, 0.24)], (x, -0.35, 2.5), "tomato", 28)
-    ball("lampglow", 0.085, (x, -0.35, 2.5), "lamp", u=14, v=8)
+for x in (-2.6, 2.6):
+    tube("cord", [(x, -0.35, 3.05), (x, -0.35, 2.98), (x, -0.35, 2.92), (x, -0.35, 2.86)], 0.012, "night")
+    lathe("shade", [(0.2, 0), (0.205, 0.02), (0.065, 0.19), (0.04, 0.23)], (x, -0.35, 2.64), "tomato", 28)
+    ball("lampglow", 0.08, (x, -0.35, 2.64), "lamp", u=14, v=8)
 
 # counter
 C = 1.31
@@ -356,7 +362,7 @@ for k in range(15):
     lm = lf.modifiers.new("s", "SOLIDIFY")
     lm.thickness = 0.014
 for i, (x, y) in enumerate([(-2.95, FRONT - 1.12), (2.95, FRONT - 1.12)]):
-    tube("lantern_cord", [(x, y, 2.6), (x, y, 2.5), (x, y, 2.45), (x, y, 2.36)], 0.008, "night")
+    tube("lantern_cord", [(x, y, 2.8), (x, y, 2.5), (x, y, 2.45), (x, y, 2.36)], 0.008, "night")
     ribs = [(0.09, 0)] + [(0.09 + 0.14 * math.sin(math.pi * (t + 0.5) / 9) - (0.008 if t % 2 else 0), 0.02 + 0.34 * (t + 0.5) / 9) for t in range(9)] + [(0.09, 0.38)]
     lathe("lantern", ribs, (x, y, 1.96), "lantern", 28, live=f"lantern_{i}")
     cyl("lantern_cap", 0.1, 0.04, (x, y, 2.35), "night", live=f"lantern_{i}")
