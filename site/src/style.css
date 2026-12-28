@@ -311,6 +311,9 @@ footer p + p { margin-top: 0.9rem; }
 @media (max-width: 860px), (max-height: 500px) {
   .enter { display: none; }
 }
+@media (max-height: 600px) {
+  .also { display: none; }
+}
 @media (max-width: 860px) {
   .menu, .agent, .cook, .again { grid-template-columns: minmax(0, 1fr); }
   .cook > .plate { position: relative; top: 0; }
