@@ -103,3 +103,9 @@ It goes to `data/inbox.json` for a person to read. The other commands:
 ---
 
 3D-FOMO is not affiliated with the authors or tools it lists. Is one of these posts yours, and you want it changed or gone? [Open an issue](https://github.com/romiluz13/3d-fomo/issues). [MIT licensed](LICENSE).
+
+## Also by me
+
+- [unshade](https://github.com/romiluz13/unshade): measures how a web page draws a WebGL effect, then rebuilds it.
+- [Mifal](https://github.com/romiluz13/mifal): Matt Pocock's skills from idea to retro, where a build step closes only with its evidence.
+- [whostarted](https://github.com/romiluz13/whostarted): shows which coding agent started a process on your Mac.
